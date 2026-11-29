@@ -60,27 +60,11 @@
 /* --- YELLOW BOX --- */
 
 .landing-section {
-  /* position: absolute; */
-  /* z-index: -1; */
   display: flex;
   justify-content: center;
 }
 
 .cappadocia-section {
-  /* position: relative; 
-  z-index: -1; 
-  display: flex;
-  flex-direction: column;
-  background-image: url(/assets/img/yellow-box/header-photo.png);
-  background-repeat: no-repeat;
-  height: 570px;
-  background-size: 1440px;
-  background-position: center; 
-  overflow: hidden;
-  max-width: 1440px;
-  width: 100%;
-  height: 550px; */
-
   position: relative;
   width: 100%;
   max-width: 1440px;
@@ -89,42 +73,16 @@
 }
 
 .cappadocia-pic img {
-  /* position: relative;
-  z-index: 1;
-  width: 1440px;
-  height: 515px;
-  animation: background-zoom 1s forwards;
-  animation-delay: 2s; */
-
-  /* display: flex;
-  justify-content: left; */
-
-  /* display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-
-  animation: background-zoom 1s forwards;
-  animation-delay: 2s; */
 
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-
   animation: background-zoom 1.2s ease-in-out both;
   animation-delay: 2s;
 }
 
 @keyframes background-zoom {
-  /* from {
-    zoom: 100%;
-  }
-
-  to {
-    zoom: 102%;
-  } */
-
   from {
     transform: scale(0.85);
   }
@@ -135,11 +93,6 @@
 }
 
 .cappadocia-box {
-  /* position: relative;
-  z-index: 1;
-  display: flex;
-  justify-content: start; */
-
   position: relative;
   width: 100%;
   height: 100%;
@@ -149,7 +102,6 @@
 .cappadocia-box img{
   width: 1440px;
   height: 515px;
-
   object-fit: contain;
 }
 
@@ -160,21 +112,9 @@
   width: 100%;
   height: 100%;
   z-index: 1;
-
-  /* z-index: 1; */
 }
 
 .yellow-box-rect img {
-  /* position: absolute;
-  z-index: 1;
-  display: flex;
-
-  width: 1440px;
-  animation: yellow-box-rect-slide 500ms forwards;
-  animation-delay: 2s;
-
-  opacity: 1; */
-
   position: absolute;
   top: 0;
   left: 0;
@@ -189,10 +129,6 @@
 }
 
 @keyframes yellow-box-rect-slide {
-  /* to {
-    opacity: 0;
-  } */
-
   from {
     opacity: 1;
   }
@@ -203,40 +139,18 @@
 }
 
 .yellow-box-swung img {
-  /* position: absolute;
-  z-index: 1;
-  display: flex;
-  height: 515px;
-  width: 2000px;
-  animation: yellow-box-swung-slide 1s forwards;
-  animation-delay: 2s; */
-
   position: absolute;
   top: 0;
   left: 0;
   z-index: 1;
-
   height: 515px;
   width: 100%;
-
   animation: yellow-box-swung-slide 3s ease-in-out both;
   animation-delay: 2s;
 }
 
 @keyframes yellow-box-swung-slide {
-  /* from {
-    width: 2000px;
-  }
-  to {
-    width: 900px;
-  }
-
-  to {
-    width: 700px;
-    opacity: 0;
-  } */
-
-  0% {
+ 0% {
     width: 100%;
     opacity: 1;
   }
@@ -256,55 +170,18 @@
     opacity: 0;
   }
 }
-/* 
-@keyframes yellow-box-swung-blendout{
-    from{opacity: 1;}
-    to{opacity: 0;}
-} */
-
 .yellow-box-short img {
-  /* position: absolute;
-  z-index: 1;
-  display: flex;
-  height: 515px;
-  width: 750px;
-  opacity: 0;
-  animation: yellow-box-short-slide 1s forwards;
-  animation-delay: 2s; */
-
   position: absolute;
   top: 0;
   left: 0;
   z-index: 2;
-
   height: 550px;
   width: 45%;
-
   animation: yellow-box-short-slide 1s ease-in-out both;
   animation-delay: 4s;
 }
 
 @keyframes yellow-box-short-slide {
-  /* from {
-    opacity: 0;
-  }
-
-  to {
-    height: 550px;
-    width: 700px;
-    opacity: 1;
-  } */
-
-  /* from {
-    transform: translateX(-100%);
-    opacity: 0;
-  }
-
-  to {
-    transform: translateX(0);
-    opacity: 1;
-  } */
-
   from {
     width: 65%;
     height: 515px;
@@ -319,20 +196,6 @@
 }
 
 .yellow-text {
-  /* position: absolute;
-  top: 90px;
-  left: 40%;
-  z-index: 2;
-   text-align: start;
-  animation: text-slide 3s forwards;
-  animation-delay: 1s;  */
-
-  /* position: absolute;
-  top: 90px;
-  left: 7%;
-  z-index: 2;
-  text-align: start; */
-
   position: absolute;
   top: 140px;
   left: 39%;
@@ -345,10 +208,6 @@
 }
 
 @keyframes text-slide {
-  /* to {
-    text-align: start;
-  } */
-
   0% {
     left: 39%;
   }
@@ -400,10 +259,6 @@
 
   animation:
     show-self 250ms 1s backwards;
-  /* 
-  animation: show-self 250ms;
-  animation-delay: 1s;
-  animation-fill-mode: backwards; */
 }
 
 
@@ -414,34 +269,6 @@
 }
 
 .cappadocia_turkey {
-  /* position: relative;
-  left: 370%;
-  top: 330px;
-  z-index: 3;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  animation: slideUpFadeIn 500ms ease-out forwards;
-  animation-delay: 2s;
-  opacity: 0; */
-
-  /* position: absolute;
-  left: 36%;
-  top: 280px;
-
-  width: 160px;
-  height: 160px;
-
-  z-index: 3;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  opacity: 0;
-  animation: slideUpFadeIn 500ms ease-out forwards;
-  animation-delay: 2s; */
-
   position: absolute;
 
   left: calc(36.5% - 80px);
@@ -461,14 +288,6 @@
 }
 
 .turkey_img {
-  /* z-index: 3;
-  height: 50px;
-  width: 100%;
-  position: absolute;
-  display: flex;
-  justify-content: center;
-  align-items: center; */
-
   position: absolute;
   z-index: 3;
 }
@@ -480,14 +299,6 @@
 }
 
 .green_elipse {
-  /* z-index: 1;
-  height: 160px;
-  width: 100%;
-  position: absolute;
-  display: flex;
-  justify-content: center;
-  align-items: center; */
-
   position: absolute;
   z-index: 1;
 }
@@ -499,14 +310,6 @@
 }
 
 .rotating_text {
-  /* z-index: 1;
-  height: 132px;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  animation: turkey_text 15s linear infinite; */
-
   position: absolute;
   z-index: 2;
 
@@ -534,14 +337,6 @@
 }
 
 @keyframes turkey_text {
-  /* 15% {
-    transform: rotate(0deg);
-  }
-
-  100% {
-    transform: rotate(360deg);
-  } */
-
   from {
     transform: rotate(0deg);
   }
@@ -552,10 +347,6 @@
 }
 
 .cappadocia-pic {
-  /* display: flex;
-  justify-content: end;
-  align-items: end; */
-
   position: absolute;
   top: 0;
   left: 0;
@@ -844,15 +635,11 @@ figure {
   justify-content: center;
   align-items: center;
   gap: 12px;
-  /* width: 1100px;
-    height: 62px; */
 }
 
 figure>img {
   width: 30px;
-  /*36px Desktop*/
   height: 34.29px;
-  /*41.15px Desktop*/
 }
 
 .contact-header>div {
@@ -872,9 +659,7 @@ form>div {
 
 figure>img {
   width: 30px;
-  /*36px Desktop*/
   height: 34.29px;
-  /*41.15px Desktop*/
 }
 
 .contact-header>div {
@@ -953,14 +738,12 @@ input {
   border: none;
   border-bottom: 2px solid;
   height: 29px;
-  /* acuh 29px Desktop*/
   margin-top: 17px;
   margin-bottom: 17px;
 }
 
 input:focus {
   outline: none;
-  /* kein blauer Rahmen beim Klicken */
   border-bottom-width: 2px;
 }
 
