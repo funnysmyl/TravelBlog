@@ -145,6 +145,12 @@
   height: 100%;
 }
 
+.cappadocia-box img{
+  width: 1440px;
+  height: 515px;
+  
+}
+
 .yellow-box {
   position: absolute;
   top: 0;
