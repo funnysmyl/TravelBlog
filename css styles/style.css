@@ -557,6 +557,8 @@
 }
 
 /* --- HIGHLIGHTS --- */
+
+
 .highlights {
   display: flex;
   flex-direction: column;
@@ -584,14 +586,25 @@
   padding: 4px;
 }
 
-.explanation_text {
-  font-family: Palanquin;
+.main-section p{
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+    font-family: Palanquin;
   font-weight: 500;
   font-style: medium;
-  font-size: 36px;
+  font-size: 24px;
   padding-top: 24px;
   color: #54370d;
+  
+  
+  
+
 }
+
+
 
 .slider {
   display: flex;
