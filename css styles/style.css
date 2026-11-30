@@ -605,7 +605,7 @@
   color: #54370d;
   width: 100%;
   max-width: none;
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.2;
   font-weight: 500;
   padding-top: 0;
@@ -670,6 +670,7 @@ figure > img {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  text-align: center;
 }
 
 .contact-header > div > p {
@@ -686,8 +687,9 @@ form > div {
 .policy-checkbox {
   font-size: 15px;
   display: flex;
-  align-items: flex-start;
+  justify-content: center;
   gap: 12px;
+ 
 }
 
 .policy-checkbox > input[type="checkbox"] {

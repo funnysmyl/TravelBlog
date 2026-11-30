@@ -15,7 +15,7 @@ html {
 h1 {
     font-family: Arima;
     color: #F1C953;
-    font-size: 64px;  /*40px Mobile, 64px Desktop*/
+    font-size: 4rem;  /*40px Mobile, 64px Desktop*/
     font-weight: bold;
 }
 
@@ -35,6 +35,8 @@ h2 {
 
 p {
     font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 120%;
     font-family: Palanquin;
     color: #54370D;
     width:878px ;
