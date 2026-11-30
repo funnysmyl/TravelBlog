@@ -4,7 +4,7 @@
 .main-section {
   display: flex;
   flex-direction: column;
-  gap: 120px;
+  gap: 90px;
 
   padding: 90px 120px;
 }
@@ -250,7 +250,7 @@
   color: #54370d;
   font-family: "Arima";
   font-weight: 700;
-  font-size: 3.5rem;
+  font-size: 4rem;
   animation: slide-up 250ms forwards;
   animation-duration: 1s;
 }
@@ -380,6 +380,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
+  gap: 24px;
 
 }
 
@@ -394,25 +395,28 @@
   display: flex;
   justify-content: center;
   flex-direction: row-reverse;
+  gap: 8px;
 }
 
 .highlights img {
   display: flex;
   height: 48px;
   width: 48px;
-  padding: 4px;
+
 }
 
-.main-section p{
+.highlights-paragraph {
+  text-align: center;
+}
 
+.highlights-paragraph p{
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: Palanquin;
+  font-family: 'Palanquin';
   font-weight: 500;
-  font-style: medium;
-  font-size: 24px;
-  padding-top: 24px;
+  font-size: 1.5rem;
+  line-height: 110.00000000000001%;
   color: #54370d;
 }
 
@@ -666,7 +670,7 @@ figure>img {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
+  align-items: center;x
 }
 
 form>div {
