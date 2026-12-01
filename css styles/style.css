@@ -632,6 +632,12 @@
 
 /* --- CONTACT FORM --- */
 
+.contact-header{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
 figure {
   display: flex;
   flex-direction: row;
