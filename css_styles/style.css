@@ -578,8 +578,6 @@
 }
 
 .faq-question::after {
-  content: "";
-
   background-image: url(../assets/img/homepage/faq-section/arrow_forward_ios.png);
   background-repeat: no-repeat;
   background-position: center;

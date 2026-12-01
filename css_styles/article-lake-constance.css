@@ -1,0 +1,62 @@
+* {
+  outline: 1px solid red;
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  padding: 90px 120px;
+}
+
+.header-section {
+  background-color: #4ea487;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+  width: 100%;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.nav-bar img {
+  width: 72px;
+  height: 72px;
+}
+
+.nav-bar > a {
+  color: rgba(248, 245, 235, 1);
+  font-family: Arima;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.gaba-icon img {
+  margin-left: 450px;
+  animation: gaba-hide 2s forwards;
+  
+}
+
+/* Trololol */
+@keyframes gaba-hide {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.headline-section{
+    width: 250px;
+    height: 250px;
+}
