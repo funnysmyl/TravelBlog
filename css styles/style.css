@@ -651,13 +651,6 @@ figure > img {
   height: 48px;
 }
 
-.contact-header > div {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
 form > div {
   display: flex;
   flex-direction: column;
