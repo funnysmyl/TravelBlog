@@ -53,6 +53,19 @@
 }
 
 .headline-section{
+  display: flex;
+
     width: 250px;
     height: 250px;
 }
+
+.moto-headline{
+
+}
+
+.headline-icons{
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+
