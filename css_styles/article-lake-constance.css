@@ -6,10 +6,9 @@ body{
 .main-section {
   display: flex;
   flex-direction: column;
-justify-content: center;  gap: 120px;
+justify-content: center;  
+gap: 120px;
   padding: 90px 120px;
-  max-width: 1440px;
-
 }
 
 .header-section {
@@ -26,7 +25,7 @@ justify-content: center;  gap: 120px;
   gap: 100px;
   align-items: center;
   text-align: center;
-  padding: 30px;
+  /* padding: 30px; */
   width: 100%;
 }
 
@@ -69,6 +68,7 @@ body{
 .motto-article{
   display: flex;
   flex-direction: row;
+  
   width: 100%;
 }
 .motto-article >div{
@@ -80,25 +80,39 @@ gap: 8px;
 .motto-h-two{
 font-size: 2.5rem;
 font-family: 'Palanquin';
+  line-height: 120%;
+  letter-spacing: 0%;
 }
 
 .motto-h-three{
   font-size: 4rem;
+  line-height: 120%;
+  letter-spacing: 0%;
 }
 
 .motto-p-tag{
   font-size: 2rem;
   font-weight: 400;
+  line-height: 120%;
+  letter-spacing: 0%;
 }
 
 .headline-icons {
 display: flex;
-padding: 0%;
+padding: 15px 0%;
 gap: 32px;
 }
 
 .headline-icons li{
   list-style: none;
+  display: flex;
+  gap: 8px;
+}
+
+.headline-icons img{
+  object-fit: contain;
+  width: 16px;
+  height: 18px;
 }
 
 .author-card{
@@ -158,6 +172,16 @@ gap: 32px;
 .slider-section >img{
   width: 250px;
   height: 250px;
+}
+
+.article-one{
+  display: flex;
+  justify-content: flex-start;;
+}
+
+.article-one p{
+  font-weight: 400;
+  width: fit-content;
 }
 
 /* footer */
