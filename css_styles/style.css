@@ -42,7 +42,6 @@
 .gaba-icon img {
   margin-left: 450px;
   animation: gaba-hide 2s forwards;
-  
 }
 
 /* Trololol */
@@ -382,18 +381,17 @@
   display: flex;
   height: 48px;
   width: 48px;
-
 }
 
 .highlights-paragraph {
   text-align: center;
 }
 
-.highlights-paragraph p{
+.highlights-paragraph p {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: 'Palanquin';
+  font-family: "Palanquin";
   font-weight: 500;
   font-size: 1.5rem;
   line-height: 110.00000000000001%;
@@ -578,6 +576,7 @@
 }
 
 .faq-question::after {
+  content: "";
   background-image: url(../assets/img/homepage/faq-section/arrow_forward_ios.png);
   background-repeat: no-repeat;
   background-position: center;
@@ -630,7 +629,7 @@
 
 /* --- CONTACT FORM --- */
 
-.contact-header{
+.contact-header {
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -681,7 +680,6 @@ form > div {
   display: flex;
   justify-content: center;
   gap: 12px;
- 
 }
 
 .policy-checkbox > input[type="checkbox"] {
