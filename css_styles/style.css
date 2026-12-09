@@ -39,6 +39,14 @@
   text-decoration: none;
 }
 
+.nav-bar > a:hover{
+  text-decoration:underline;
+  text-decoration-style:wavy ;
+  text-decoration-inset: 5%;
+  text-decoration-thickness: 5px;
+  text-decoration-color: #f1c953;
+}
+
 .gaba-icon img {
   margin-left: 450px;
   animation: gaba-hide 2s forwards;
