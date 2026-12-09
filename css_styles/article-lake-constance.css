@@ -9,7 +9,7 @@ body {
   flex-direction: column;
   justify-content: center;
   gap: 120px;
-  padding: 90px 120px;
+  padding: 90px 100px;
 }
 
 .header-section {
@@ -81,20 +81,20 @@ body {
 }
 
 .motto-h-two {
-  font-size: 2.5rem;
+  font-size: 2.0rem;
   font-family: 'Palanquin';
   line-height: 120%;
   letter-spacing: 0%;
 }
 
 .motto-h-three {
-  font-size: 4rem;
+  font-size: 3rem;
   line-height: 120%;
   letter-spacing: 0%;
 }
 
 .motto-p-tag {
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: 400;
   line-height: 120%;
   letter-spacing: 0%;
