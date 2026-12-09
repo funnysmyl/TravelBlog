@@ -1,13 +1,14 @@
-body{
+body {
   width: 100%;
   /* padding: 0px 700px; */
+  height: 100dvh;
 }
 
 .main-section {
   display: flex;
   flex-direction: column;
-justify-content: center;  
-gap: 120px;
+  justify-content: center;
+  gap: 120px;
   padding: 90px 120px;
 }
 
@@ -34,7 +35,7 @@ gap: 120px;
   height: 72px;
 }
 
-.nav-bar > a {
+.nav-bar>a {
   color: rgba(248, 245, 235, 1);
   font-family: Arima;
   font-size: 1.5rem;
@@ -45,7 +46,7 @@ gap: 120px;
 .gaba-icon img {
   margin-left: 450px;
   animation: gaba-hide 2s forwards;
-  
+
 }
 
 /* Trololol */
@@ -59,38 +60,40 @@ gap: 120px;
   }
 }
 
-body{
+body {
   display: block;
   /* padding: 0px calc(1440px / 2); */
+  height: 100dvh;
 }
 
 
-.motto-article{
+.motto-article {
   display: flex;
   flex-direction: row;
-  
+
   width: 100%;
 }
-.motto-article >div{
- display: flex;
- flex-direction: column;
-gap: 8px;
+
+.motto-article>div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-.motto-h-two{
-font-size: 2.5rem;
-font-family: 'Palanquin';
+.motto-h-two {
+  font-size: 2.5rem;
+  font-family: 'Palanquin';
   line-height: 120%;
   letter-spacing: 0%;
 }
 
-.motto-h-three{
+.motto-h-three {
   font-size: 4rem;
   line-height: 120%;
   letter-spacing: 0%;
 }
 
-.motto-p-tag{
+.motto-p-tag {
   font-size: 2rem;
   font-weight: 400;
   line-height: 120%;
@@ -98,24 +101,24 @@ font-family: 'Palanquin';
 }
 
 .headline-icons {
-display: flex;
-padding: 15px 0%;
-gap: 32px;
+  display: flex;
+  padding: 15px 0%;
+  gap: 32px;
 }
 
-.headline-icons li{
+.headline-icons li {
   list-style: none;
   display: flex;
   gap: 8px;
 }
 
-.headline-icons img{
+.headline-icons img {
   object-fit: contain;
   width: 16px;
   height: 18px;
 }
 
-.author-card{
+.author-card {
   display: flex;
   gap: 16px;
   padding: 16px 16px;
@@ -127,21 +130,22 @@ gap: 32px;
   width: 280px;
   height: 400px;
 }
-.author-card img{
+
+.author-card img {
   border-radius: 50%;
   object-fit: cover;
   width: 120px;
   height: 120px;
 }
 
-.card-headline{
+.card-headline {
   display: flex;
   flex-direction: column;
   gap: 0px;
   text-align: center;
 }
 
-.card-headline > h5{
+.card-headline>h5 {
   color: #54370D;
   font-family: 'Arima';
   font-style: bold;
@@ -151,7 +155,7 @@ gap: 32px;
   line-height: 120%;
 }
 
-.card-headline > h6{
+.card-headline>h6 {
   color: #54370D;
   font-family: 'Arima';
   font-style: normal;
@@ -161,7 +165,7 @@ gap: 32px;
   letter-spacing: 0%;
 }
 
-.author-card > p{
+.author-card>p {
   color: #54370D;
   width: auto;
   font-family: 'palanquin';
@@ -172,34 +176,79 @@ gap: 32px;
 
 /* SLIDER */
 
-.container{
-  padding: 2rem;
-}
-
-.slider-wrapper{
-  position: relative;
-  max-width: 48rem;
-  margin: 0 auto;
-}
-
-.slider{
+.slider-one-section{
   display: flex;
-  aspect-ratio: 16 / 9;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
+  justify-content: center;
+  align-items: center;
+  
 }
 
+.slider-one{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
 
+  width: 1200px;
+  height: 533px;
+}
 
+.slider-one-wrapper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  width: 300%;
+  height: 100%;
+
+  transition: all 250ms ease-in-out;
+}
+
+.slider-one-element {
+  aspect-ratio: 16 / 9;
+  width: calc(100% / 3);
+  height: 100%;
+}
+
+.slider-one-element img {
+  object-fit: cover;
+}
+
+.slider-one input {
+  /* appearance: none; */
+  z-index: 2;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  margin: 0 6px 15px 6px;
+  box-shadow: none;
+  border: none;
+  outline: none;
+}
+
+.slider-one input[value="one"]:checked ~ .slider-one-wrapper {
+  transform: translateX(0);
+}
+
+.slider-one input[value="second"]:checked ~ .slider-one-wrapper {
+  transform: translateX(calc(-100% / 3));
+}
+
+.slider-one input[value="third"]:checked ~ .slider-one-wrapper {
+  transform: translateX(calc(-100% / 3));
+}
 
 /* ARTICLES BELOW */
-.article-one{
+.article-one {
   display: flex;
-  justify-content: flex-start;;
+  justify-content: flex-start;
+  ;
 }
 
-.article-one p{
+.article-one p {
   font-weight: 400;
   width: fit-content;
 }
