@@ -176,19 +176,12 @@ body {
 
 /* SLIDER */
 
-.slider-one-section{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  
-}
-
 .slider-one{
   position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-end;
+  align-items: center;
   overflow: hidden;
 
   width: 1200px;
@@ -219,6 +212,7 @@ body {
 
 .slider-one input {
   /* appearance: none; */
+  position: relative;
   z-index: 2;
   height: 30px;
   width: 30px;
@@ -253,6 +247,44 @@ body {
   width: fit-content;
 }
 
+.lists-section{
+  display: flex;
+  text-align: left;
+  flex-direction: column;
+  gap: 90px;
+  padding: 0 120px;
+}
+
+.pro-tipps{
+  border-radius: 30px;
+  background-color: #4EA48733;
+    padding: 26px 16px;
+}
+
+.pro-tipps-sticker{
+  position: relative;
+  bottom: 120px;
+  right: 50px;
+  display: flex;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: #4EA487;
+  width: 160px;
+  
+}
+
+.pro-tipps-sticker img{
+  width: 43px;
+  height: 42px;
+}
+
+.pro-tipps-sticker a{
+  color: #F1C953;
+  font-size: 1.5rem;
+  font-family: 'palanquin';
+  font-weight: 700;
+  text-decoration: none;
+}
 /* footer */
 
 footer {
