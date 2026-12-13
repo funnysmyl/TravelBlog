@@ -179,54 +179,54 @@ body {
 
 /* SLIDER */
 
-.container{
+.container {
   padding: 2rem;
 }
 
-.slider-wrapper{
+.slider-wrapper {
   position: relative;
-  max-width: 1440px;
   margin: 0 auto;
-
 }
 
-.slider {
+.slider-lake-constance {
   display: flex;
   aspect-ratio: 16 / 9;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
   box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
-  border-radius: 0.5rem;
+  border-top-right-radius: 100px;
 }
 
 .slider img {
-  flex: 1 0 100%;
+  flex: 0 0 100%;
   scroll-snap-align: start;
   object-fit: cover;
 }
 
-.slider-nav{
+.slider-nav {
   display: flex;
-  column-gap: 1rem;
+  column-gap: 1.25rem;
   position: absolute;
-  bottom: 1.25rem;
+  bottom: 1.5rem;
   left: 50%;
   transform: translateX(-50%);
   z-index: 1;
 }
 
 .slider-nav a {
-  width: 0.5rem;
-  height: 0.5rem;
   border-radius: 50%;
-  background-color: #fff;
+  background-color: #FFFFFF;
   opacity: 0.75;
   transition: opacity ease 250ms;
+  width: 1rem;
+  height: 1rem;
 }
 
-.slider-nav a:hover{
+.slider-nav a:hover {
+  background-color: #F1C953;
+  border-radius: 20px;
   opacity: 1;
+  width: 1.5rem;
 }
 
 /* ARTICLES BELOW */
@@ -331,31 +331,31 @@ body {
   text-align: center;
 }
 
-.follow-me{
+.follow-me {
 
-display: flex;
-gap: 40px;
+  display: flex;
+  gap: 40px;
   flex-direction: column;
-justify-content: center;
-align-items: center;
+  justify-content: center;
+  align-items: center;
 }
 
-.follow-me p{
+.follow-me p {
   color: #54370D;
   font-family: 'Arima';
   font-size: 1.5rem;
   font-weight: 500;
 }
 
-.follow-me img{
+.follow-me img {
   position: absolute;
-  top: 2270px;
-  right: 890px;
-width: 105px;
-height: 80px;
+  top: 2350px;
+  right: 860px;
+  width: 105px;
+  height: 80px;
 }
 
-.follow-me-share{
+.follow-me-share {
   display: flex;
   justify-content: center;
   flex-direction: column;
@@ -366,12 +366,13 @@ height: 80px;
   height: 50px;
 }
 
-.follow-me a{
+.follow-me a {
   color: #F1C953;
   font-family: 'Arima';
   font-size: 1.5rem;
   text-decoration: none;
 }
+
 /* footer */
 
 footer {
