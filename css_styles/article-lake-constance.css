@@ -179,13 +179,19 @@ body {
 
 /* SLIDER */
 
-.container {
-  padding: 2rem;
-}
 
 .slider-wrapper {
   position: relative;
   margin: 0 auto;
+  text-align: center;
+}
+
+.slider-wrapper h3{
+  color: #54370D;
+  font-family: 'Arima';
+  font-size: 2rem;
+  font-weight: 600;
+  padding-bottom: 64px;
 }
 
 .slider-lake-constance {
@@ -261,7 +267,6 @@ body {
   gap: 4px;
 }
 
-
 .organized-list p {
   padding-bottom: 20px;
 }
@@ -283,7 +288,6 @@ body {
   background-color: #4EA487;
   width: 160px;
   transform: rotate(-15deg);
-
 }
 
 .pro-tipps-sticker img {
@@ -349,7 +353,7 @@ body {
 
 .follow-me img {
   position: absolute;
-  top: 2350px;
+  top: 2450px;
   right: 860px;
   width: 105px;
   height: 80px;
