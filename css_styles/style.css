@@ -954,6 +954,7 @@ display: none;
   display: none;
 }
 
+}
 @media screen and (max-width: 920px){
  .nav-bar {
   padding: 5px 16px;
