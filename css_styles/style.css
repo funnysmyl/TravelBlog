@@ -39,12 +39,44 @@
   text-decoration: none;
 }
 
-.nav-bar > a:hover{
-  text-decoration:underline;
-  text-decoration-style:wavy ;
-  text-decoration-inset: 5%;
-  text-decoration-thickness: 5px;
-  text-decoration-color: #f1c953;
+/* Hover-Swoosh nur für die Section-Links (nicht für das Logo) */
+.nav-bar > a[href^="#"] {
+  position: relative;
+}
+
+.nav-bar > a[href^="#"]::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  height: 8px;
+
+  border-bottom: 4px solid #f1c953;
+  border-radius: 0 0 50% 50%;
+
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.nav-bar > a[href^="#"]:hover::after {
+  opacity: 1;
+}
+
+/* Jede Linie etwas anders geneigt und geschwungen */
+.nav-bar > a[href="#highlight-section"]::after {
+  border-radius: 0 0 70% 30%;
+  transform: rotate(2deg);
+}
+
+.nav-bar > a[href="#faq-section"]::after {
+  border-radius: 0 0 30% 70%;
+  transform: rotate(-3deg);
+}
+
+.nav-bar > a[href="#contact"]::after {
+  border-radius: 0 0 45% 60%;
+  transform: rotate(-1deg);
 }
 
 .gaba-icon img {
@@ -637,6 +669,13 @@
 
 /* --- CONTACT FORM --- */
 
+.contact-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
 .contact-header {
   display: flex;
   flex-direction: column;
@@ -656,14 +695,6 @@ figure > img {
   height: 48px;
 }
 
-form > div {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  padding-left: 5%;
-  padding-right: 5%;
-}
-
 .contact-header > div {
   display: flex;
   flex-direction: column;
@@ -672,92 +703,125 @@ form > div {
   text-align: center;
 }
 
-.contact-header > div > p {
-}
-
-form > div {
+.contact-form {
+  width: 100%;
+  max-width: 1100px;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  padding-left: 5%;
-  padding-right: 5%;
+  align-items: center;
+}
+
+/* Name + Email nebeneinander, Nachricht über volle Breite */
+.contact-fields {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
+  row-gap: 64px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group-full {
+  grid-column: 1 / -1;
+}
+
+.input-group label {
+  font-family: Palanquin;
+  font-size: 24px;
+  font-weight: 500;
+  color: #54370d;
+}
+
+.input-group input {
+  width: 100%;
+  height: 48px;
+  padding: 0 0 4px 0;
+  border: none;
+  border-bottom: 2px solid #54370d;
+  background-color: transparent;
+  font-family: Palanquin;
+  font-size: 20px;
+  color: #54370d;
+}
+
+.input-group input:focus {
+  outline: none;
+}
+
+/* Checkbox + Send-Button */
+.contact-submit {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  margin-top: 24px;
 }
 
 .policy-checkbox {
-  font-size: 15px;
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 12px;
-}
-
-.policy-checkbox > input[type="checkbox"] {
-  flex-shrink: 0;
-  width: 18px;
-  height: 18px;
-  margin: 2px 0 0 0;
-  border: 2px solid #54370d;
-  border-radius: 2px;
-  cursor: pointer;
-}
-
-.policy-checkbox > span {
-  margin: 0;
-  color: #4ea487;
-}
-
-.policy-checkbox > span:hover {
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-.policy-checkbox > input[type="checkbox"] {
-  flex-shrink: 0;
-  width: 18px;
-  height: 18px;
-  margin: 2px 0 0 0;
-  border: 2px solid #54370d;
-  border-radius: 2px;
-  cursor: pointer;
-}
-
-.policy-checkbox > span {
-  margin: 0;
-  color: #4ea487;
-}
-
-.policy-checkbox > span:hover {
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-label {
-  font-family: Arima;
+  font-family: Palanquin;
+  font-size: 15px;
+  font-weight: 500;
   color: #54370d;
-  font-size: 24px;
-  margin-bottom: 5px;
-  margin-top: 20px;
+  cursor: pointer;
 }
 
-input {
-  border: none;
-  border-bottom: 2px solid;
-  height: 29px;
-  margin-top: 17px;
-  margin-bottom: 17px;
+.policy-checkbox > input[type="checkbox"] {
+  appearance: none;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  border: 2px solid #54370d;
+  border-radius: 2px;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease-in-out,
+    background-color 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
 }
 
-input:focus {
-  outline: none;
-  border-bottom-width: 2px;
+/* Primary-Gelb bei Hover und angehakt */
+.policy-checkbox:hover > input[type="checkbox"],
+.policy-checkbox > input[type="checkbox"]:checked {
+  background-color: var(--color-yellow, #f1c953);
 }
 
-form button {
-  align-self: center;
-  margin-top: 40px;
-  margin-bottom: 40px;
-  background-color: white;
+.policy-link {
+  color: #4ea487;
+}
+
+.policy-link:hover {
+  text-decoration: underline;
+}
+
+/* Send ist inaktiv, bis die Checkbox angehakt ist */
+.contact-form button {
+  background-color: #ffffff;
   border: 1px solid #8c8c8c;
-  color: #707070;
+  color: #8c8c8c;
+  pointer-events: none;
+  cursor: default;
+  transition:
+    color 0.2s ease-in-out,
+    border-color 0.2s ease-in-out;
+}
+
+.contact-form:has(.policy-checkbox > input:checked) button {
+  border-color: #54370d;
+  color: #54370d;
+  pointer-events: auto;
+  cursor: pointer;
 }
 
 /* --- FOOTER --- */
