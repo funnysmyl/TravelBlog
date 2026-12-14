@@ -855,12 +855,12 @@ footer {
 @media screen and (min-width: 1441px) {
     .gaba-icon img{
        position: relative;
-       right: -190px;
+       right: -180px;
     }
 
     .nav-bar{
       padding: 30px calc((100% - 1440px)/2);
-      margin-right: 210px;
+      margin-right: 180px;
     }
 
     footer {
@@ -878,7 +878,7 @@ footer {
 
 @media screen and (max-width:1439px) {
    .gaba-icon img{
-    margin-left: 430px;
+    margin-left: 320px;
    }
 
 
@@ -894,7 +894,7 @@ footer {
 @media screen and (max-width: 1280px){
 
    .gaba-icon img{
-    margin-left: 320px;
+    margin-left: 200px;
    }
 
        .yellow-text h3 {
@@ -913,22 +913,69 @@ footer {
   position: relative;
   left: 90px;
 }
+
+  .slider_a {
+  height: 650px;
+}
 }
 
 @media screen and (max-width: 1180px) {
+   .gaba-icon img{
+    margin-left: 150px;
+   }
 
+   .nav-bar{
+    gap: 80px;
+   }
+
+       .yellow-text h3 {
+  font-size: 3.5rem;
+}
+
+.yellow-text p {
+  font-size: 1.25rem;
+}
 
   .highlights-paragraph p{
 display: none;
   }
 
   .slider_a {
-  height: 900px;
+  height: 700px;
 }
 
 .text-box h3 {
-  font-size: 2/5rem;
+  font-size: 2.0rem;
 }
+
+
+
+.contact-header p{
+  display: none;
+}
+
+@media screen and (max-width: 920px){
+ .nav-bar {
+  padding: 5px 16px;
+  gap: 10px;
+}
+
+.nav-bar img{
+  width: 56px;
+  height: 56px;
+}
+ 
+  .nav-bar > a {
+    display: none;
+}
+
+.gaba-icon img{
+  display: none;
+}
+
+
+
+
 }
 
 
