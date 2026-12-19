@@ -830,6 +830,10 @@ footer {
   padding: 60px 120px;
 }
 
+.info-section {
+display: ;
+}
+
 .info-links {
   display: flex;
   align-items: center;
@@ -846,6 +850,18 @@ footer {
 .social-media {
   display: flex;
   gap: 16px;
+}
+
+.menu-section{
+ 
+}
+
+.menu-bar{
+  background-color:#f1c953;
+  display: flex;
+  gap: 3rem;
+  padding: 24px 25px;
+
 }
 
 
@@ -988,6 +1004,16 @@ display: none;
   flex-direction: column-reverse;
   gap: 8px;
   align-items: flex-start;
+}
+
+.social-media img{
+  width: 24px;
+  height: 24px;
+}
+
+footer{
+  padding: 30px 24px;
+  align-items: end;
 }
 }
 
