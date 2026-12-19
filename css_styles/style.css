@@ -974,7 +974,10 @@ display: none;
   display: none;
 }
 
-
+.contact-fields{
+  display: flex;
+  flex-direction: column;
+}
 
 
 }
