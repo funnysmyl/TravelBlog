@@ -548,7 +548,7 @@
 .text-box p {
   font-family: Palanquin;
   font-weight: 400;
-  font-size: 28px;
+  font-size: 1.75rem;
   color: #ffffff;
   line-height: 1.1;
 }
@@ -979,7 +979,16 @@ display: none;
   flex-direction: column;
 }
 
+.main-section {
+  padding: 90px 14px;
+  gap:80px;
+}
 
+.info-links{
+  flex-direction: column-reverse;
+  gap: 8px;
+  align-items: flex-start;
+}
 }
 
 
