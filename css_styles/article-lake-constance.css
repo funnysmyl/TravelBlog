@@ -405,3 +405,31 @@ footer {
   display: flex;
   gap: 16px;
 }
+
+@media screen and (min-width: 1441px) {
+  .gaba-icon img {
+    position: relative;
+    right: -120px;
+  }
+
+  .nav-bar {
+    padding: 30px calc((100% - 1440px)/2);
+    margin-right: 180px;
+  }
+
+  footer {
+    padding: 60px calc((100% - 1440px)/2);
+  }
+
+  .main-section{
+    padding: 80px calc((100% - 1440px)/2);
+  }
+
+
+}
+@media screen and (max-width: 920px){
+  .main-section{
+    padding: 0px 20px;
+  }
+}
+  
