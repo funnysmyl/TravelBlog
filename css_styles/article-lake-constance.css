@@ -409,7 +409,7 @@ footer {
 @media screen and (min-width: 1441px) {
   .gaba-icon img {
     position: relative;
-    right: -180px;
+    right: -120px;
   }
 
   .nav-bar {
@@ -420,10 +420,16 @@ footer {
   footer {
     padding: 60px calc((100% - 1440px)/2);
   }
+
+  .main-section{
+    padding: 80px calc((100% - 1440px)/2);
+  }
+
+
+}
 @media screen and (max-width: 920px){
   .main-section{
     padding: 0px 20px;
   }
 }
   
-}
