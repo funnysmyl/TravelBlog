@@ -420,6 +420,10 @@ footer {
   footer {
     padding: 60px calc((100% - 1440px)/2);
   }
-
+@media screen and (max-width: 920px){
+  .main-section{
+    padding: 0px 20px;
+  }
+}
   
 }

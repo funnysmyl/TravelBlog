@@ -834,10 +834,6 @@ footer {
   padding: 60px 120px;
 }
 
-.info-section {
-  display: ;
-}
-
 .info-links {
   display: flex;
   align-items: center;
@@ -880,12 +876,12 @@ footer {
 @media screen and (min-width: 1441px) {
   .gaba-icon img {
     position: relative;
-    right: -180px;
+    right: -120px;
   }
 
   .nav-bar {
     padding: 30px calc((100% - 1440px)/2);
-    margin-right: 180px;
+    margin-right: 120px;
   }
 
   footer {
@@ -1034,23 +1030,4 @@ footer {
     display: none;
   }
   
-}
-
-
-
-
-@media (width < 1200px) {
-  /* Below Large */
-}
-
-@media (width < 1024px) {
-  /* Below Desktop */
-}
-
-@media (width < 768px) {
-  /* Below Tablet */
-}
-
-@media (width < 480px) {
-  /* Below Mobile Large */
 }
