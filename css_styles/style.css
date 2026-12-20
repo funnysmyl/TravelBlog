@@ -93,7 +93,6 @@
     opacity: 0;
   }
 }
-
 /* --- YELLOW BOX --- */
 
 .landing-section {
@@ -122,7 +121,6 @@
   from {
     transform: scale(0.85);
   }
-
   to {
     transform: scale(1);
   }
@@ -411,15 +409,15 @@
 .highlights>div {
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-direction: row-reverse;
   gap: 8px;
 }
 
 .highlights img {
   display: flex;
-  height: 48px;
+  height: 50px;
   width: 48px;
-  padding: 3.4px 6px;
 }
 
 .highlights-paragraph {
@@ -944,10 +942,6 @@ footer {
     margin-left: 200px;
   }
 
-  .cappadocia-box {
-    position: relative;
-    left: 90px;
-  }
 
   .slider_a {
     height: 650px;
