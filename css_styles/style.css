@@ -9,7 +9,7 @@
 }
 
 .header-section {
-  background-color: #4ea487;
+  background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -51,7 +51,7 @@
   bottom: -4px;
   height: 8px;
 
-  border-bottom: 4px solid #f1c953;
+  border-bottom: 4px solid rgb(241, 201, 83);
   border-radius: 0 0 50% 50%;
 
   opacity: 0;
