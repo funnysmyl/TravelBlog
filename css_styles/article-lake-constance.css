@@ -131,7 +131,7 @@ body {
   background-color: #4EA48733;
   border-radius: 30px;
   width: 280px;
-  height: 350px;
+  height: fit-content;
 }
 
 .author-card img {
@@ -406,10 +406,26 @@ footer {
   gap: 16px;
 }
 
+.menu-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f1c953;
+  display: flex;
+  gap: 3rem;
+  padding: 24px 25px;
+}
+
+.menu-bar img {
+  width: 32px;
+  height: 32px;
+}
+
+
 @media screen and (min-width: 1441px) {
   .gaba-icon img {
     position: relative;
-    right: -120px;
+    right: -180px;
   }
 
   .nav-bar {
@@ -424,12 +440,59 @@ footer {
   .main-section{
     padding: 80px calc((100% - 1440px)/2);
   }
-
-
 }
+
+@media screen and (max-width:1439px) {
+  .gaba-icon img {
+    margin-left: 320px;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+
+  .gaba-icon img {
+    margin-left: 200px;
+  }
+
+  .gaba-icon img {
+    margin-left: 200px;
+  }
+}
+
+@media screen and (max-width: 1180px) {
+  .gaba-icon img {
+    margin-left: 150px;
+  }
+
+  .nav-bar {
+    gap: 80px;
+  }
+}
+
 @media screen and (max-width: 920px){
+   .nav-bar {
+    padding: 5px 16px;
+    gap: 10px;
+  }
+
+  .nav-bar img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .nav-bar>a {
+    display: none;
+  }
+  
   .main-section{
     padding: 0px 20px;
   }
+}
+
+@media  screen and (min-width: 921px) {
+  .menu-section{
+    display: none;
+  }
+  
 }
   
