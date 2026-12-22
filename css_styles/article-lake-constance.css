@@ -130,7 +130,7 @@ body {
   align-items: center;
   background-color: #4EA48733;
   border-radius: 30px;
-  width: 280px;
+  width: 400px;
   height: fit-content;
 }
 
@@ -275,7 +275,7 @@ body {
   border-radius: 30px;
   background-color: #4EA48733;
   padding: 26px 16px;
-  height: 130px;
+  height: fit-content;
 }
 
 .pro-tipps-sticker {
