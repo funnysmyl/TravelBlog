@@ -66,13 +66,14 @@ body {
     background-color: rgb(240, 239, 224);
 }
 
-.background-img {
+.background-img{
     background-image:
         linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)),
         url("../assets/img/articles/article-cartagena/Cartagena\ de\ Indias.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    
 }
 
 .motto-article {
@@ -96,13 +97,6 @@ body {
     gap: 8px;
     background-color: rgb(241, 201, 83);
     border-radius: 15px;
-
-
-
-
-
-
-
 
 }
 
@@ -477,9 +471,24 @@ body {
     border-radius: 5px;
 }
 
-.food-section{
-    background-color: white;
+.background-img-two{
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)),
+        url("../assets/img/articles/article-cartagena/cartagena-schiff.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
+
+.background-img-two .food-section,
+.background-img-two .food-header,
+.background-img-two .food-cards {
+    background-color: transparent;
+}
+/* .food-section{
+    background-color: white;
+   
+} */
 .food-header {
 display: flex;
     justify-content: space-between;
