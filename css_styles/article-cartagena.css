@@ -495,11 +495,12 @@ display: flex;
 }
 .food-header-text>h3 {
     /* display: flex; */
-    
+    color: #c86246;
     font-size: 12px
 }
 
 .food-header-text>h4 {
+    color: #4EA487;
     font-size: 48px;
     padding: 16px 0px 8px 0px;
     
