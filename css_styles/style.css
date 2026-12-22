@@ -4,7 +4,7 @@
 .main-section {
   display: flex;
   flex-direction: column;
-  gap: 120px;
+  gap: 1px;
   padding: 90px 120px;
 }
 
@@ -396,6 +396,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
+  padding-top: 90px;
   gap: 24px;
 }
 
@@ -433,12 +434,14 @@
   font-size: 1.5rem;
   line-height: 110.00000000000001%;
   color: #54370d;
+  padding-bottom: 90px;
 }
 
 .slider {
   display: flex;
   justify-content: center;
   align-items: center;
+  padding-bottom: 90px;
 }
 
 .slider_a {
@@ -566,8 +569,8 @@ box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: center;
-
   gap: 56px;
+  padding-bottom: 90px;
 }
 
 .faq-head {
@@ -920,6 +923,9 @@ footer {
     margin-left: 320px;
   }
 
+.highlights{
+padding-top: 0px;
+}
 
   .yellow-text h3 {
     font-size: 3.75rem;
@@ -1009,6 +1015,19 @@ footer {
 
   .gaba-icon img {
     display: none;
+  }
+
+
+  .highlights{
+    gap: 32px;
+  }
+
+  .faq-section{
+   gap: 32px;
+  }
+  
+  .contact-section{
+    gap: 32px;
   }
 
   .contact-fields {

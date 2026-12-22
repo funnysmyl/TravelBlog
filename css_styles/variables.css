@@ -11,6 +11,7 @@
     --color-grey-light: #F4F4F4;
 
     /* Abstände */
+    --gap-xs: 8px;
     --gap-s: 16px;
     --gap-m: 32px;
     --gap-l: 64px;
