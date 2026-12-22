@@ -1,11 +1,8 @@
-
-
-
 body {
     width: 100%;
     /* padding: 0px 700px; */
-max-width: 1440px;
-margin-inline:auto;
+    max-width: 1440px;
+    margin-inline: auto;
 
 }
 
@@ -18,41 +15,41 @@ margin-inline:auto;
 }
 
 .header-section {
-  background-color: #4ea487;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 100px;
-  width: 100%;
+    background-color: #4ea487;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    width: 100%;
 }
 
 .nav-bar {
-  display: flex;
-  gap: 100px;
-  align-items: center;
-  text-align: center;
-  padding-left: 120px;
-  width: 100%;
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    text-align: center;
+    padding-left: 120px;
+    width: 100%;
 }
 
 
 
 .nav-bar img {
-  width: 72px;
-  height: 72px;
+    width: 72px;
+    height: 72px;
 }
 
 .nav-bar>a {
-  color: rgba(248, 245, 235, 1);
-  font-family: Arima;
-  font-size: 1.5rem;
-  font-weight: 700;
-  text-decoration: none;
+    color: rgba(248, 245, 235, 1);
+    font-family: Arima;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
 }
 
 .gaba-icon img {
-  margin-left: 450px;
-  animation: gaba-hide 2s forwards;
+    margin-left: 450px;
+    animation: gaba-hide 2s forwards;
 
 }
 
@@ -73,14 +70,16 @@ body {
     background-color: rgb(240, 239, 224);
 }
 
-.background-img{
+.background-img {
     background-image:
         linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)),
         url("../assets/img/articles/article-cartagena/Cartagena\ de\ Indias.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+
 }
 
 .motto-article {
@@ -134,8 +133,8 @@ body {
     font-weight: 400;
     line-height: 120%;
     letter-spacing: 0%;
-    
-   
+
+
 }
 
 .headline-icons {
@@ -229,6 +228,7 @@ body {
 
     width: 520px;
     height: 520px;
+    border-radius: 25px;
 
 }
 
@@ -329,7 +329,7 @@ body {
     justify-content: center;
     gap: 70px;
 
-    padding: 60px 144px ;
+    padding: 60px 144px;
 
 
 }
@@ -338,7 +338,7 @@ body {
     display: flex;
     align-items: center;
     border: 0.3px solid rgb(153, 151, 151);
-    border-radius: 10%;
+    border-radius: 25px;
     background-color: white;
     gap: 15px;
     padding: 20px;
@@ -386,7 +386,7 @@ body {
     display: flex;
     align-items: center;
     border: 0.3px solid rgb(153, 151, 151);
-    border-radius: 10%;
+    border-radius: 25px;
     background-color: white;
     gap: 15px;
     padding: 20px;
@@ -434,7 +434,7 @@ body {
     display: flex;
     align-items: center;
     border: 0.3px solid rgb(153, 151, 151);
-    border-radius: 10%;
+    border-radius: 25px;
     background-color: white;
     gap: 15px;
     padding: 20px;
@@ -478,13 +478,15 @@ body {
     border-radius: 5px;
 }
 
-.background-img-two{
-    background-image: 
+.background-img-two {
+    background-image:
         linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)),
         url("../assets/img/articles/article-cartagena/cartagena-schiff.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
 }
 
 .background-img-two .food-section,
@@ -492,12 +494,13 @@ body {
 .background-img-two .food-cards {
     background-color: transparent;
 }
+
 /* .food-section{
     background-color: white;
    
 } */
 .food-header {
-display: flex;
+    display: flex;
     justify-content: space-between;
     align-items: flex-end;
     gap: 32px;
@@ -505,10 +508,11 @@ display: flex;
     background-color: white;
 }
 
-.food-header-text{
+.food-header-text {
     display: flex;
     flex-direction: column;
 }
+
 .food-header-text>h3 {
     /* display: flex; */
     color: #c86246;
@@ -519,7 +523,7 @@ display: flex;
     color: #4EA487;
     font-size: 48px;
     padding: 16px 0px 8px 0px;
-    
+
 
 
 }
@@ -527,7 +531,7 @@ display: flex;
 .food-header-text>p {
     font-size: 18px;
     line-height: 1.5;
-   
+
 }
 
 
@@ -541,11 +545,12 @@ display: flex;
     padding: 6px 12px 6px 12px;
     gap: 4px;
 }
-.four_flavors>img{
+
+.four_flavors>img {
     width: 16px;
 }
 
-.food-cards{
+.food-cards {
     display: flex;
     justify-content: center;
 
@@ -554,146 +559,162 @@ display: flex;
     gap: 45px;
 }
 
-.food-card-one{
+.food-card-one {
     padding: 10px;
 }
-.coastal-icon{
+
+.coastal-icon {
     border-radius: 25px;
     border: 0.5px solid rgb(0, 0, 0, 0.240);
     background-color: beige;
 
     width: 200px;
-    
+
 }
-.coastel-card>h4{
-    font-size: 20px ;
+
+.coastel-card>h4 {
+    font-size: 20px;
     padding: 20px 20px 0px 20px;
 }
-.coastel-card>p{
-font-size:14px ;
-padding: 8px 20px 28px 20px;
+
+.coastel-card>p {
+    font-size: 14px;
+    padding: 8px 20px 28px 20px;
 }
-.coastel-card>a{
+
+.coastel-card>a {
     display: flex;
 
-    
-font-size: 12px;
-padding: 28px 20px 20px 20px;
+
+    font-size: 12px;
+    padding: 28px 20px 20px 20px;
 }
 
 
-.coastal-icon>img{
+.coastal-icon>img {
     width: 200px;
-border-top-left-radius:25px ;
-border-top-right-radius:25px ;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
 }
- 
 
- .food-card-two{
+
+.food-card-two {
     padding: 10px;
 }
-.street-classic-icon{
+
+.street-classic-icon {
     border-radius: 25px;
     border: 0.5px solid rgba(0, 0, 0, 0.240);
     background-color: beige;
 
     width: 200px;
-    
+
 }
-.street-classic-card>h4{
-    font-size: 20px ;
+
+.street-classic-card>h4 {
+    font-size: 20px;
     padding: 20px 20px 0px 20px;
 }
-.street-classic-card>p{
-font-size:14px ;
-padding: 18px 20px 28px 20px;
+
+.street-classic-card>p {
+    font-size: 14px;
+    padding: 18px 20px 28px 20px;
 }
-.street-classic-card>a{
+
+.street-classic-card>a {
     display: flex;
 
-    
-font-size: 12px;
-padding: 60px 20px 20px 20px;
+
+    font-size: 12px;
+    padding: 60px 20px 20px 20px;
 }
 
 
-.street-classic-icon>img{
+.street-classic-icon>img {
     width: 200px;
-    height:200px;
-border-top-left-radius:25px ;
-border-top-right-radius:25px ;
+    height: 200px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
 }
 
 
 
-.food-card-three{
+.food-card-three {
     padding: 10px;
 }
-.Tropical-refreshment-icon{
+
+.Tropical-refreshment-icon {
     border-radius: 25px;
     border: 0.5px solid rgb(0, 0, 0, 0.240);
     background-color: beige;
 
     width: 200px;
-    
+
 }
-.Tropical-refreshment-card>h4{
-    font-size: 20px ;
+
+.Tropical-refreshment-card>h4 {
+    font-size: 20px;
     padding: 20px 20px 0px 20px;
 }
-.Tropical-refreshment-card>p{
-font-size:14px ;
-padding: 8px 20px 28px 20px;
+
+.Tropical-refreshment-card>p {
+    font-size: 14px;
+    padding: 8px 20px 28px 20px;
 }
-.Tropical-refreshment-card>a{
+
+.Tropical-refreshment-card>a {
     display: flex;
 
-    
-font-size: 12px;
-padding: 5px 20px 20px 20px;
+
+    font-size: 12px;
+    padding: 5px 20px 20px 20px;
 }
 
 
-.Tropical-refreshment-icon>img{
+.Tropical-refreshment-icon>img {
     width: 200px;
-border-top-left-radius:25px ;
-border-top-right-radius:25px ;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
 }
 
 
 
-.food-card-four{
+.food-card-four {
     padding: 10px;
 }
-.Heritage-Dish-icon{
+
+.Heritage-Dish-icon {
     border-radius: 25px;
     border: 0.5px solid rgb(0, 0, 0, 0.240);
     background-color: beige;
 
     width: 200px;
-    
+
 }
-.Heritage-Dish-card>h4{
-    font-size: 20px ;
+
+.Heritage-Dish-card>h4 {
+    font-size: 20px;
     padding: 20px 20px 0px 20px;
 }
-.Heritage-Dish-card>p{
-font-size:14px ;
-padding: 8px 20px 28px 20px;
+
+.Heritage-Dish-card>p {
+    font-size: 14px;
+    padding: 8px 20px 28px 20px;
 }
-.Heritage-Dish-card>a{
+
+.Heritage-Dish-card>a {
     display: flex;
 
-    
-font-size: 12px;
-padding: 28px 20px 20px 20px;
+
+    font-size: 12px;
+    padding: 28px 20px 20px 20px;
 }
 
 
-.Heritage-Dish-icon>img{
+.Heritage-Dish-icon>img {
     width: 200px;
-border-top-left-radius:25px ;
-border-top-right-radius:25px ;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
 }
 
 /* footer */
@@ -720,8 +741,8 @@ footer {
     text-decoration: none;
 }
 
-.info-links p{
-     color: #ffffff;
+.info-links p {
+    color: #ffffff;
     font-family: Palanquin;
     font-size: 18px;
     text-decoration: none;
@@ -733,6 +754,13 @@ footer {
 }
 
 
+/* Breakpoints :    480px - 767px
+                 768px - 1023px
+                1024px - 1279px
+                1280px - 1440px */
+
+
+@media screen and (min-width: 768px) and (max-width: 1280px) {}
 
 
 
@@ -741,15 +769,9 @@ footer {
 
 
 
+@media screen and (min-width: 921px) {
+    .menu-section {
+        display: none;
+    }
 
-
-
-
-
-
-@media  screen and (min-width: 921px) {
-  .menu-section{
-    display: none;
-  }
-  
 }
