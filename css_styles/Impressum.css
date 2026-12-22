@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    background-color: rgba(78, 164, 135, 0.65);
+}
+
+
+
+.Impressum-TJM {
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border: 3px solid darkgreen;
+
+    width: 350px;
+    
+}
+#
+.Impressum-TJM>h1{
+    font-size: 24px;
+}
+.Impressum-TJM>p{
+    font-size: 16px;
+    padding: 20px;
+}
+
+.Impressum-TJM>img{
+    
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 20px;
+    width: 150px;
+}
+
+
