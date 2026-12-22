@@ -34,3 +34,43 @@
 }
 
 
+
+
+
+
+
+/* Footer */
+
+footer {
+    background-color: #4ea487;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 60px 120px;
+}
+
+.info-links {
+    display: flex;
+    align-items: center;
+    gap: 72px;
+}
+
+.info-links a {
+    color: #ffffff;
+    font-family: Palanquin;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.info-links p{
+     color: #ffffff;
+    font-family: Palanquin;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.social-media {
+    display: flex;
+    gap: 16px;
+}
