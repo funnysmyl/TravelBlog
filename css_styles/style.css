@@ -91,11 +91,34 @@
     opacity: 0;
   }
 }
+/* --- YELLOW BOX --- */
+
+
+
+.cappadocia-box {
+  position: relative;
+  left: 15.3%;        /* 220 / 1440 */
+}
+
+.cappadocia-box img {
+  display: block;
+  width: 100%;        /* statt 1440px */
+  height: 100%;
+  object-fit: cover;  /* statt contain → keine weißen Balken */
+}
 
 /* --- LANDING / YELLOW BOX --- */
 .landing-section {
   display: flex;
   justify-content: center;
+}
+
+.cappadocia-section {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  aspect-ratio: 1440 / 550;   /* statt height: 550px */
+  overflow: hidden;
 }
 
 .cappadocia-section {

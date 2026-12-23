@@ -243,6 +243,8 @@
 
 .share-action {
   position: relative;   /* Bezugspunkt für den Pfeil -> Button bleibt mittig */
+top: 50px;
+
 }
 
 .share-arrow {

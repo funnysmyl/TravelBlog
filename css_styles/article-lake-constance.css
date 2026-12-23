@@ -70,8 +70,7 @@ body {
 .motto-article {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
-  width: 100%;
+  gap: 40px
 }
 
 .motto-article>div {
@@ -272,6 +271,7 @@ body {
 }
 
 .pro-tipps {
+  position: relative;
   border-radius: 30px;
   background-color: #4EA48733;
   padding: 26px 16px;
@@ -279,9 +279,9 @@ body {
 }
 
 .pro-tipps-sticker {
-  position: relative;
-  bottom: 135px;
-  right: 55px;
+  position: absolute;
+  bottom: 155px;
+  left: -30px;
   display: flex;
   justify-content: center;
   border-radius: 10px;
@@ -486,7 +486,19 @@ footer {
   
   .main-section{
     padding: 0px 20px;
+    gap: 40px;
   }
+
+  .lists-section {
+  gap: 40px;
+  padding: 0px 0px;
+}
+
+  .motto-article {
+  align-items: center;
+  flex-direction: column;
+  gap: 16px
+}
 }
 
 @media  screen and (min-width: 921px) {
