@@ -6,7 +6,8 @@
 .main-section {
   display: flex;
   flex-direction: column;
-  padding: 90px 120px;
+  padding: 0px 120px;
+  padding-bottom: 90px;
 }
 
 /* --- HEADER & NAVIGATION --- */
@@ -829,6 +830,7 @@ footer {
 
   .main-section {
     padding: 0 calc((100% - 1440px) / 2);
+    padding-bottom: 90px;
   }
 
   .gaba-icon img {
@@ -931,10 +933,10 @@ footer {
     height: 56px;
   }
 
-  .nav-bar,  a,
+  /* .nav-bar,  a,
   .gaba-icon img {
     display: none;
-  }
+  } */
 
   .highlights,
   .faq-section,

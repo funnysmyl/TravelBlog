@@ -502,10 +502,10 @@ footer {
     height: 56px;
   }
 
-  .nav-bar a,
+  /* .nav-bar a,
   .gaba-icon img {
     display: none;
-  }
+  } */
 
 
   
@@ -617,9 +617,9 @@ footer {
   }
 }
 
-@media screen and (min-width: 921px) {
+/* @media screen and (min-width: 921px) {
   .menu-section {
     display: none;
   }
 
-}
+} */
