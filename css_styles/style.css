@@ -933,10 +933,10 @@ footer {
     height: 56px;
   }
 
-  /* .nav-bar,  a,
+  .nav-bar > a:not(.nav-logo),
   .gaba-icon img {
     display: none;
-  } */
+  }
 
   .highlights,
   .faq-section,
