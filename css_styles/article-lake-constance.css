@@ -13,12 +13,9 @@ body {
 }
 
 .header-section {
-  background-color: #4ea487;
+  background-color: rgb(78, 164, 135);
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 100px;
-  width: 100%;
+  justify-content: center;
 }
 
 .nav-bar {
@@ -27,7 +24,6 @@ body {
   align-items: center;
   text-align: center;
   padding: 30px;
-  width: 100%;
 }
 
 .nav-bar img {
@@ -35,30 +31,67 @@ body {
   height: 72px;
 }
 
-.nav-bar>a {
+.nav-bar > a {
   color: rgba(248, 245, 235, 1);
-  font-family: Arima;
+  font-family: "Arima", sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
 }
 
+/* Hover-Swoosh nur für die Section-Links (nicht für das Logo) */
+.nav-bar > a[href^="#"] {
+  position: relative;
+}
+
+.nav-bar > a[href^="#"]::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  height: 8px;
+  border-bottom: 4px solid rgb(241, 201, 83);
+  border-radius: 0 0 50% 50%;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.nav-bar > a[href^="#"]:hover::after {
+  opacity: 1;
+}
+
+/* Jede Linie etwas anders geneigt und geschwungen */
+.nav-bar > a[href="#highlight-section"]::after {
+  border-radius: 0 0 70% 30%;
+  transform: rotate(2deg);
+}
+
+.nav-bar > a[href="#faq-section"]::after {
+  border-radius: 0 0 30% 70%;
+  transform: rotate(-3deg);
+}
+
+.nav-bar > a[href="#contact"]::after {
+  border-radius: 0 0 45% 60%;
+  transform: rotate(-1deg);
+}
+
 .gaba-icon img {
   margin-left: 450px;
   animation: gaba-hide 2s forwards;
-
 }
 
-/* Trololol */
 @keyframes gaba-hide {
   from {
     opacity: 1;
   }
-
   to {
     opacity: 0;
   }
 }
+
+/* --- YELLOW BOX --- */
 
 body {
   display: block;
@@ -441,9 +474,9 @@ footer {
     right: -180px;
   }
 
-  .nav-bar {
-    padding: 30px calc((100% - 1440px)/2);
-    margin-right: 180px;
+    .nav-bar {
+    padding: 30px calc((100% - 1440px) / 2);
+    margin-right: 120px;
   }
 
   footer {
@@ -457,14 +490,17 @@ footer {
 
 @media screen and (max-width:1439px) {
   .gaba-icon img {
-    margin-left: 320px;
+    margin-left: 450px;
   }
 }
 
 @media screen and (max-width: 1320px) {
   .nav-bar {
     padding: 30px 20px;
-    margin-right: 0;
+  }
+
+  .gaba-icon img {
+    margin-left: 400px;
   }
   
 }
@@ -476,13 +512,13 @@ footer {
   }
 
   .gaba-icon img {
-    margin-left: 200px;
+    margin-left: 350px;
   }
 }
 
 @media screen and (max-width: 1180px) {
   .gaba-icon img {
-    margin-left: 150px;
+    margin-left: 200px;
   }
 
   .nav-bar {
@@ -500,9 +536,15 @@ footer {
 }
 
 @media screen and (max-width: 920px) {
+ 
+  .header-section {
+  justify-content: center;
+}
+ 
   .nav-bar {
     padding: 5px 16px;
     gap: 10px;
+  
   }
 
   .nav-bar img {
@@ -510,7 +552,7 @@ footer {
     height: 56px;
   }
 
- .nav-bar > a:not(.nav-logo),
+  .nav-bar > a:not(.nav-logo),
   .gaba-icon img {
     display: none;
   }
