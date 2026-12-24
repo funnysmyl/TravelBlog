@@ -374,36 +374,55 @@ body {
 
 }
 
+
+
+
+
 .follow-me-section {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 90px;
+  gap: 8px;
 }
 
-.follow-me p {
+.follow-me-section p {
   color: #54370D;
   font-family: 'Arima';
   font-size: 1.5rem;
   font-weight: 500;
+  width: auto;
+  text-align: center;
 }
 
-
-.follow-me-action{
+.follow-action{
   position: relative;
   top: 50px;
 }
 
 .follow-me-arrow{
-  position: absolute;
-  /* right: 100%; */
-  bottom: -163%;
-  left: 290px;
+   position: absolute;
+  right: 150%;
+  bottom: 70%;
   width: 80px;
   margin-right: 8px;
 }
 
+.follow-me-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background-color: #4EA487;
+  color: #F1C953;
+  margin-bottom: 50px;
+}
+
+.follow-me-button img {
+  width: 20px;
+  height: 20px;
+}
 
 
 
@@ -628,9 +647,16 @@ footer {
  line-height: 120%;
 }
 
-.follow-me p{
- font-size: 1rem;
- line-height: 120%;
+.follow-me-section p {
+  font-size: 1.125rem;
+}
+
+.follow-me-arrow{
+   position: absolute;
+  right: 135%;
+  bottom: 80%;
+  width: 50px;
+  margin-right: -40px;
 }
 
   .info-links, .info-links a {
