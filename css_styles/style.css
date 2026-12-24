@@ -828,7 +828,7 @@ footer {
   }
 
   .main-section {
-    padding: 0 calc((100% - 1440px) / 2) 90px;
+    padding: 0 calc((100% - 1440px) / 2);
   }
 
   .gaba-icon img {
@@ -931,7 +931,7 @@ footer {
     height: 56px;
   }
 
-  .nav-bar > a,
+  .nav-bar,  a,
   .gaba-icon img {
     display: none;
   }

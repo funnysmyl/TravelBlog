@@ -80,20 +80,20 @@ body {
 }
 
 .motto-h-two {
-  font-size: 2.0rem;
+  font-size: 2.5rem;
   font-family: 'Palanquin';
   line-height: 120%;
   letter-spacing: 0%;
 }
 
 .motto-h-three {
-  font-size: 3rem;
+  font-size: 4rem;
   line-height: 120%;
   letter-spacing: 0%;
 }
 
 .motto-p-tag {
-  font-size: 1.5rem;
+  font-size: 2rem;
   font-weight: 400;
   line-height: 120%;
   letter-spacing: 0%;
@@ -111,7 +111,7 @@ body {
   gap: 8px;
   align-items: center;
   font-family: 'palanquin';
-  font-size: 1rem;
+  font-size: 1.5rem;
 }
 
 .headline-icons img {
@@ -185,7 +185,7 @@ body {
   text-align: center;
 }
 
-.slider-wrapper h3{
+.slider-wrapper h3 {
   color: #54370D;
   font-family: 'Arima';
   font-size: 2rem;
@@ -199,7 +199,7 @@ body {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
-  border-top-right-radius: 100px;
+  border-radius: 30px;
 }
 
 .slider img {
@@ -262,12 +262,19 @@ body {
 
 .organized-list ol {
   display: flex;
+  
   flex-direction: column;
   gap: 4px;
 }
 
 .organized-list p {
   padding-bottom: 20px;
+}
+
+.organized-list li{
+  font-family: 'palanquin';
+  font-weight: 400;
+  line-height: 120%;
 }
 
 .pro-tipps {
@@ -318,6 +325,12 @@ body {
   color: #4EA487;
   font-weight: 700;
   text-decoration: none;
+}
+
+.pro-tipps li{
+  font-family: 'palanquin';
+  font-size: 1.5rem;
+  line-height: 120%;
 }
 
 .article-last {
@@ -437,7 +450,7 @@ footer {
     padding: 60px calc((100% - 1440px)/2);
   }
 
-  .main-section{
+  .main-section {
     padding: 80px calc((100% - 1440px)/2);
   }
 }
@@ -467,11 +480,20 @@ footer {
   .nav-bar {
     gap: 80px;
   }
+
+  .headline-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
-@media screen and (max-width: 920px){
-   .nav-bar {
-    padding: 5px 16px;
+
+
+}
+
+@media screen and (max-width: 920px) {
+  .nav-bar {
+    padding: 50px 16px;
     gap: 10px;
   }
 
@@ -480,31 +502,124 @@ footer {
     height: 56px;
   }
 
-  .nav-bar>a {
+  .nav-bar a,
+  .gaba-icon img {
     display: none;
   }
+
+
   
-  .main-section{
+  .main-section {
     padding: 0px 20px;
+    padding-bottom: 90px;
     gap: 40px;
   }
 
-  .lists-section {
-  gap: 40px;
-  padding: 0px 0px;
+
+
+
+.motto-h-two {
+  font-size: 1.25rem;
 }
+
+.motto-h-three {
+  font-size: 2.5rem;
+}
+
+.motto-p-tag {
+  font-size: 1.1rem;
+}
+
+  .lists-section {
+    gap: 40px;
+    padding: 0px 0px;
+  }
 
   .motto-article {
-  align-items: center;
-  flex-direction: column;
-  gap: 16px
-}
+    align-items: center;
+    flex-direction: column;
+    gap: 16px
+  }
+
+.headline-icons li{
+   font-size: 1rem;
+  line-height: 120%;
 }
 
-@media  screen and (min-width: 921px) {
-  .menu-section{
+
+.author-card {
+  width: fit-content;
+  padding: 16px 8px;
+}
+
+.author-card h5 {
+  font-size: 1rem;
+}
+
+.author-card>p {
+  text-align: center;
+}
+
+  .slider-wrapper h3 {
+  font-size: 1.25rem;
+  padding-bottom: 16px;
+}
+
+.slider-lake-constance {
+ aspect-ratio: 4/3;
+  border-radius: 30px;
+}
+
+.article-one p{
+  font-size: 1rem;
+}
+
+.organized-list ol{
+  padding-left: 16px;
+}
+
+.pro-tipps-main{
+  padding-left: 5%;
+}
+
+.pro-tipps li {
+  font-family: 'palanquin';
+ font-size: 1rem;
+ line-height: 120%;
+}
+
+.article-last {
+    font-family: 'palanquin';
+ font-size: 1rem;
+ line-height: 120%;
+}
+
+.follow-me p{
+ font-size: 1rem;
+ line-height: 120%;
+}
+
+  .info-links, .info-links a {
+    flex-direction: column-reverse;
+    font-size: 1rem;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .social-media img {
+    width: 24px;
+    height: 24px;
+  }
+
+  footer {
+    padding: 30px 24px;
+    align-items: flex-end;
+  }
+}
+
+@media screen and (min-width: 921px) {
+  .menu-section {
     display: none;
   }
-  
+
 }
-  
