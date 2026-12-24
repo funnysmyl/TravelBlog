@@ -15,82 +15,53 @@ body {
 }
 
 .header-section {
-  background-color: rgb(78, 164, 135);
-  display: flex;
-  justify-content: center;
+    background-color: #4ea487;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    width: 100%;
 }
 
 .nav-bar {
-  display: flex;
-  gap: 100px;
-  align-items: center;
-  text-align: center;
-  padding: 30px;
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    text-align: center;
+    padding-left: 120px;
+    width: 100%;
 }
+
+
 
 .nav-bar img {
-  width: 72px;
-  height: 72px;
+    width: 72px;
+    height: 72px;
 }
 
-.nav-bar > a {
-  color: rgba(248, 245, 235, 1);
-  font-family: "Arima", sans-serif;
-  font-size: 1.5rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-/* Hover-Swoosh nur für die Section-Links (nicht für das Logo) */
-.nav-bar > a[href^="#"] {
-  position: relative;
-}
-
-.nav-bar > a[href^="#"]::after {
-  content: "";
-  position: absolute;
-  left: -4px;
-  right: -4px;
-  bottom: -4px;
-  height: 8px;
-  border-bottom: 4px solid rgb(241, 201, 83);
-  border-radius: 0 0 50% 50%;
-  opacity: 0;
-  transition: opacity 0.3s ease-in-out;
-}
-
-.nav-bar > a[href^="#"]:hover::after {
-  opacity: 1;
-}
-
-/* Jede Linie etwas anders geneigt und geschwungen */
-.nav-bar > a[href="#highlight-section"]::after {
-  border-radius: 0 0 70% 30%;
-  transform: rotate(2deg);
-}
-
-.nav-bar > a[href="#faq-section"]::after {
-  border-radius: 0 0 30% 70%;
-  transform: rotate(-3deg);
-}
-
-.nav-bar > a[href="#contact"]::after {
-  border-radius: 0 0 45% 60%;
-  transform: rotate(-1deg);
+.nav-bar>a {
+    color: rgba(248, 245, 235, 1);
+    font-family: Arima;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
 }
 
 .gaba-icon img {
-  margin-left: 580px;
-  animation: gaba-hide 2s forwards;
+    margin-left: 450px;
+    animation: gaba-hide 2s forwards;
+
 }
 
+/* Trololol */
 @keyframes gaba-hide {
-  from {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
-  }
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
 }
 
 body {
