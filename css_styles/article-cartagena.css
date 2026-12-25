@@ -725,7 +725,7 @@ footer {
     justify-content: space-between;
     align-items: center;
     gap: 10px;
-    padding: 60px 120px;
+    padding: 0px 120px;
 }
 
 .info-links {
@@ -763,6 +763,100 @@ footer {
 /* @media screen and (min-width: 768px) and (max-width: 1280px) {} */
 
 
+@media screen and (min-width:320px) and (max-width: 767px) {
+
+    .header-section{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    .main-section{
+        z-index: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0px 40px;
+    }
+.motto-article {
+    display: flex;
+    flex-direction: column;
+    
+}
+.motto-article h1 {
+    font-size: 40px;
+    padding-top: 20px;
+}
+
+.motto-article p{
+    font-size: 18px;
+    width: 100%;
+
+}
+.motto-article ul{
+    padding-bottom: 40px;
+}
+
+.headline-icons{
+    display: grid;
+    grid-template-columns:repeat(2,max-content) ;
+    gap: 12px;
+    justify-content: center;
+}
+
+
+.author-card {
+    padding: 60px;
+    width:100%;
+    height: fit-content;
+}
+.location{
+    display: flex;
+    justify-content: center;
+    transform: translateX(0%);
+    
+    
+    
+}
+.slider-section{
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+
+.slider-text>p:first-of-type::first-letter {
+    float: left;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.4;
+    padding-right: 4px;
+    padding-top: 1px;
+    color: #4EA487;
+}
+}
+
+@media screen and (min-width:768px) and (max-width:1023px) {
+    
+
+}
+@media screen and (min-width:1024px) and (max-width:1279px) {
+    
+
+}
+@media screen and (min-width:1280px) and (max-width:1440px) {
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
 @media screen and (min-width: 1441px) {
   .gaba-icon img {
     position: relative;
@@ -778,9 +872,7 @@ footer {
     padding: 60px calc((100% - 1440px)/2);
   }
 
-  .main-section {
-    padding: 80px calc((100% - 1440px)/2);
-  }
+  
 }
 
 
