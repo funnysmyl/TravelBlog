@@ -374,10 +374,6 @@ body {
 
 }
 
-
-
-
-
 .follow-me-section {
   display: flex;
   flex-direction: column;
@@ -402,29 +398,88 @@ body {
 
 .follow-me-arrow{
    position: absolute;
-  right: 150%;
+  right: 170%;
   bottom: 70%;
   width: 80px;
-  margin-right: 8px;
 }
 
 .follow-me-button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  border: none;
+  color:#F1C953;
   background-color: #4EA487;
-  color: #F1C953;
-  margin-bottom: 50px;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 10px 24px;
+  font-size: 1.5rem;
+  list-style: none;
+  cursor: pointer;
 }
 
-.follow-me-button img {
-  width: 20px;
-  height: 20px;
+.follow-me-button::-webkit-details-marker {
+  display: none;
+}
+
+.share-menu {
+  --slide: 40px;             
+  position: relative;
+  display: inline-block;
 }
 
 
+.share-menu .follow-me-button {
+  transition: transform .35s ease;
+}
+details[open] .follow-me-button {
+  transform: translateX(calc(-1 * var(--slide)));
+}
+
+
+.follow-me-button .icon-yellow {
+  transition: width .35s ease, opacity .2s ease;
+  overflow: hidden;
+}
+details[open] .follow-me-button .icon-yellow {
+  width: 0;
+  opacity: 0;
+}
+
+details:not([open]) .share-panel { display: none; }
+
+.share-panel {
+  position: absolute;
+  top: 50%;
+  left: calc(100% - var(--slide));
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+  margin-left: 8px;
+}
+details[open] .share-panel {
+  animation: share-in .3s ease both;
+}
+@keyframes share-in {
+  from { opacity: 0; transform: translateY(-50%) translateX(-12px); }
+  to   { opacity: 1; transform: translateY(-50%) translateX(0); }
+}
+
+.share-panel img { width: 24px; height: 24px; }
+
+.share-links {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  gap: 2px;
+}
+
+.share-links a {
+  color: #4EA487;
+  font-size: 18px;
+  font-family: 'arima';
+}
 
 /* footer */
 
@@ -653,10 +708,12 @@ footer {
 
 .follow-me-arrow{
    position: absolute;
-  right: 135%;
-  bottom: 80%;
+  right: 170%;
+  bottom: 100%;
+  height: 30px;
   width: 50px;
-  margin-right: -40px;
+  margin-right: -50px;
+  transform: rotate(30deg);
 }
 
   .info-links, .info-links a {
@@ -682,4 +739,14 @@ footer {
     display: none;
   }
 
+}
+
+@media screen and (max-width:400px){
+  .follow-me-arrow{
+    right: 165%;
+    width: 40px;
+
+
+}
+  
 }
