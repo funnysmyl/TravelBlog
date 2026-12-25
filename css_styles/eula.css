@@ -1,11 +1,19 @@
 body { 
-    
+    display: block;
+    flex-direction: column;  
+    justify-content: center;
     background-color: rgb(240, 239, 224);
+     height: 100dvh;
+}
+
+.header-section{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
 }
 
 .main-section{
-    padding-top: 90px;
-    height: auto;
+ padding: 90px;
 }
 
 .list-section{
@@ -142,3 +150,4 @@ details[open] .share-panel {
   font-size: 18px;
   font-family: 'arima';
 }
+
