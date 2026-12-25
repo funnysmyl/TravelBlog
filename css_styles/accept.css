@@ -1,0 +1,43 @@
+body { 
+    
+    background-color: rgb(240, 239, 224);
+}
+
+.main-section{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 90px;
+
+}
+
+.list-section{
+     display: flex;
+     flex-direction: column;
+    text-align: center;
+    gap: 60px;
+     width: fit-content;
+    height: fit-content;
+}
+
+.list-section h3{
+    color: rgb(78, 164, 135);
+    font-family: 'Arima';
+    font-size: 2rem;
+    text-decoration: underline;
+}
+
+.list-section a{
+     background-color: rgba(78, 164, 135, 0.923);
+     border-radius: 40px;
+     display: flex;
+     flex-direction: column;
+     align-content: center;
+    color:rgb(241, 201, 83);
+    font-family: 'palanquin';
+    font-size: 1.5rem;
+    text-decoration: none;
+    padding: 8px;
+}

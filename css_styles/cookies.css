@@ -1,0 +1,143 @@
+body { 
+    
+    background-color: rgb(240, 239, 224);
+}
+
+.main-section{
+    padding-top: 90px;
+}
+
+.list-section{
+     display: flex;
+    flex-direction: column;
+    gap: 60px;
+     width: fit-content;
+    height: fit-content;
+}
+
+.list-section h3{
+    color: rgb(78, 164, 135);
+    font-family: 'Arima';
+    font-size: 2rem;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.list-section ol{
+    background-color: rgba(78, 164, 135, 0.402);
+    border-radius: 40px;
+     display: flex;
+    flex-direction: column;
+    gap: 8px;
+   padding: 55px;
+}
+
+.list-section li{
+    font-family: 'palanquin';
+    line-height: 120%;
+    font-size: 1.5rem;
+   margin-left: 8px;
+}
+
+
+.follow-me-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.follow-me-section p {
+  color: #54370D;
+  font-family: 'Arima';
+  font-size: 1.5rem;
+  font-weight: 500;
+  width: auto;
+  text-align: center;
+}
+
+.follow-action{
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+
+.follow-me-button {
+  color:#F1C953;
+  background-color: #4EA487;
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 10px 24px;
+  font-size: 1.5rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.follow-me-button::-webkit-details-marker {
+  display: none;
+}
+
+.share-menu {
+  --slide: 40px;             
+  position: relative;
+  display: inline-block;
+}
+
+
+.share-menu .follow-me-button {
+  transition: transform .35s ease;
+}
+details[open] .follow-me-button {
+  transform: translateX(calc(-1 * var(--slide)));
+}
+
+
+.follow-me-button .icon-yellow {
+  transition: width .35s ease, opacity .2s ease;
+  overflow: hidden;
+}
+details[open] .follow-me-button .icon-yellow {
+  width: 0;
+  opacity: 0;
+}
+
+details:not([open]) .share-panel { display: none; }
+
+.share-panel {
+  position: absolute;
+  top: 50%;
+  left: calc(100% - var(--slide));
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+  margin-left: 8px;
+}
+details[open] .share-panel {
+  animation: share-in .3s ease both;
+}
+@keyframes share-in {
+  from { opacity: 0; transform: translateY(-50%) translateX(-12px); }
+  to   { opacity: 1; transform: translateY(-50%) translateX(0); }
+}
+
+.share-panel img { width: 24px; height: 24px; }
+
+.share-links {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  gap: 2px;
+}
+
+.share-links a {
+  color: #4EA487;
+  font-size: 18px;
+  font-family: 'arima';
+}
