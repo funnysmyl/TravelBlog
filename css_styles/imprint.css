@@ -36,7 +36,35 @@
 
 
 
+.imprint-dave{
 
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border: 3px solid darkgreen;
+
+    width: 350px;
+    
+}
+
+.imprint-dave>h1{
+    font-size: 24px;
+}
+.imprint-dave>p{
+    font-size: 16px;
+    padding: 20px;
+}
+
+.imprint-dave>img{
+    
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 20px;
+    height: 200px;
+    width: 150px;
+    object-fit: cover;
+}
 
 
 /* Footer */
