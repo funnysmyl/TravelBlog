@@ -1,35 +1,28 @@
 .header-section {
-  justify-content: flex-start;
-  padding: 32px 146px 24px calc(max(50% - 720px, 120px) + 26px);
+    background-color: #4ea487;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    width: 100%;
 }
 
-.header {
-  width: 561px;
-  height: 72px;
+.nav-bar {
   display: flex;
+  gap: 100px;
   align-items: center;
-  gap: 102px;
+  text-align: center;
+  padding: 30px;
 }
 
-.nav-bar ul {
-  display: flex;
-  align-items: center;
-  gap: 72px;
-  list-style-type: none;
-  padding: 0;
-}
-
-.nav-bar a {
-  text-decoration: none;
-}
-.header img {
+.nav-bar img {
   width: 72px;
   height: 72px;
 }
 
-.nav-bar a {
+.nav-bar > a {
   color: rgba(248, 245, 235, 1);
-  font-family: Arima;
+  font-family: "Arima", sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
