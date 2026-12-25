@@ -36,13 +36,15 @@ body {
   height: 72px;
 }
 
-.nav-bar > a {
+.nav-bar > label {
   color: rgba(248, 245, 235, 1);
   font-family: "Arima", sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
 }
+
+
 
 
 
@@ -788,9 +790,9 @@ footer {
   }
 }
 
-@media screen and (min-width: 921px) {
+/* @media screen and (min-width: 921px) {
     .menu-section {
         display: none;
     }
 
-}
+} */

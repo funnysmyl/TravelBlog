@@ -23,7 +23,10 @@
   align-items: center;
   text-align: center;
   padding: 30px;
+  
 }
+
+
 
 .nav-bar img {
   width: 72px;
@@ -36,10 +39,13 @@
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
+ 
 }
-.nav-bar>a:hover{
+
+
+/* .nav-bar>a:hover{
   color: rgb(241, 201, 83);
-}
+} */
 
 .nav-bar > a:not(.nav-logo) {
   position: relative;
@@ -59,16 +65,31 @@
   color:rgb(241, 201, 83);
 }
 
-.nav-bar > a:not(.nav-logo):hover::after {
+
+
+.nav-bar > a[href*="#"]:hover::after {
   opacity: 1;
+ 
 }
+
+
 
 /* Jede Linie etwas anders geneigt und geschwungen */
 .nav-bar > a[href*="#highlight-section"]::after {
   border-radius: 0 0 70% 30%;
   transform: rotate(2deg);
+  
  
 }
+
+.nav-bar > a[href*="#"]:focus {
+  color: rgb(241, 201, 83);
+}
+
+.nav-bar > a[href*="#"]:focus::after {
+  opacity: 1;
+}
+
 
 .nav-bar > a[href*="#faq-section"]::after {
   border-radius: 0 0 30% 70%;
