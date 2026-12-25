@@ -40,11 +40,11 @@ body {
 }
 
 /* Hover-Swoosh nur für die Section-Links (nicht für das Logo) */
-.nav-bar > a[href^="#"] {
+.nav-bar > a:not(.nav-logo) {
   position: relative;
 }
 
-.nav-bar > a[href^="#"]::after {
+.nav-bar > a:not(.nav-logo)::after {
   content: "";
   position: absolute;
   left: -4px;
@@ -57,7 +57,7 @@ body {
   transition: opacity 0.3s ease-in-out;
 }
 
-.nav-bar > a[href^="#"]:hover::after {
+.nav-bar > a:not(.nav-logo):hover::after {
   opacity: 1;
 }
 

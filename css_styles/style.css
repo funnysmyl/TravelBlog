@@ -41,12 +41,11 @@
   color: rgb(241, 201, 83);
 }
 
-/* Hover-Swoosh nur für die Section-Links (nicht für das Logo) */
-.nav-bar > a[href*="#"] {
+.nav-bar > a:not(.nav-logo) {
   position: relative;
 }
 
-.nav-bar > a[href*="#"]::after {
+.nav-bar > a:not(.nav-logo)::after {
   content: "";
   position: absolute;
   left: -4px;
@@ -60,7 +59,7 @@
   color:rgb(241, 201, 83);
 }
 
-.nav-bar > a[href*="#"]:hover::after {
+.nav-bar > a:not(.nav-logo):hover::after {
   opacity: 1;
 }
 
@@ -68,7 +67,6 @@
 .nav-bar > a[href*="#highlight-section"]::after {
   border-radius: 0 0 70% 30%;
   transform: rotate(2deg);
-  c
  
 }
 
@@ -81,6 +79,7 @@
   border-radius: 0 0 45% 60%;
   transform: rotate(-1deg);
 }
+
 
 .gaba-icon img {
   margin-left: 580px;
