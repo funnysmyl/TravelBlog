@@ -587,8 +587,6 @@ footer {
   gap: 16px;
 }
 
-
-
 }
 
 @media screen and (max-width: 920px) {
@@ -613,16 +611,11 @@ footer {
     display: none;
   }
 
-
-  
   .main-section {
     padding: 0px 20px;
     padding-bottom: 90px;
     gap: 40px;
   }
-
-
-
 
 .motto-h-two {
   font-size: 1.25rem;
