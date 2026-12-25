@@ -4,8 +4,7 @@
 }
 
 
-
-.Impressum-TJM {
+.imprint-tjm {
 
     display: flex;
     justify-content: center;
@@ -16,15 +15,15 @@
     
 }
 
-.Impressum-TJM>h1{
+.imprint-tjm>h1{
     font-size: 24px;
 }
-.Impressum-TJM>p{
+.imprint-tjm>p{
     font-size: 16px;
     padding: 20px;
 }
 
-.Impressum-TJM>img{
+.imprint-tjm>img{
     
     display: flex;
     justify-content: center;
