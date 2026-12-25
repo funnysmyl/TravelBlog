@@ -1,5 +1,5 @@
 body {
- 
+
 }
 
 .main-section {
@@ -7,13 +7,15 @@ body {
   flex-direction: column;
   justify-content: center;
   gap: 90px;
-  padding: 90px 100px;
+  padding: 0px 100px;
 }
 
 .header-section {
   background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: center;
+  
+  
 }
 
 .nav-bar {
@@ -90,12 +92,6 @@ body {
 }
 
 /* --- YELLOW BOX --- */
-
-body {
-  display: block;
-  /* padding: 0px calc(1440px / 2); */
-  height: 100dvh;
-}
 
 
 .motto-article {
@@ -223,11 +219,14 @@ body {
 
 .slider-lake-constance {
   display: flex;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 9 ;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
+  scrollbar-width: none;
   box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
   border-radius: 30px;
+  
+
 }
 
 .slider img {
@@ -378,6 +377,7 @@ body {
   align-items: center;
   text-align: center;
   gap: 8px;
+  padding-bottom: 120px;
 }
 
 .follow-me-section p {
@@ -395,7 +395,7 @@ body {
 }
 
 .follow-me-arrow{
-   position: absolute;
+  position: absolute;
   right: 170%;
   bottom: 70%;
   width: 80px;
@@ -432,7 +432,6 @@ body {
 details[open] .follow-me-button {
   transform: translateX(calc(-1 * var(--slide)));
 }
-
 
 .follow-me-button .icon-yellow {
   transition: width .35s ease, opacity .2s ease;
@@ -487,7 +486,7 @@ footer {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  padding: 60px 120px;
+  padding: 0px 120px;
 }
 
 .info-links {

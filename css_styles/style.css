@@ -1,6 +1,11 @@
 /* --- HAUPT-LAYOUT MIT KLASSEN --- */
 
-
+body {
+  background-color: rgb(240, 239, 224);
+  min-height: 100dvh; 
+  display: flex; 
+  flex-direction: column; 
+}
 
 /* --- GLOBAL & MAIN --- */
 .main-section {
@@ -8,7 +13,6 @@
   flex-direction: column;
   padding: 0px 120px;
   padding-bottom: 90px;
-  /* height: 100dvh; */
 }
 
 /* --- HEADER & NAVIGATION --- */
@@ -30,8 +34,6 @@
     padding-bottom: 0;
 }
 
-
-
 .nav-bar img {
   width: 72px;
   height: 72px;
@@ -43,9 +45,7 @@
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
- 
 }
-
 
 /* .nav-bar>a:hover{
   color: rgb(241, 201, 83);
@@ -738,6 +738,7 @@ figure > img {
   align-items: center;
   gap: 64px;
   margin-top: 24px;
+  margin-bottom: 60px;
 }
 
 .policy-checkbox {
@@ -808,7 +809,7 @@ footer {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  padding: 60px 120px;
+  margin-top: auto;
 }
 
 .info-links {
@@ -844,6 +845,8 @@ footer {
   width: 32px;
   height: 32px;
 }
+
+
 
 /* --- RESPONSIVE DESIGN --- */
 

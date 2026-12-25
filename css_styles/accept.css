@@ -1,19 +1,17 @@
 body { 
-    display: block;
+    display: flex;
     flex-direction: column;  
     justify-content: center;
     background-color: rgb(240, 239, 224);
+    min-height: 100dvh; 
 }
 
 .main-section{
-
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    padding-top: 90px;
-    height: 100dvh;
-
+    margin-top: auto;
 }
 
 .list-section{
@@ -29,7 +27,7 @@ body {
     color: rgb(78, 164, 135);
     font-family: 'Arima';
     font-size: 2rem;
-    text-decoration: underline;
+    text-decoration: none;
 }
 
 .list-section a{
@@ -50,7 +48,6 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  
   gap: 10px;
   padding: 60px 120px;
 }
@@ -87,4 +84,8 @@ footer {
 .menu-bar img {
   width: 32px;
   height: 32px;
+}
+
+footer{
+  margin-top: auto;
 }
