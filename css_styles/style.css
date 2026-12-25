@@ -78,8 +78,6 @@
 .nav-bar > a[href*="#highlight-section"]::after {
   border-radius: 0 0 70% 30%;
   transform: rotate(2deg);
-  
- 
 }
 
 .nav-bar > a[href*="#"]:focus {
