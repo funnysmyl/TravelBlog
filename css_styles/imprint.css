@@ -24,7 +24,7 @@ body {
     background-image: url(/assets/img/sidepages/map.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    background-color: rgba(78, 164, 135, 0.65);
+    background-color: rgb(240, 239, 224);
     border-radius: 50px;
     display: flex;
     justify-content: center;

@@ -2,7 +2,7 @@ body {
     display: flex;
     flex-direction: column;  
     justify-content: center;
-    background-color: rgb(240, 239, 224);
+   background-color: rgb(240, 239, 224);
     min-height: 100dvh; 
 }
 
