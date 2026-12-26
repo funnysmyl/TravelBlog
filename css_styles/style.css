@@ -810,6 +810,7 @@ footer {
   align-items: center;
   gap: 10px;
   margin-top: auto;
+  padding: 60px 120px;
 }
 
 .info-links {
