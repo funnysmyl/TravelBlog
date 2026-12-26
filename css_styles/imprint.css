@@ -21,7 +21,7 @@ body {
 
 
 .card-section {
-    background-image: url(/assets/img/sidepages/map.jpg);
+    background-image: url(../assets/img/sidepages/map.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-color: rgb(240, 239, 224);
