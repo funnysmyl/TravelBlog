@@ -1,70 +1,79 @@
 * {
     margin: 0;
+}
+
+body {
+    background-color: rgba(231, 202, 164, 0.778);
+ min-height: 100dvh; 
+}
+
+.gaba-icon img {
+  margin-left: 480px;
+  animation: gaba-hide 2s forwards;
+}
+
+.main-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto
+}
+
+
+.card-section {
+    background-image: url(/assets/img/sidepages/map.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
     background-color: rgba(78, 164, 135, 0.65);
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 50px;
+    padding: 15%;
 }
 
+.card-wrapper {
 
-.imprint-tjm {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
 
+.imprint-card {
     display: flex;
     justify-content: center;
     flex-direction: column;
-    border: 3px solid darkgreen;
-
-    width: 350px;
-    
+    background-color: #ece5c3c6;
+    border: 2px solid rgba(78, 164, 135, 0.65);
+    border-radius: 50px;
+    width: fit-content;
 }
 
-.imprint-tjm>h1{
-    font-size: 24px;
-}
-.imprint-tjm>p{
+
+.imprint-card >p {
     font-size: 16px;
-    padding: 20px;
+    padding: 16px;
 }
 
-.imprint-tjm>img{
-    
+.imprint-card >img {
     display: flex;
     justify-content: center;
     align-content: center;
+    border-radius: 50px;
     padding: 20px;
-    width: 150px;
+    height: 250px;
+    width: 200px;
 }
 
-
-
-
-.imprint-dave{
-
+.imprint-card {
     display: flex;
     justify-content: center;
     flex-direction: column;
-    border: 3px solid darkgreen;
-
-    width: 350px;
-    
+    background-color: #ece5c3c6;
+    border: 2px solid rgba(78, 164, 135, 0.65);
+    border-radius: 50px;
 }
-
-.imprint-dave>h1{
-    font-size: 24px;
-}
-.imprint-dave>p{
-    font-size: 16px;
-    padding: 20px;
-}
-
-.imprint-dave>img{
-    
-    display: flex;
-    justify-content: center;
-    align-content: center;
-    padding: 20px;
-    height: 200px;
-    width: 150px;
-    object-fit: cover;
-}
-
 
 /* Footer */
 
@@ -75,6 +84,7 @@ footer {
     align-items: center;
     gap: 10px;
     padding: 60px 120px;
+    margin-top: auto;
 }
 
 .info-links {
@@ -90,8 +100,8 @@ footer {
     text-decoration: none;
 }
 
-.info-links p{
-     color: #ffffff;
+.info-links p {
+    color: #ffffff;
     font-family: Palanquin;
     font-size: 18px;
     text-decoration: none;
