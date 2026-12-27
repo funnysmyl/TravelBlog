@@ -147,13 +147,16 @@ body {
     display: flex;
     gap: 8px;
     background-color: rgba(241, 201, 83, 0.486);
-    border-radius: 5px;
+    border-radius: 10px;
 
     font-family: Palanquin;
 
 }
 
 .headline-icons img {
+    display: flex;
+    padding-top: 3px;
+    padding-left: 3px;
     object-fit: contain;
     width: 18px;
     height: 20px;
@@ -270,7 +273,7 @@ body {
 
 .comment-box {
     position: relative;
-    /* max-width: 720px; */
+
 
     padding: 36px 56px 32px 36px;
     background-color: #ffffff;
@@ -314,7 +317,7 @@ body {
 
 
 
-.article-one {
+/* .article-one {
     display: flex;
     justify-content: flex-start;
     ;
@@ -323,7 +326,7 @@ body {
 .article-one p {
     font-weight: 400;
     width: fit-content;
-}
+} */
 
 .whattodo-section {
 
@@ -582,7 +585,7 @@ body {
     color: black;
     font-family: Arima;
 
-   
+
 
 
 
@@ -621,7 +624,7 @@ body {
 
     font-family: Arima;
     font-size: 12px;
-    padding:  22px 20px 5px 20px;
+    padding: 22px 20px 5px 20px;
     overflow-wrap: anywhere;
 }
 
@@ -635,7 +638,7 @@ body {
     padding: 20px 20px 0px 20px;
 }
 
-.coastal-card h6{
+.coastal-card h6 {
     padding-top: 48px;
 }
 
@@ -676,19 +679,19 @@ body {
 
     font-family: Arima;
     font-size: 12px;
-   padding:  10px 20px;
+    padding: 10px 20px;
 }
 
 
 .street-classic-card>img {
-    display:block;
+    display: block;
     width: 200px;
     height: 200px;
     border-top-left-radius: 25px;
     border-top-right-radius: 25px;
 }
 
-.street-classic-card h6{
+.street-classic-card h6 {
     padding-top: 67px;
 }
 
@@ -720,7 +723,7 @@ body {
 
     font-family: Arima;
     font-size: 12px;
-    padding:  10px 20px 20px 20px;
+    padding: 10px 20px 20px 20px;
 }
 
 
@@ -742,7 +745,7 @@ body {
 
     width: 200px;
     height: 580px;
-margin: 0;
+    margin: 0;
 }
 
 .Heritage-Dish-text>h4 {
@@ -750,7 +753,7 @@ margin: 0;
     color: rgb(78, 164, 135);
     font-size: 20px;
     padding: 20px 20px 0px 20px;
-    
+
 }
 
 .Heritage-Dish-text>p {
@@ -763,7 +766,7 @@ margin: 0;
 
     font-family: Arima;
     font-size: 12px;
-    padding:  10px 20px;
+    padding: 10px 20px;
 }
 
 
@@ -774,9 +777,10 @@ margin: 0;
     border-top-right-radius: 25px;
 }
 
-.Heritage-Dish-card h6{
+.Heritage-Dish-card h6 {
     padding-top: 26px;
 }
+
 /* footer */
 
 .footer-section {
@@ -814,7 +818,7 @@ margin: 0;
     gap: 16px;
 }
 
-.gabba_two{
+.gabba_two {
     display: none;
 }
 
@@ -1028,7 +1032,7 @@ margin: 0;
         display: block;
         width: 100%;
         /* height: auto; */
-       aspect-ratio: 4 / 3;
+        aspect-ratio: 4 / 3;
         /* max-height: 220px; */
         object-fit: cover;
         border-top-left-radius: 25px;
@@ -1083,15 +1087,16 @@ margin: 0;
     }
 
     .footer-section a {
-        font-size: 10px;
+        font-size: 12px;
 
-        
+
     }
 
     .info-links {
         display: flex;
         flex-direction: row;
-        gap: 4px;
+
+        gap: 10px;
 
 
     }
@@ -1100,20 +1105,20 @@ margin: 0;
         gap: 5px;
     }
 
-    .gabba_two{
-       display: flex;
+    .gabba_two {
+        display: flex;
         animation: gaba-hide 9s forwards;
 
 
-@keyframes gaba-hide {
-    from {
-        opacity: 1;
-    }
+        @keyframes gaba-hide {
+            from {
+                opacity: 1;
+            }
 
-    to {
-        opacity: 0;
-    }
-}
+            to {
+                opacity: 0;
+            }
+        }
 
     }
 
@@ -1131,15 +1136,167 @@ margin: 0;
         gap: 25px;
     }
 
-   
+
 
 }
 
-@media screen and (min-width:768px) and (max-width:1023px) {}
+@media screen and (min-width:768px) and (max-width:1023px) {
+    .location {
+        display: flex;
+        justify-content: center;
+        transform: translateX(0%);
+        /* font-size: 16px; */
+
+
+
+    }
+
+    .motto-article {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .motto-article h1 {
+        font-size: 48px;
+    }
+
+    .motto-article p {
+        font-size: 24px;
+    }
+
+    .author-card {
+        padding: 40px 20px 20px 20px;
+        width: 80%;
+        height: fit-content;
+
+
+    }
+
+    .headline-icons {
+        display: grid;
+        grid-template-columns: repeat(2, max-content);
+
+        gap: 8px;
+        justify-content: center;
+        padding-top: 20px;
+
+        font-size: 16px;
+    }
+
+    .slider-section{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .slider-text{
+        display: contents;
+    }
+
+    .slider-text > p {
+  order: 1;
+}
+
+.slider-media {
+  order: 2;
+}
+
+
+
+.slider-text > .comment-box {
+  order: 4;
+}
+
+    /* .slider-media img {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+
+    } */
+
+    .comment-box {
+        position: relative;
+
+
+        padding: 36px 56px 32px 36px;
+        background-color: #ffffff;
+        border-left: 4px solid rgb(78, 164, 135);
+        border-right: 0.5px solid rgb(78, 164, 135);
+        border-top: 0.5px solid rgb(78, 164, 135);
+        border-bottom: 0.5px solid rgb(78, 164, 135);
+        border-radius: 18px;
+    }
+
+    /* color: rgb(78, 164, 135) */
+    .comment-box::after {
+        content: "“";
+        position: absolute;
+        top: 10px;
+        right: 18px;
+        font-size: 36px;
+        line-height: 1;
+        color: rgba(241, 201, 83, 0.55);
+        pointer-events: none;
+    }
+
+    .comment-box p {
+        margin: 0 0 16px 0;
+        font-size: 19px;
+        line-height: 1.6;
+        color: #183a37;
+    }
+
+    .comment-box cite {
+        display: block;
+        font-style: normal;
+        font-size: 11px;
+        font-weight: 600;
+
+        font-family: Arima;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: rgb(78, 164, 135)
+    }
+
+   
+
+
+    .slider-section h2 {
+        padding: 0px 0px 0px 35px;
+        display: flex;
+
+        color: #4EA487;
+        font-size: 2rem;
+
+
+    }
+
+    .slider-section p {
+
+        justify-content: flex-start;
+        gap: 32px;
+
+        font-size: 16px;
+        padding: 36px;
+    }
+
+    .whattodo-section {
+
+        display: flex;
+        justify-content: center;
+        gap: 70px;
+
+        padding: 60px 144px;
+
+
+    }
+
+
+}
 
 @media screen and (min-width:1024px) and (max-width:1279px) {}
 
-@media screen and (min-width:1280px) and (max-width:1440px) {}
+@ media screen and (min-width:1280px) and (max-width:1440px) {}
 
 
 
