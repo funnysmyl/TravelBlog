@@ -30,9 +30,9 @@ body {
   padding: 30px;
   
 }
-.main-section:not(article.cartagena) {
+/* .main-section:not(article.cartagena) {
     padding-bottom: 0;
-}
+}  */
 
 .nav-bar img {
   width: 72px;
