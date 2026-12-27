@@ -14,7 +14,7 @@ body {
     margin-top: auto;
 }
 
-.list-section{
+.trust-section{
      display: flex;
      flex-direction: column;
     text-align: center;
@@ -23,14 +23,14 @@ body {
     height: fit-content;
 }
 
-.list-section h3{
+.trust-section h3{
     color: rgb(78, 164, 135);
     font-family: 'Arima';
     font-size: 2rem;
     text-decoration: none;
 }
 
-.list-section a{
+.trust-section a{
      background-color: rgba(78, 164, 135, 0.923);
      border-radius: 40px;
      display: flex;
@@ -88,4 +88,63 @@ footer {
 
 footer{
   margin-top: auto;
+}
+
+@media screen and (max-width: 920px) {
+  .header-section {
+  justify-content: center;
+}
+ 
+  .nav-bar {
+    padding: 5px 16px;
+    gap: 10px;
+  
+  }
+
+  .nav-bar img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .nav-bar > a:not(.nav-logo),
+  .gaba-icon img {
+    display: none;
+  }
+
+ .main-section {
+    padding: 40px 20px;
+    padding-bottom: 90px;
+    gap: 40px;
+  }
+
+  .info-links, .info-links a {
+    flex-direction: column-reverse;
+    font-size: 1rem;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .social-media img {
+    width: 24px;
+    height: 24px;
+  }
+
+  footer {
+    padding: 30px 24px;
+    
+    align-items: flex-end;
+  }
+}
+
+@media screen and (min-width: 921px) {
+  .menu-section {
+    display: none;
+  }
+}
+
+@media screen and (max-width:400px){
+    .social-media{
+    display: grid;
+  }
+  
 }
