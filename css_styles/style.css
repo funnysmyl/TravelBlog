@@ -444,6 +444,7 @@ body {
   justify-content: center;
   align-items: flex-end;
   overflow: hidden;
+  
 }
 
 .slider_a input {
@@ -997,6 +998,16 @@ footer {
     padding: 90px 14px;
     /* gap: 80px; */
   }
+
+  .slider_a{
+    height: 750px;
+  }
+
+  .text-box p {
+  font-family: "Palanquin", sans-serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+}
 
   .info-links {
     flex-direction: column-reverse;
