@@ -722,8 +722,10 @@ footer {
   .follow-me-arrow{
     right: 165%;
     width: 40px;
-
-
 }
+
+    .social-media{
+    display: grid;
+  }
   
 }
