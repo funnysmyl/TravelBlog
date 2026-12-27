@@ -48,7 +48,7 @@ body {
 
 
 .gaba-icon img {
-    margin-left: 580px;
+    margin-left:300px;
     animation: gaba-hide 2s forwards;
 }
 
@@ -1141,8 +1141,8 @@ body {
     .location {
         display: flex;
         justify-content: center;
-        transform: translateX(0%);
-        /* font-size: 16px; */
+        /* transform: translateX(0%); */
+       
 
 
 
@@ -1392,7 +1392,7 @@ body {
         padding-top: 20px;
     }
 
-    .Tropical-refreshment-card
+    
     .Tropical-refreshment-card h6{
         padding-top: 2px;
     }
@@ -1487,9 +1487,16 @@ body {
 .social-media {
     display: flex;
     gap: 16px;
+    
+}
+
+.gabba_two img {
+width: 36px;
+height: 36px;
 }
 
 .gabba_two {
+   
         display: flex;
         animation: gaba-hide 9s forwards;
 
@@ -1508,9 +1515,84 @@ body {
 
 }
 
-@media screen and (min-width:1024px) and (max-width:1279px) {}
+@media screen and (min-width:1024px) and (max-width:1440px) {
 
-@ media screen and (min-width:1280px) and (max-width:1440px) {}
+.location {
+        display: flex;
+        justify-content: center;
+        transform: translateX(0%);
+
+
+
+    }
+
+    
+    .motto-article {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .motto-article h1 {
+        font-size: 48px;
+    }
+
+    .motto-article p {
+        font-size: 24px;
+    }
+
+    .author-card {
+        padding: 40px 20px 20px 20px;
+        width: 80%;
+        height: fit-content;
+
+
+    }
+
+    .headline-icons {
+        display: grid;
+        grid-template-columns: repeat(2, max-content);
+
+        gap: 8px;
+        justify-content: center;
+        padding-top: 20px;
+
+        font-size: 16px;
+    }
+
+    .slider-media{
+        height: 100%;
+
+    }
+
+    
+
+    .slider-section{
+        height: 100%;
+        display: flex;
+        
+    }
+
+
+
+.gaba-icon img {
+    margin-left:auto;
+    animation: gaba-hide 2s forwards;
+}
+
+@keyframes gaba-hide {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+.gabba_two{
+    display: none;
+}
+}
 
 
 
