@@ -1,10 +1,11 @@
 * {
-    margin: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background-color: rgba(231, 202, 164, 0.778);
- min-height: 100dvh; 
+  background-color: rgba(231, 202, 164, 0.778);
+  min-height: 100dvh;
 }
 
 .gaba-icon img {
@@ -13,101 +14,99 @@ body {
 }
 
 .main-section {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: auto
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: auto;
 }
 
-
 .card-section {
-    background-image: url(../assets/img/sidepages/map.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-color: rgb(240, 239, 224);
-    border-radius: 50px;
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
-    gap: 50px;
-    padding: 15%;
+  background-image: url(../assets/img/sidepages/map.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: rgb(240, 239, 224);
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 50px;
+  width: 100%;
+  max-width: 1440px;
+  /* padding: 15%; */
+  padding: 120px;
 }
 
 .card-wrapper {
-
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
 }
 
 .imprint-card {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    background-color: #ece5c3c6;
-    border: 2px solid rgba(78, 164, 135, 0.65);
-    border-radius: 50px;
-    width: fit-content;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ece5c3c6;
+  border: 2px solid rgba(78, 164, 135, 0.65);
+  border-radius: 50px;
+  width: 320px;
+  padding: 20px;
 }
 
-
-.imprint-card >p {
-    font-size: 16px;
-    padding: 16px;
+.imprint-card > img {
+  display: block;
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 30px;
 }
 
-.imprint-card >img {
-    display: flex;
-    justify-content: center;
-    align-content: center;
-    border-radius: 50px;
-    padding: 20px;
-    height: 250px;
-    width: 200px;
-}
+.imprint-card > .david-img{
+object-position: center 20%;
 
-.imprint-card {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    background-color: #ece5c3c6;
-    border: 2px solid rgba(78, 164, 135, 0.65);
-    border-radius: 50px;
 }
-
+.perso-info p {
+  text-align: center;
+  font-size: 16px;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
 /* Footer */
 
 footer {
-    background-color: #4ea487;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    padding: 60px 120px;
-    margin-top: auto;
+  background-color: #4ea487;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 60px 120px;
+  margin-top: auto;
 }
 
 .info-links {
-    display: flex;
-    align-items: center;
-    gap: 72px;
+  display: flex;
+  align-items: center;
+  gap: 72px;
 }
 
 .info-links a {
-    color: #ffffff;
-    font-family: Palanquin;
-    font-size: 18px;
-    text-decoration: none;
+  color: #ffffff;
+  font-family: Palanquin;
+  font-size: 18px;
+  text-decoration: none;
 }
 
 .info-links p {
-    color: #ffffff;
-    font-family: Palanquin;
-    font-size: 18px;
-    text-decoration: none;
+  color: #ffffff;
+  font-family: Palanquin;
+  font-size: 18px;
+  text-decoration: none;
 }
 
 .social-media {
-    display: flex;
-    gap: 16px;
+  display: flex;
+  gap: 16px;
 }
