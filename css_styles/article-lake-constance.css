@@ -7,13 +7,13 @@ background-color: rgb(240, 239, 224);
   flex-direction: column;
   justify-content: center;
   gap: 90px;
-  padding: 0px 100px;
+  padding: 90px 100px;
 }
 
 .header-section {
   background-color: rgb(78, 164, 135);
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   
   
 }
@@ -78,7 +78,7 @@ background-color: rgb(240, 239, 224);
 }
 
 .gaba-icon img {
-  margin-left: 450px;
+  margin-left: 400px;
   animation: gaba-hide 2s forwards;
 }
 
@@ -555,25 +555,13 @@ footer {
   }
 
   .gaba-icon img {
-    margin-left: 400px;
-  }
-  
-}
-
-@media screen and (max-width: 1280px) {
-
-  .gaba-icon img {
-    margin-left: 200px;
-  }
-
-  .gaba-icon img {
-    margin-left: 350px;
-  }
+    margin-left: 300px;
+  } 
 }
 
 @media screen and (max-width: 1180px) {
   .gaba-icon img {
-    margin-left: 200px;
+    margin-left: 150px;
   }
 
   .nav-bar {
@@ -585,7 +573,6 @@ footer {
   flex-wrap: wrap;
   gap: 16px;
 }
-
 }
 
 @media screen and (max-width: 920px) {
