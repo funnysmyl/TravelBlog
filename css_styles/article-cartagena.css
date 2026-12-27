@@ -317,16 +317,7 @@ body {
 
 
 
-/* .article-one {
-    display: flex;
-    justify-content: flex-start;
-    ;
-}
 
-.article-one p {
-    font-weight: 400;
-    width: fit-content;
-} */
 
 .whattodo-section {
 
@@ -1141,6 +1132,11 @@ body {
 }
 
 @media screen and (min-width:768px) and (max-width:1023px) {
+
+    .main-section {
+        gap: 90px;
+    }
+
     .location {
         display: flex;
         justify-content: center;
@@ -1183,36 +1179,62 @@ body {
         font-size: 16px;
     }
 
-    .slider-section{
-        display: flex;
-        flex-direction: column;
+
+    .slider-section {
+        padding: 45px 144px;
     }
 
-    .slider-text{
+
+    .slider-section h2 {
+        padding: 0px 0px 0px 35px;
+        display: flex;
+
+        color: #4EA487;
+        font-size: 2rem;
+
+
+    }
+
+    .slider-section p {
+
+        justify-content: flex-start;
+        gap: 32px;
+
+        font-size: 16px;
+        padding: 36px;
+    }
+
+    .slider-section {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .slider-text {
         display: contents;
     }
 
-    .slider-text > p {
-  order: 1;
-}
+    .slider-text>p {
+        order: 1;
+    }
 
-.slider-media {
-  order: 2;
-}
+    .slider-media {
+        order: 2;
+    }
+
+    .slider-text>.comment-box {
+        order: 4;
+    }
+
+    .slider-text>p {
+        padding: 20px 36px;
+    }
 
 
-
-.slider-text > .comment-box {
-  order: 4;
-}
-
-    /* .slider-media img {
-        display: flex;
-        justify-content: center;
-        width: 100%;
-        height: 100%;
-
-    } */
+    .slider-media {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
 
     .comment-box {
         position: relative;
@@ -1252,45 +1274,172 @@ body {
         font-size: 11px;
         font-weight: 600;
 
+
         font-family: Arima;
         letter-spacing: 0.08em;
         text-transform: uppercase;
         color: rgb(78, 164, 135)
     }
 
-   
-
-
-    .slider-section h2 {
-        padding: 0px 0px 0px 35px;
-        display: flex;
-
-        color: #4EA487;
-        font-size: 2rem;
-
-
-    }
-
-    .slider-section p {
-
-        justify-content: flex-start;
-        gap: 32px;
-
-        font-size: 16px;
-        padding: 36px;
-    }
-
     .whattodo-section {
-
         display: flex;
-        justify-content: center;
-        gap: 70px;
 
-        padding: 60px 144px;
+        /* align-items: center; */
+        flex-direction: row;
+        padding: 20px 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        gap: 25px;
+
+    }
+
+    .whattodo-section h3 {
+        font-size: 14px;
+    }
+
+    .whattodo-section h4 {
+        font-size: 18px;
+    }
+
+    .whattodo-section p {
+        font-size: 12px;
+    }
+
+    .best-time-to-visit {
+        padding-top: 35px;
+    }
+
+
+    .coastal-card,
+    .street-classic-card,
+    .Tropical-refreshment-card,
+    .Heritage-Dish-card {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        width: 100%;
+        max-width: 500px;
+        height: 250px;
+        overflow: hidden;
+        padding: 10px;
+        object-fit: contain;
+    }
+
+    .coastal-card img,
+    .street-classic-card img,
+    .Tropical-refreshment-card img,
+    .Heritage-Dish-card img {
+        display: block;
+        /* width: 100%; */
+        height: auto;
+        aspect-ratio: 4 / 3;
+        /* max-height: 220px; */
+        object-fit: cover;
+        border-top-left-radius: 25px;
 
 
     }
 
+
+    .coastal-text,
+    .street-classic-card-text,
+    .Tropical-refreshment-card-text,
+    .Heritage-Dish-card-text {
+        display: flex;
+        flex-direction: column;
+
+        padding: 10px 14px 12px;
+        gap: 6px;
+    }
+
+    .coastal-card h4,
+    .street-classic-card h4,
+    .Tropical-refreshment-card h4,
+    .Heritage-Dish-card h4 {
+        font-size: 18px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .coastal-card p,
+    .street-classic-card p,
+    .Tropical-refreshment-card p,
+    .Heritage-Dish-card p {
+        font-size: 14px;
+        line-height: 1.4;
+        margin: 0;
+        padding: 0;
+    }
+
+    .coastal-card a,
+    .street-classic-card a,
+    .Tropical-refreshment-card a,
+    .Heritage-Dish-card a {
+        font-size: 12px;
+        padding: 2px 0 0;
+    }
+
+    .street-classic-card h6 {
+        padding-top: 28px;
+    }
+
+    .street-classic-card a {
+        padding-top: 20px;
+    }
+
+    .background-img-two {
+        flex-direction: column;
+        max-width: 767px;
+        justify-content: center;
+
+    }
+
+    .food-section {
+        width: auto;
+        justify-content: center;
+
+    }
+
+    .food-section h3 {
+        font-size: 14px;
+    }
+
+    .food-section h4 {
+        font-size: 32px;
+    }
+
+    .food-section p {
+        font-size: 16px;
+    }
+
+
+
+    .food-header {
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+
+        padding: 20px 20px
+    }
+
+    .food-header-text {
+        flex-direction: column;
+
+    }
+
+    .food-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 20px 24px;
+    }
+
+    .food-cards h6 {
+        padding-top: 20px;
+        font-size: 14px;
+        color: black;
+        font-family: Arima;
+    }
 
 }
 
