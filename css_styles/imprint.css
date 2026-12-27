@@ -9,8 +9,8 @@ body {
 }
 
 .gaba-icon img {
-  margin-left: 480px;
-  animation: gaba-hide 2s forwards;
+  margin-left: 300px;
+  animation: none;
 }
 
 .main-section {
@@ -107,9 +107,25 @@ footer {
   gap: 16px;
 }
 
+@media screen and (max-width: 1280px) {
+  .gaba-icon img {
+    margin-left: 200px;
+  }
+}
 
+@media screen and (max-width: 1180px) {
+  .gaba-icon img {
+    margin-left: 50px;
+  }
+}
 
 @media screen and (max-width:920px) {
+
+  .nav-bar > a:not(.nav-logo),
+  .gaba-icon img {
+    display: none;
+  }
+
   .card-section {
     gap: 40px;
     padding: 30px 40px;

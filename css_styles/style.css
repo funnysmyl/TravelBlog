@@ -875,12 +875,10 @@ footer {
 
   .gaba-icon img {
     position: relative;
-    right: -120px;
   }
 
   .nav-bar {
     padding: 30px calc((100% - 1440px) / 2);
-    margin-right: 120px;
   }
 
   footer {
