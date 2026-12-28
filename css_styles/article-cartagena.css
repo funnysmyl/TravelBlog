@@ -10,13 +10,12 @@ body {
     align-items: center;
     justify-content: center;
     gap: 120px;
-    
+
 }
 
 .header-section {
     background-color: #4ea487;
     display: flex;
-    /* justify-content: space-between; */
     align-items: center;
     gap: 100px;
     width: 100%;
@@ -48,7 +47,7 @@ body {
 
 
 .gaba-icon img {
-    margin-left:300px;
+    margin-left: 300px;
     animation: gaba-hide 2s forwards;
 }
 
@@ -221,7 +220,7 @@ body {
 
 
 .slider-section {
-    /* padding: 90px 144px 0px 144px; */
+
     display: flex;
 
     justify-content: space-between;
@@ -774,57 +773,7 @@ body {
     padding-top: 26px;
 }
 
-/* footer */
 
-.footer-section {
-    background-color: #4ea487;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    padding: 60px 120px;
-    margin-top: auto;
-}
-
-.info-links {
-    display: flex;
-    align-items: center;
-    gap: 72px;
-}
-
-.info-links a {
-    color: #ffffff;
-    font-family: Palanquin;
-    font-size: 18px;
-    text-decoration: none;
-}
-
-.info-links p {
-    color: #ffffff;
-    font-family: Palanquin;
-    font-size: 18px;
-    text-decoration: none;
-}
-
-.social-media {
-    display: flex;
-    gap: 16px;
-}
-
-.gabba_two {
-    display: none;
-    animation: gaba-2-hide 2s forwards;
-}
-
-@keyframes gaba-2-hide {
-    from {
-        opacity: 1;
-    }
-
-    to {
-        opacity: 0;
-    }
-}
 
 
 @media screen and (min-width:320px) and (max-width: 767px) {
@@ -834,6 +783,12 @@ body {
         justify-content: center;
         width: 100%;
 
+    }
+
+    .location {
+        width: 240px;
+        margin-left: calc((100% - 240px) / 2);
+        margin-right: calc((100% - 240px) / 2);
     }
 
     .main-section {
@@ -896,11 +851,11 @@ body {
         width: 80%;
         height: fit-content;
         justify-content: center;
-        
+
     }
 
     .author-card p {
-      font-size: 16px;
+        font-size: 16px;
     }
 
     .location {
@@ -1077,63 +1032,6 @@ body {
 
 
 
-    .footer-section {
-        justify-content: space-around;
-        gap: 5px;
-        padding: 30px;
-
-    }
-
-    .footer-section a {
-        font-size: 12px;
-
-
-    }
-
-    .info-links {
-        display: flex;
-        flex-direction: row;
-
-        gap: 10px;
-
-
-    }
-
-    .social-media {
-        gap: 5px;
-    }
-
-    .gabba_two {
-        display: flex;
-        animation: gaba-hide 9s forwards;
-
-
-        @keyframes gaba-hide {
-            from {
-                opacity: 1;
-            }
-
-            to {
-                opacity: 0;
-            }
-        }
-
-    }
-
-    .social-media img {
-        width: 18px;
-        height: 18px;
-        gap: 10px;
-
-    }
-
-
-    .menu-bar {
-        display: flex;
-        justify-content: space-evenly;
-        gap: 25px;
-    }
-
 
 
 }
@@ -1143,22 +1041,24 @@ body {
 
 
     .main-section {
-        padding: 0px 25px ;
+        padding: 0px 25px;
         gap: 35px;
     }
 
-    .nav-bar img{
+    .nav-bar img {
         margin: 0;
     }
+
     .location {
         display: flex;
         justify-content: center;
         transform: translateX(0%);
-       
+
 
 
 
     }
+
 
     .motto-article {
         padding-left: 25px;
@@ -1175,10 +1075,14 @@ body {
 
     .author-card {
         padding: 40px 20px 20px 20px;
-        width: 80%;
+        /* width: 80%; */
         height: fit-content;
 
 
+    }
+
+    .author-card p {
+        font-size: 18px;
     }
 
     .headline-icons {
@@ -1232,7 +1136,7 @@ body {
     .slider-text {
         display: contents;
         justify-content: center;
-        
+
     }
 
     .slider-text>p {
@@ -1245,21 +1149,21 @@ body {
 
     .slider-text>.comment-box {
         order: 4;
-        
+
     }
 
     .slider-text>p {
         padding: 20px 36px;
     }
 
-  
+
 
     .slider-media {
         display: flex;
         justify-content: center;
         padding-top: 45px;
         padding-bottom: 45px;
-        
+
     }
 
     .comment-box {
@@ -1267,9 +1171,9 @@ body {
         width: 650px;
         display: flex;
         flex-direction: column;
-       
-        margin-left:calc((100% - 650px) / 2);
-        margin-right:calc((100% - 650px) / 2);
+
+        margin-left: calc((100% - 650px) / 2);
+        margin-right: calc((100% - 650px) / 2);
 
 
         padding: 36px 56px 32px 36px;
@@ -1315,7 +1219,7 @@ body {
     .whattodo-section {
         display: flex;
 
-       
+
         flex-direction: row;
         padding: 20px 10px;
         padding-left: 10px;
@@ -1361,10 +1265,10 @@ body {
     .Tropical-refreshment-card img,
     .Heritage-Dish-card img {
         display: block;
-        
+
         height: auto;
         aspect-ratio: 4 / 3;
-        
+
         object-fit: cover;
         border-top-left-radius: 25px;
 
@@ -1387,7 +1291,7 @@ body {
     .street-classic-card h4,
     .Tropical-refreshment-card h4,
     .Heritage-Dish-card h4 {
-        text-decoration:underline;
+        text-decoration: underline;
         font-size: 16px;
         margin: 0;
         padding: 0;
@@ -1419,8 +1323,8 @@ body {
         padding-top: 20px;
     }
 
-    
-    .Tropical-refreshment-card h6{
+
+    .Tropical-refreshment-card h6 {
         padding-top: 2px;
     }
 
@@ -1478,44 +1382,7 @@ body {
         font-family: Arima;
     }
 
-    .footer-section {
-   
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    /* padding: 5px 90px; */
-    margin-top: auto;
-     background-color: #4ea487;
-}
 
-.info-links {
-    display: flex;
-    align-items: center;
-    flex-direction: row;
-    gap: 32px;
-    padding:0;
-}
-
-.info-links a {
-    color: #ffffff;
-    font-family: Palanquin;
-    font-size: 14px;
-    text-decoration: none;
-}
-
-.info-links p {
-    color: #ffffff;
-    font-family: Palanquin;
-    font-size: 18px;
-    text-decoration: none;
-}
-
-.social-media {
-    display: flex;
-    gap: 16px;
-    
-}
 
 
 
@@ -1526,10 +1393,11 @@ body {
 
 
     .main-section {
-        padding: 0px 25px ;
+        padding: 0px 25px;
         gap: 35px;
     }
-.location {
+
+    .location {
         display: flex;
         justify-content: center;
         transform: translateX(0%);
@@ -1538,7 +1406,7 @@ body {
 
     }
 
-    
+
     .motto-article {
         padding-left: 25px;
         padding-right: 25px;
@@ -1554,11 +1422,16 @@ body {
 
     .author-card {
         padding: 40px 20px 20px 20px;
-        width: 80%;
+        /* width: 80%; */
         height: fit-content;
 
-
     }
+
+    .author-card p{
+        font-size: 18px;
+    }
+
+    
 
     .headline-icons {
         display: grid;
@@ -1571,72 +1444,72 @@ body {
         font-size: 16px;
     }
 
-    .slider-media{
+    .slider-media {
         height: 100%;
 
     }
 
-    
 
-    .slider-section{
+
+    .slider-section {
         height: 100%;
         display: flex;
-        
+
         justify-content: center;
         flex-direction: row;
-        
-        
-        
+
+
+
     }
 
-    blockquote.comment-box{
+    blockquote.comment-box {
         padding: 25px;
     }
 
-.background-img-two{
-    width: 100%;
-}
+    .background-img-two {
+        width: 100%;
+    }
 
-   .food-cards {
-    display: flex;
-    justify-content: center;
-    
+    .food-cards {
+        display: flex;
+        justify-content: center;
 
-    
-    padding: 20px 0px 90px 0px;
-    gap: 45px;
-}
 
-.gabba_two{
-    display: none;
-}
+
+        padding: 20px 0px 90px 0px;
+        gap: 45px;
+    }
+
+    .gabba_two {
+        display: none;
+    }
 }
 
 
 @media screen and (max-width: 1439px) {
-  .gaba-icon img {
-    margin-left: 320px;
-  }
+    .gaba-icon img {
+        margin-left: 320px;
+    }
 }
 
 @media screen and (max-width: 1280px) {
-  .gaba-icon img {
-    margin-left: 200px;
-  }
+    .gaba-icon img {
+        margin-left: 200px;
+    }
 }
 
 @media screen and (max-width: 1180px) {
-  .gaba-icon img {
-    margin-left: 100px;
-  }
+    .gaba-icon img {
+        margin-left: 100px;
+    }
 }
 
 @media screen and (min-width: 921px) {
 
-  .menu-section,
-  .gaba_two {
-    display: none;
-  }
+    .menu-section,
+    .gaba_two {
+        display: none;
+    }
 
 }
 
@@ -1649,9 +1522,11 @@ body {
 
 @media screen and (min-width: 1441px) {
 
-    .main-section{
+    .main-section {
         padding-bottom: 0px;
+        padding: 0px 25px;
     }
+
     .gaba-icon img {
         position: relative;
         right: -180px;
@@ -1662,9 +1537,7 @@ body {
         margin-right: 120px;
     }
 
-    .footer-section {
-        padding: 60px calc((100% - 1440px)/2);
-    }
+    
 
 
 }
@@ -1693,34 +1566,18 @@ body {
         display: none;
     }
 
-    .info-links, .info-links a {
-    flex-direction: column-reverse;
-    font-size: 1rem;
-    gap: 8px;
-    align-items: flex-start;
-  }
-
-  .social-media img {
-    width: 24px;
-    height: 24px;
-  }
-
-  .footer-section {
-    padding: 30px 24px;
-    align-items: flex-end;
-  }
-}
-
-@media screen and (max-width:400px){
-    .social-media{
-    display: grid;
-  }
-  
-}
-
-/* @media screen and (min-width: 921px) {
-    .menu-section {
-        display: none;
+    .info-links,
+    .info-links a {
+        flex-direction: column-reverse;
+        font-size: 1rem;
+        gap: 8px;
+        align-items: flex-start;
     }
 
-} */
+    .social-media img {
+        width: 24px;
+        height: 24px;
+    }
+
+
+}
