@@ -1015,14 +1015,6 @@ footer {
     padding-bottom: 90px;
   }
 
-  .main-section.article.cartagena {
-    padding-bottom: 0;
-  }
-
-  .nav-bar {
-    padding: 30px calc((100% - 1440px) / 2);
-  }
-
   footer {
     padding: 60px calc((100% - 1440px) / 2);
   }
@@ -1040,7 +1032,6 @@ footer {
 
 @media screen and (min-width: 1181px) and (max-width: 1440px){
   .nav-bar {
-    padding: 30px 20px;
     margin-right: 0px;
   }
 
