@@ -16,7 +16,7 @@ body {
 .header-section {
     background-color: #4ea487;
     display: flex;
-    justify-content: space-between;
+    /* justify-content: space-between; */
     align-items: center;
     gap: 100px;
     width: 100%;
@@ -218,8 +218,10 @@ body {
     text-align: left;
 }
 
+
+
 .slider-section {
-    padding: 90px 144px 0px 144px;
+    /* padding: 90px 144px 0px 144px; */
     display: flex;
 
     justify-content: space-between;
@@ -304,7 +306,7 @@ body {
 }
 
 .comment-box cite {
-    display: block;
+    display: flex;
     font-style: normal;
     font-size: 11px;
     font-weight: 600;
@@ -894,6 +896,11 @@ body {
         width: 80%;
         height: fit-content;
         justify-content: center;
+        
+    }
+
+    .author-card p {
+      font-size: 16px;
     }
 
     .location {
@@ -1133,15 +1140,20 @@ body {
 
 @media screen and (min-width:768px) and (max-width:1023px) {
 
+
+
     .main-section {
         padding: 0px 25px ;
         gap: 35px;
     }
 
+    .nav-bar img{
+        margin: 0;
+    }
     .location {
         display: flex;
         justify-content: center;
-        /* transform: translateX(0%); */
+        transform: translateX(0%);
        
 
 
@@ -1181,8 +1193,11 @@ body {
     }
 
 
+
     .slider-section {
-        padding: 20px 120px;
+        display: flex;
+        justify-content: center;
+        padding: 50px 25px;
     }
 
 
@@ -1191,7 +1206,7 @@ body {
         display: flex;
 
         color: #4EA487;
-        font-size: 2rem;
+        font-size: 48px;
 
 
     }
@@ -1201,18 +1216,23 @@ body {
         justify-content: flex-start;
         gap: 32px;
 
-        font-size: 16px;
+        font-size: 18px;
         padding: 36px;
     }
 
     .slider-section {
         display: flex;
         flex-direction: column;
+        justify-content: center;
         gap: 20px;
     }
 
+
+
     .slider-text {
         display: contents;
+        justify-content: center;
+        
     }
 
     .slider-text>p {
@@ -1225,12 +1245,14 @@ body {
 
     .slider-text>.comment-box {
         order: 4;
+        
     }
 
     .slider-text>p {
         padding: 20px 36px;
     }
 
+  
 
     .slider-media {
         display: flex;
@@ -1243,6 +1265,11 @@ body {
     .comment-box {
         position: relative;
         width: 650px;
+        display: flex;
+        flex-direction: column;
+       
+        margin-left:calc((100% - 650px) / 2);
+        margin-right:calc((100% - 650px) / 2);
 
 
         padding: 36px 56px 32px 36px;
@@ -1334,10 +1361,10 @@ body {
     .Tropical-refreshment-card img,
     .Heritage-Dish-card img {
         display: block;
-        /* width: 100%; */
+        
         height: auto;
         aspect-ratio: 4 / 3;
-        /* max-height: 220px; */
+        
         object-fit: cover;
         border-top-left-radius: 25px;
 
@@ -1399,7 +1426,7 @@ body {
 
     .background-img-two {
         flex-direction: column;
-        max-width: 767px;
+        max-width: 100%;
         justify-content: center;
 
     }
@@ -1457,7 +1484,7 @@ body {
     justify-content: space-between;
     align-items: center;
     gap: 10px;
-    padding: 5px 90px;
+    /* padding: 5px 90px; */
     margin-top: auto;
      background-color: #4ea487;
 }
@@ -1490,33 +1517,18 @@ body {
     
 }
 
-.gabba_two img {
-width: 36px;
-height: 36px;
-}
 
-.gabba_two {
-   
-        display: flex;
-        animation: gaba-hide 9s forwards;
-
-
-        @keyframes gaba-hide {
-            from {
-                opacity: 1;
-            }
-
-            to {
-                opacity: 0;
-            }
-        }
-
-    }
 
 }
 
 @media screen and (min-width:1024px) and (max-width:1440px) {
 
+
+
+    .main-section {
+        padding: 0px 25px ;
+        gap: 35px;
+    }
 .location {
         display: flex;
         justify-content: center;
@@ -1570,8 +1582,30 @@ height: 36px;
         height: 100%;
         display: flex;
         
+        justify-content: center;
+        flex-direction: row;
+        
+        
+        
     }
 
+    blockquote.comment-box{
+        padding: 25px;
+    }
+
+.background-img-two{
+    width: 100%;
+}
+
+   .food-cards {
+    display: flex;
+    justify-content: center;
+    
+
+    
+    padding: 20px 0px 90px 0px;
+    gap: 45px;
+}
 
 .gabba_two{
     display: none;
@@ -1579,7 +1613,32 @@ height: 36px;
 }
 
 
+@media screen and (max-width: 1439px) {
+  .gaba-icon img {
+    margin-left: 320px;
+  }
+}
 
+@media screen and (max-width: 1280px) {
+  .gaba-icon img {
+    margin-left: 200px;
+  }
+}
+
+@media screen and (max-width: 1180px) {
+  .gaba-icon img {
+    margin-left: 100px;
+  }
+}
+
+@media screen and (min-width: 921px) {
+
+  .menu-section,
+  .gaba_two {
+    display: none;
+  }
+
+}
 
 
 
@@ -1589,6 +1648,10 @@ height: 36px;
 
 
 @media screen and (min-width: 1441px) {
+
+    .main-section{
+        padding-bottom: 0px;
+    }
     .gaba-icon img {
         position: relative;
         right: -180px;
