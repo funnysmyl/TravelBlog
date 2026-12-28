@@ -1,3 +1,7 @@
+*{
+    margin: 0;
+}
+
 body {
     background-color: rgb(240, 239, 224);
     min-height: 100dvh;
@@ -222,7 +226,7 @@ body {
 .slider-section {
 
     display: flex;
-
+    max-width: 1440px;
     justify-content: space-between;
     gap: 32px;
 }
@@ -285,7 +289,7 @@ body {
     border-radius: 18px;
 }
 
-/* color: rgb(78, 164, 135) */
+
 .comment-box::after {
     content: "“";
     position: absolute;
@@ -493,6 +497,7 @@ body {
     background-position: center;
     border-top-left-radius: 25px;
     border-top-right-radius: 25px;
+    max-width: 1619px;
 }
 
 .background-img-two .food-section,
@@ -633,17 +638,6 @@ body {
 .coastal-card h6 {
     padding-top: 48px;
 }
-
-
-
-
-
-
-
-
-
-
-
 
 .street-classic-card {
     border-radius: 25px;
@@ -1427,11 +1421,11 @@ body {
 
     }
 
-    .author-card p{
+    .author-card p {
         font-size: 18px;
     }
 
-    
+
 
     .headline-icons {
         display: grid;
@@ -1537,7 +1531,7 @@ body {
         margin-right: 120px;
     }
 
-    
+
 
 
 }

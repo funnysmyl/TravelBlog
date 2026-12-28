@@ -210,31 +210,6 @@ body {
   }
 }
 
-.yellow-box-short img {
-  z-index: 2;
-  animation: yellow-box-short-slide 3s ease-in-out 2.3s both;
-}
-
-@keyframes yellow-box-short-slide {
-  0% {
-    height: 450px;
-    width: 65%;
-    opacity: 0;
-  }
-
-  65% {
-    height: 450px;
-    width: 65%;
-    opacity: 0;
-  }
-
-  100% {
-    height: 550px;
-    width: 45%;
-    opacity: 1;
-  }
-}
-
 .yellow-box-swung img {
   position: absolute;
   top: 0;
@@ -270,6 +245,59 @@ body {
     opacity: 0;
   }
 }
+
+.yellow-box-short img {
+  z-index: 2;
+  animation: yellow-box-short-slide 3s ease-in-out 2.3s both;
+}
+
+@keyframes yellow-box-short-slide {
+  0% {
+    height: 450px;
+    width: 65%;
+    opacity: 0;
+  }
+
+  65% {
+    height: 450px;
+    width: 65%;
+    opacity: 0;
+  }
+
+  100% {
+    height: 550px;
+    width: 45%;
+    opacity: 1;
+  }
+}
+
+.yellow-box-last-swung{
+   z-index: 2;
+  animation: yellow-box-last-swung 2s ease-in-out 1.7s both;
+}
+ 
+@keyframes yellow-box-last-swung {
+  0% {
+    height: 450px;
+    width: 65%;
+    opacity: 0;
+  }
+
+  65% {
+    height: 450px;
+    width: 65%;
+    opacity: 0;
+  }
+
+  100% {
+    height: 550px;
+    width: 45%;
+    opacity: 1;
+  }
+}
+
+
+
 
 .yellow-text {
   position: absolute;
@@ -889,6 +917,8 @@ footer {
  .gaba-icon img {
     margin-left: 300px;
   }
+
+  
 }
 
 @media screen and (max-width: 1280px){
@@ -932,13 +962,19 @@ footer {
   left: -220px;
 }
 
-@keyframes yellow-box-short-slide {
+
+
+@keyframes yellow-box-last-swung {
 
   100% {
   height: 260px;
     width: 25%;
     opacity: 1;
   }
+}
+
+.yellow-box-short{
+  display: none;
 }
 
 .yellow-text h3 {
@@ -1041,6 +1077,9 @@ footer {
   .gaba_two {
     display: none;
   }
+  .yellow-box-last-swung{
+  display: none;
+}
 }
 
 /* ________ Min-Max-width __________ */
