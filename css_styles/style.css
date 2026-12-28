@@ -11,8 +11,7 @@ body {
 .main-section {
   display: flex;
   flex-direction: column;
-  padding: 90px 120px;
-  padding-bottom: 90px;
+  padding: 90px 120p;
 }
 
 /* --- HEADER & NAVIGATION --- */
@@ -28,12 +27,7 @@ body {
   align-items: center;
   text-align: center;
   padding: 30px;
-
 }
-
-/* .main-section:not(article.cartagena) {
-    padding-bottom: 0;
-}  */
 
 .nav-bar img {
   width: 72px;
@@ -1095,9 +1089,5 @@ footer {
   .gaba_two img {
     width: 36px;
     height: 36px;
-  }
-
-  .social-media {
-    display: grid;
   }
 }
