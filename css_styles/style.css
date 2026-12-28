@@ -281,6 +281,7 @@ body {
   position: absolute;
   top: 140px;
   z-index: 3;
+  justify-content: left;
   text-align: start;
   animation: text-slide 3s ease-in-out 2s both;
 }
@@ -937,6 +938,11 @@ footer {
     padding: 30px 20px;
     margin-right: 0px;
   }
+
+
+  .cappadocia-box {
+  left: -10px;
+}
 }
 
 @media screen and (max-width: 1280px) {
@@ -944,12 +950,13 @@ footer {
     margin-left: 200px;
   }
 
+
   .yellow-text h3 {
-    font-size: 3.5rem;
+    font-size: 3rem;
   }
 
   .yellow-text p {
-    font-size: 1.25rem;
+    font-size: 1rem;
   }
 
   .slider_a {
@@ -1018,6 +1025,11 @@ footer {
   .gaba-icon img {
     display: none;
   }
+  
+  .cappadocia-box {
+  left: -220px;
+}
+
 
   .highlights,
   .faq-section,
