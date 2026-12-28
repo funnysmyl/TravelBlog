@@ -159,6 +159,18 @@ footer {
   margin-top: auto;
 }
 
+@media screen and (max-width: 1280px) {
+  .gaba-icon img {
+    margin-left: 200px;
+  }
+}
+
+@media screen and (max-width: 1180px) {
+  .gaba-icon img {
+    margin-left: 50px;
+  }
+}
+
 @media  screen and (max-width:920px) {
   .list-section li{
     font-size: 1rem;

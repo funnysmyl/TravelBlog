@@ -120,65 +120,51 @@ footer {
 }
 
 @media screen and (max-width:920px) {
-
   .nav-bar > a:not(.nav-logo),
   .gaba-icon img {
     display: none;
   }
-
   .card-section {
     gap: 40px;
     padding: 30px 40px;
   }
-
   .imprint-card {
     padding: 15px;
   }
-
   .imprint-card>img {
     width: 200px;
     height: 250px;
   }
-
   .imprint-card>.david-img {
     width: 200px;
   }
-
   .info-links {
     flex-direction: column-reverse;
     gap: 8px;
     align-items: flex-start;
   }
-
   footer {
     padding: 30px 30px;
     align-items: flex-end;
   }
-
 }
 
 @media screen and (min-width:0px) and (max-width:715px) {
-
   .card-section {
     background-size: cover;
     flex-direction: column;
   }
-
   .imprint-card {
     padding: 10px;
   }
-
   .imprint-card>img {
     width: 150px;
     height: 250px;
   }
-
   .imprint-card>.david-img {
     width: 150px;
   }
-
   .social-media {
     display: grid;
   }
-
 }

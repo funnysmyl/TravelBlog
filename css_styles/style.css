@@ -848,15 +848,21 @@ footer {
   height: 32px;
 }
 
-
-
-/* --- RESPONSIVE DESIGN --- */
-@media screen and (min-width:320px) and (max-width: 767px){
-  
+.gaba_two img{
+  width: 72px;
+  height: 72px;
+    animation: gaba-long-hide 20s forwards;
 }
 
+@keyframes gaba-long-hide {
+    from {
+        opacity: 1;
+    }
 
-
+    to {
+        opacity: 0;
+    }
+}
 
 
 @media screen and (min-width: 1441px) {
@@ -960,6 +966,13 @@ footer {
   }
 }
 
+@media screen and (min-width: 921px) {
+  .menu-section, .gaba_two {
+    display: none;
+  }
+}
+
+
 @media screen and (max-width: 920px) {
  
   .header-section {
@@ -1024,15 +1037,14 @@ footer {
   }
 }
 
-@media screen and (max-width:360px){
-    .social-media{
-    display: grid;
-  }
-  
+
+@media screen and (min-width: 0px) and (max-width:430px) {
+.gaba_two img{
+  width: 36px;
+  height: 36px;
 }
 
-@media screen and (min-width: 921px) {
-  .menu-section {
-    display: none;
+.social-media{
+    display: grid;
   }
 }

@@ -305,6 +305,8 @@ button:hover {
   opacity: 1;
   visibility: visible;
 }
+
+
 @media screen and (min-width: 1440px) {
   .header-section {
     padding: 32px calc(50% - 600px) 24px calc(50% - 574px);
@@ -313,11 +315,7 @@ button:hover {
     padding: 60px calc(50% - 600px);
   }
 }
-@media screen and (min-width: 921px) {
-  .menu-section {
-    display: none;
-  }
-}
+
 @media screen and (min-width: 768px) and (max-width: 1280px) {
   .header-section {
     padding: 24px 64px 24px calc(max(50% - 600px, 120px) + 26px);
@@ -326,6 +324,9 @@ button:hover {
   .nav-bar {
     gap: 40px;
     padding: 0;
+  }
+   .gaba-icon img {
+    margin-left: 200px;
   }
   .pattaya-article {
     padding: 0 64px;
@@ -374,6 +375,19 @@ button:hover {
     padding: 40px 64px;
   }
 }
+
+@media screen and (max-width: 1180px) {
+  .gaba-icon img {
+    margin-left: 50px;
+  }
+}
+
+@media screen and (min-width: 921px) {
+  .menu-section, .gaba_two {
+    display: none;
+  }
+}
+
 @media screen and (max-width: 920px) {
   .header-section {
     justify-content: center;
@@ -594,7 +608,7 @@ button:hover {
     line-height: 1.4;
   }
 }
-@media screen and (max-width: 360px) {
+@media screen and (min-width: 0px) and (max-width:430px) {
   .share-action {
     padding: 0;
     gap: 4px;
