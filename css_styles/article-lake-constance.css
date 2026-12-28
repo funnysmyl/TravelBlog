@@ -13,7 +13,7 @@ background-color: rgb(240, 239, 224);
 .header-section {
   background-color: rgb(78, 164, 135);
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   
   
 }

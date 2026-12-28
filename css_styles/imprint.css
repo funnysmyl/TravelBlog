@@ -107,6 +107,17 @@ footer {
   gap: 16px;
 }
 
+@media screen and (min-width: 1441px) {
+
+  .nav-bar {
+    padding: 30px calc((100% - 1440px) / 2);
+  }
+
+  footer {
+    padding: 60px calc((100% - 1440px) / 2);
+  }
+}
+
 @media screen and (max-width: 1280px) {
   .gaba-icon img {
     margin-left: 200px;
