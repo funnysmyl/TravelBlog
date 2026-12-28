@@ -1,5 +1,4 @@
 /* --- HAUPT-LAYOUT MIT KLASSEN --- */
-
 body {
   background-color: rgb(240, 239, 224);
   min-height: 100dvh;
@@ -11,11 +10,13 @@ body {
 .main-section {
   display: flex;
   flex-direction: column;
-  padding: 90px 120p;
+  justify-content: space-between;
+  padding: 90px 120px;
 }
 
 /* --- HEADER & NAVIGATION --- */
 .header-section {
+  margin-top: auto;
   background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: center;
@@ -436,7 +437,6 @@ body {
 .highlights {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   padding-top: 90px;
   gap: 24px;
 }
@@ -896,7 +896,7 @@ footer {
 .gaba_two img {
   width: 72px;
   height: 72px;
-  animation: gaba-long-hide 20s forwards;
+  animation: gaba-long-hide 10s forwards;
 }
 
 @keyframes gaba-long-hide {

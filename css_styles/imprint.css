@@ -10,7 +10,7 @@ body {
 
 .gaba-icon img {
   margin-left: 300px;
-  animation: none;
+  animation: gaba-hide 2s forwards
 }
 
 .main-section {

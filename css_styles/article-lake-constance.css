@@ -592,10 +592,7 @@ footer {
     height: 56px;
   }
 
-  .nav-bar > a:not(.nav-logo),
-  .gaba-icon img {
-    display: none;
-  }
+ a
 
  .main-section {
     padding: 40px 20px;
@@ -695,8 +692,20 @@ footer {
 
 }
 
-@media screen and (max-width:420px) {
+
+@media screen and (max-width:620px) {
   
+.main-section {
+  padding: 30px 60px;
+}
+}
+
+@media screen and (max-width:420px) {
+
+.main-section {
+  padding: 15px 30px;
+}
+
   .footer-section {
     padding: 15px 10px;
   } 

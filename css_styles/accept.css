@@ -117,6 +117,27 @@ footer{
     gap: 40px;
   }
 
+  .info-links{
+    gap: 32px;
+  }
+
+  @media screen and (max-width:620px) {
+  
+  .info-links {
+  flex-direction: column-reverse;
+  gap: 8px;
+  }
+
+  .menu-bar {
+    gap: 32px;}  
+}
+
+@media screen and (max-width:420px) {
+  
+  .footer-section {
+    padding: 15px 10px;
+  } 
+}
  
 }
 
