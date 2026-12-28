@@ -410,15 +410,6 @@ button:hover {
     height: 56px;
   }
 
-  .info-links {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 4px;
-  }
-  .info-links a:nth-child(1) {
-    order: 2;
-  }
-
 }
 @media screen and (max-width: 767px) {
   .article-head {

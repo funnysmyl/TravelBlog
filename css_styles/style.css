@@ -994,14 +994,24 @@ footer {
   }
 }
 
-@media screen and (max-width:420px) {
+@media screen and (max-width:620px) {
+  
   .info-links {
   flex-direction: column-reverse;
+  gap: 8px;
   }
 
   .menu-bar {
     gap: 32px;}  
 }
+
+@media screen and (max-width:420px) {
+  
+  .footer-section {
+    padding: 15px 10px;
+  } 
+}
+
 
 /* ________ Min-width __________ */
 
@@ -1033,6 +1043,10 @@ footer {
 @media screen and (min-width: 1181px) and (max-width: 1440px){
   .nav-bar {
     margin-right: 0px;
+  }
+
+  .main-section{
+    padding: 60px 30px;
   }
 
    .highlights-section {
@@ -1078,9 +1092,4 @@ figure,
   flex-direction: column;
 }
 
-  .info-links {
-  justify-content: space-between;
-    gap: 16px;
-    align-items: flex-start;
-  } 
 }

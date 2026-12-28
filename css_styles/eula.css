@@ -176,16 +176,6 @@ footer {
     font-size: 1rem;
   }
 
-  footer{
-    padding: 30px 30px;
-  }
-
 }
 
-@media screen and (max-width:360px){
-    .social-media{
-    display: grid;
-  }
-  
-}
 

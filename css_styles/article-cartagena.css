@@ -1566,18 +1566,5 @@ body {
         display: none;
     }
 
-    .info-links,
-    .info-links a {
-        flex-direction: column-reverse;
-        font-size: 1rem;
-        gap: 8px;
-        align-items: flex-start;
-    }
-
-    .social-media img {
-        width: 24px;
-        height: 24px;
-    }
-
 
 }

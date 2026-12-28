@@ -149,15 +149,7 @@ footer {
   .imprint-card>.david-img {
     width: 200px;
   }
-  .info-links {
-    flex-direction: column-reverse;
-    gap: 8px;
-    align-items: flex-start;
-  }
-  footer {
-    padding: 30px 30px;
-    align-items: flex-end;
-  }
+
 }
 
 @media screen and (min-width:0px) and (max-width:715px) {
@@ -175,7 +167,16 @@ footer {
   .imprint-card>.david-img {
     width: 150px;
   }
-  .social-media {
-    display: grid;
-  }
+}
+
+@media screen and (max-width:420px) {
+  
+  .footer-section {
+    padding: 15px 10px;
+  } 
+
+  .info-links {
+  flex-direction: column-reverse;
+  gap: 8px;
+  }s
 }
