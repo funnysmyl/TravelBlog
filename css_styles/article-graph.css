@@ -311,9 +311,6 @@ button:hover {
   .header-section {
     padding: 32px calc(50% - 600px) 24px calc(50% - 574px);
   }
-  footer {
-    padding: 60px calc(50% - 600px);
-  }
 }
 
 @media screen and (min-width: 768px) and (max-width: 1280px) {
@@ -371,9 +368,7 @@ button:hover {
   .end-text {
     padding: 48px 0;
   }
-  footer {
-    padding: 40px 64px;
-  }
+  
 }
 
 @media screen and (max-width: 1180px) {
@@ -414,10 +409,7 @@ button:hover {
     width: 56px;
     height: 56px;
   }
-  .menu-section {
-    display: block;
-    width: 100%;
-  }
+
   .info-links {
     flex-direction: column;
     align-items: flex-start;
@@ -426,24 +418,7 @@ button:hover {
   .info-links a:nth-child(1) {
     order: 2;
   }
-  .social-media {
-    gap: 12px;
-  }
-  .social-media img {
-    display: block;
-    width: 24px;
-    height: 24px;
-  }
-  footer {
-    padding: 30px 24px;
-    align-items: flex-end;
-  }
-  .menu-bar {
-    width: 100%;
-    justify-content: space-around;
-    gap: 0;
-    padding: 24px 15px;
-  }
+
 }
 @media screen and (max-width: 767px) {
   .article-head {
@@ -598,14 +573,6 @@ button:hover {
   }
   .share-platforms {
     gap: 2px;
-  }
-  footer {
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-  .info-links a {
-    font-size: 14px;
-    line-height: 1.4;
   }
 }
 @media screen and (min-width: 0px) and (max-width:430px) {
