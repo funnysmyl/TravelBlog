@@ -121,7 +121,7 @@ body {
 
 
 .cappadocia-box {
-  position: relative;
+  /* position: relative; */
   left: 15.3%;
   /* 220 / 1440 */
   overflow: hidden;
@@ -181,6 +181,20 @@ body {
   to {
     transform: scale(1.1);
   }
+}
+
+.cappadocia-box .header-photo-two{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cappadocia-box .header-photo-two img{
+  /* position: relative; */
+  object-fit: contain;
+  /* left: 220px; */
+ /* width: 480px; */
+  /* height: 515px; */
 }
 
 .yellow-box {
@@ -945,13 +959,13 @@ footer {
   }
 
   .yellow-text h3 {
-    left: calc(30% - 80px);
+    left: calc(16% - 80px);
     font-size: 2.75rem;
     animation: show-self 1s backwards 2s;
   }
 
   .yellow-text p {
-    left: calc(30% - 80px);
+    left: calc(17% - 80px);
     font-size: 1.25rem;
     padding-right: 10dvh;
     animation: show-self 1s backwards 2s;
