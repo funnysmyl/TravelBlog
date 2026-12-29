@@ -15,11 +15,16 @@
   display: flex;
   align-items: center;
   gap: 72px;
+  padding: 0;
+  margin: 0;
 }
 .header-section img {
   display: block;
   width: 72px;
   height: 72px;
+}
+.header-section .nav-bar > a:first-child img {
+  margin-left: 0;
 }
 .nav-bar a {
   color: rgba(248, 245, 235, 1);
@@ -315,7 +320,7 @@ button:hover {
 
 @media screen and (min-width: 768px) and (max-width: 1280px) {
   .header-section {
-    padding: 24px 64px 24px calc(max(50% - 600px, 120px) + 26px);
+    padding: 24px 64px 24px 90px;
     gap: 64px;
   }
   .nav-bar {
