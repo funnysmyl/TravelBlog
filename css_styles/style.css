@@ -126,7 +126,7 @@ body {
   /* 220 / 1440 */
 }
 
-.cappadocia-box img {
+.cappadocia-box .header-photo-one img {
   display: block;
   width: 100%;
   /* statt 1440px */
