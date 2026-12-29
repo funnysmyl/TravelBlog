@@ -124,6 +124,7 @@ body {
   position: relative;
   left: 15.3%;
   /* 220 / 1440 */
+  overflow: hidden;
 }
 
 .cappadocia-box .header-photo-one img {
@@ -158,16 +159,16 @@ body {
   overflow: hidden;
 }
 
-.cappadocia-box {
+.cappadocia-box .header-photo-one{
   position: relative;
   left: 220px;
   width: 100%;
 }
 
-.cappadocia-box img {
+.cappadocia-box .header-photo-one img {
   position: relative;
   width: 1440px;
-  height: 500px;
+  height: 515px;
   object-fit: contain;
   animation: background-zoom 1.2s ease-in-out 4.5s both;
 }
