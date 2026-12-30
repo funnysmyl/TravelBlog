@@ -127,7 +127,7 @@ h1 {
   height: 120px;
 }
 .author-info h3,
-.author-role{
+.author-role {
   font-family: Arima;
   font-size: 18px;
   color: var(--color-brown);
@@ -137,7 +137,7 @@ h1 {
   letter-spacing: 0;
   line-height: 1.2;
 }
-.author-role{
+.author-role {
   font-weight: 400;
 }
 .author-bio {
@@ -311,7 +311,6 @@ button:hover {
   visibility: visible;
 }
 
-
 @media screen and (min-width: 1440px) {
   .header-section {
     padding: 32px calc(50% - 600px) 24px calc(50% - 574px);
@@ -327,7 +326,7 @@ button:hover {
     gap: 40px;
     padding: 0;
   }
-   .gaba-icon img {
+  .gaba-icon img {
     margin-left: 200px;
   }
   .pattaya-article {
@@ -373,7 +372,6 @@ button:hover {
   .end-text {
     padding: 48px 0;
   }
-  
 }
 
 @media screen and (max-width: 1180px) {
@@ -383,7 +381,8 @@ button:hover {
 }
 
 @media screen and (min-width: 921px) {
-  .menu-section, .gaba_two {
+  .menu-section,
+  .gaba_two {
     display: none;
   }
 }
@@ -414,7 +413,6 @@ button:hover {
     width: 56px;
     height: 56px;
   }
-
 }
 @media screen and (max-width: 767px) {
   .article-head {
@@ -570,8 +568,27 @@ button:hover {
   .share-platforms {
     gap: 2px;
   }
+  .footer-section {
+    position: relative;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .info-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .info-links a:first-child {
+    order: 1;
+  }
+  .gaba_two {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+  }
 }
-@media screen and (min-width: 0px) and (max-width:430px) {
+@media screen and (min-width: 0px) and (max-width: 430px) {
   .share-action {
     padding: 0;
     gap: 4px;
