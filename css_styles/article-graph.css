@@ -18,6 +18,11 @@
   padding: 0;
   margin: 0;
 }
+
+.gaba-icon img {
+  margin-left: clamp(0px, calc(100vw - 1200px), 280px);
+}
+
 .header-section img {
   display: block;
   width: 72px;
@@ -36,6 +41,12 @@
 .pattaya-article {
   padding: 0 max(50% - 600px, 120px);
 }
+
+.pattaya-article,
+.footer-section {
+  padding-inline: max(50% - 600px, 120px);
+}
+
 .article-head {
   display: flex;
   justify-content: space-between;
@@ -326,11 +337,9 @@ button:hover {
     gap: 40px;
     padding: 0;
   }
-  .gaba-icon img {
-    margin-left: 200px;
-  }
-  .pattaya-article {
-    padding: 0 64px;
+  .pattaya-article,
+  .footer-section {
+    padding-inline: 64px;
   }
   .article-head {
     flex-direction: column;
@@ -441,8 +450,9 @@ button:hover {
     font-size: 18px;
     margin: 0;
   }
-  .pattaya-article {
-    padding: 0 clamp(16px, 8.5vw, 64px);
+  .pattaya-article,
+  .footer-section {
+    padding-inline: clamp(16px, 8.5vw, 64px);
   }
   .pattaya-article h1 {
     font-size: 40px;
@@ -577,9 +587,20 @@ button:hover {
   .info-links {
     flex-direction: column;
     align-items: flex-start;
+    white-space: nowrap;
+    flex-shrink: 0;
   }
   .info-links a:first-child {
     order: 1;
+  }
+  .social-media {
+    display: flex;
+    gap: 16px;
+  }
+  .social-media img {
+    display: block;
+    width: 32px;
+    height: 32px;
   }
   .gaba_two {
     position: absolute;
@@ -589,6 +610,18 @@ button:hover {
   }
 }
 @media screen and (min-width: 0px) and (max-width: 430px) {
+  .menu-bar {
+    justify-content: space-between;
+    gap: 0;
+    padding: 24px 40px;
+  }
+  .social-media {
+    gap: 8px;
+  }
+  .social-media img {
+    width: 24px;
+    height: 24px;
+  }
   .share-action {
     padding: 0;
     gap: 4px;
