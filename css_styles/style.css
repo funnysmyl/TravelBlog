@@ -1225,6 +1225,14 @@ footer {
 .nav-bar a:not(.nav-logo){
   font-size: 1.25rem;
 }
+
+.footer-section {
+    padding: 60px 25px;
+  }
+
+.info-links {
+  gap: 48px;
+}
 }
 
 @media screen and (max-width:768px) {
@@ -1235,6 +1243,17 @@ footer {
 
    .header-section{
     justify-content: center;
+   }
+
+.footer-section{
+  align-items: end;
+  padding: 30px 25px;
+}
+
+   .info-links {
+    flex-direction: column-reverse;
+    gap: 16px;
+    align-items: flex-start;
    }
 
  
