@@ -8,11 +8,6 @@ body {
   min-height: 100dvh;
 }
 
-.gaba-icon img {
-  margin-left: 300px;
-  animation: gaba-hide 2s forwards
-}
-
 .main-section {
   display: flex;
   align-items: center;
@@ -74,67 +69,10 @@ body {
   overflow-wrap: anywhere;
 }
 
-footer {
-  padding: 60px 120px;
-  margin-top: auto;
-}
 
-.info-links {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 72px;
-  font-size: 1rem;
-  line-height: 1.2;
-}
-
-.info-links a {
-  color: #ffffff;
-  font-family: Palanquin;
-  font-size: 18px;
-  text-decoration: none;
-}
-
-.info-links p {
-  color: #ffffff;
-  font-family: Palanquin;
-  font-size: 18px;
-  text-decoration: none;
-}
-
-.social-media {
-  display: flex;
-  gap: 16px;
-}
-
-@media screen and (min-width: 1441px) {
-
-  .nav-bar {
-    padding: 30px calc((100% - 1440px) / 2);
-  }
-
-  footer {
-    padding: 60px calc((100% - 1440px) / 2);
-  }
-}
-
-@media screen and (max-width: 1280px) {
-  .gaba-icon img {
-    margin-left: 200px;
-  }
-}
-
-@media screen and (max-width: 1180px) {
-  .gaba-icon img {
-    margin-left: 50px;
-  }
-}
 
 @media screen and (max-width:920px) {
-  .nav-bar > a:not(.nav-logo),
-  .gaba-icon img {
-    display: none;
-  }
+  
   .card-section {
     gap: 40px;
     padding: 30px 40px;
@@ -169,14 +107,3 @@ footer {
   }
 }
 
-@media screen and (max-width:420px) {
-  
-  .footer-section {
-    padding: 15px 10px;
-  } 
-
-  .info-links {
-  flex-direction: column-reverse;
-  gap: 8px;
-  }
-}
