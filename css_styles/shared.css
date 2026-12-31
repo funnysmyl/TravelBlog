@@ -250,6 +250,18 @@
     display: none;
   }
 
+  /* Gaba nur unsichtbar machen, sonst taucht er beim Vergrößern des Fensters wieder auf */
+  .header-section .nav-bar > .gaba-icon,
+  .header-section .nav-bar .gaba-icon a,
+  .header-section .nav-bar .gaba-icon img {
+    display: block;
+  }
+
+  .header-section .nav-bar > .gaba-icon {
+    position: absolute;
+    visibility: hidden;
+  }
+
   .nav-bar img {
     display: block;
     width: 56px;

@@ -115,77 +115,68 @@ body {
 
 
 /* --- YELLOW BOX --- */
+/* Alle Maße stammen aus der Figma-Vorlage (Breite 1440px).
+   --u ist ab 1000px genau 1px. Darunter wird --u kleiner, dadurch schrumpfen
+   Foto, gelbe Form, Schrift und Kreis gemeinsam und die Verhältnisse bleiben gleich.
 
-.cappadocia-section {
-  position: relative;
-  width: 100%;
-  max-width: 1440px;
-  aspect-ratio: 1440 / 550;
-  /* statt height: 550px */
-  overflow: hidden;
-}
+   WICHTIG: Animierte Elemente hier nie mit display: none ausblenden, sondern mit
+   visibility: hidden. Sonst startet die Animation beim Verändern der Fensterbreite neu. */
 
-.cappadocia-section {
-  position: relative;
-  width: 100%;
-  max-width: 1440px;
-  height: 550px;
-  overflow: hidden;
-}
-
-.cappadocia-box {
-  position: relative;
-  left: 15.3%;
-  /* 220 / 1440 */
-  height: 515px;
-  overflow: hidden;
-}
-
-
-/* --- LANDING / YELLOW BOX --- */
 .landing-section {
   display: flex;
   justify-content: center;
 }
 
-
-
-.cappadocia-box .header-photo-one{
+.cappadocia-section {
+  --u: min(1px, 0.1vw);
+  /* Startwerte der Animation (mobil gleich dem Endzustand, dort bewegt sich nichts) */
+  --foto-start: 1;
+  --kreis-start: 200px;
+  --kreis-sichtbar: 0;
   position: relative;
   width: 100%;
+  max-width: 1440px;
+  height: calc(541 * var(--u));
+  overflow: hidden;
+}
+
+/* --- Foto --- */
+.cappadocia-box {
+  position: relative;
+  width: 100%;
+  height: calc(515 * var(--u));
+  overflow: hidden;
 }
 
 .cappadocia-box .header-photo-one img {
-  position: relative;
-  width: 1440px;
-  height: 515px;
-  object-fit: contain;
+  position: absolute;
+  top: 0;
+  /* auf schmaleren Bildschirmen rutscht das Foto etwas nach links, damit das Paar zu sehen ist */
+  left: max(-130 * var(--u), min(0px, (100vw - 1440px) * 0.3));
+  width: calc(1440 * var(--u));
+  height: calc(515 * var(--u));
+  object-fit: cover;
+  transform-origin: 70% 100%;
   animation: background-zoom 1.2s ease-in-out 4.5s both;
 }
 
 @keyframes background-zoom {
   from {
-    transform: scale(1);
+    transform: scale(var(--foto-start));
   }
 
   to {
-    transform: scale(1.1);
+    transform: scale(1.05);
   }
 }
 
-.cappadocia-box .header-photo-two{
-  position: relative;
-  /* left:220px; */
-  width: 100%;
+.header-photo-two,
+.yellow-box-last-swung {
+  display: none;
 }
 
-.cappadocia-box .header-photo-two img{
-  position: absolute;
-  width: 1440px;
-  height: 515px;
-  object-fit: contain;
-}
-
+/* --- gelbe Flächen --- */
+/* Ablauf: Rechteck (bis 2s) -> große Welle (ab 2s) -> kleine Welle (ab 4.5s) */
 .yellow-box {
   position: absolute;
   top: 0;
@@ -200,7 +191,8 @@ body {
   position: absolute;
   top: 0;
   left: 0;
-  height: 515px;
+  width: 100%;
+  height: calc(515 * var(--u));
   z-index: 2;
   animation: yellow-box-rect-slide 0.3s ease-in-out 2s forwards;
 }
@@ -220,88 +212,88 @@ body {
   top: 0;
   left: 0;
   z-index: 1;
-  height: 515px;
-  animation: yellow-box-swung-slide 4s ease-in-out 2s both;
+  animation: yellow-box-swung-slide 3.5s 2s both;
 }
 
 @keyframes yellow-box-swung-slide {
   0% {
-    width: 160%;
+    width: calc(2304 * var(--u));
+    height: calc(515 * var(--u));
     opacity: 1;
+    animation-timing-function: ease-in-out;
   }
 
-  40% {
-    width: 65%;
+  45%, 71% {
+    width: calc(942 * var(--u));
+    height: calc(515 * var(--u));
     opacity: 1;
+    animation-timing-function: ease-in;
   }
 
-  63% {
-    width: 65%;
+  85% {
+    width: calc(795 * var(--u));
+    height: calc(528 * var(--u));
     opacity: 1;
-  }
-
-  80% {
-    width: 40%;
-    opacity: 1;
+    animation-timing-function: ease-out;
   }
 
   100% {
-    width: 45%;
+    width: calc(647 * var(--u));
+    height: calc(541 * var(--u));
     opacity: 0;
   }
 }
 
 .yellow-box-short img {
+  position: absolute;
+  top: 0;
+  left: 0;
   z-index: 2;
-  height: 515px;
-  animation: yellow-box-short-slide 2.5s ease-in-out 2.5s forwards;
+  animation: yellow-box-short-slide 3.5s 2s both;
 }
 
 @keyframes yellow-box-short-slide {
-  0% {
-    height: 450px;
-    width: 65%;
+  0%, 71% {
+    width: calc(942 * var(--u));
+    height: calc(515 * var(--u));
     opacity: 0;
+    animation-timing-function: ease-in;
   }
 
-  65% {
-    height: 450px;
-    width: 65%;
-    opacity: 0;
+  85% {
+    width: calc(795 * var(--u));
+    height: calc(528 * var(--u));
+    opacity: 1;
+    animation-timing-function: ease-out;
   }
 
   100% {
-    height: 550px;
-    width: 50%;
+    width: calc(647 * var(--u));
+    height: calc(541 * var(--u));
     opacity: 1;
   }
 }
 
+/* --- Text --- */
 .yellow-text {
   position: absolute;
-
-  top: 140px;
+  top: calc(143 * var(--u));
   z-index: 3;
-  justify-content: left;
   text-align: start;
-  animation: text-slide 3s ease-in-out 2s both;
+  animation: text-slide 3.5s ease-in-out 2s both;
 }
 
 @keyframes text-slide {
   0% {
-    left: 39%;
+    left: calc(50% - 165 * var(--u));
   }
 
-  60% {
-    left: 8.5%;
-  }
-
-  85% {
-    left: 8.5%;
+  45%, 71% {
+    left: calc(122 * var(--u));
   }
 
   100% {
-    left: 7%;
+    left: calc(105 * var(--u));
   }
 }
 
@@ -310,7 +302,8 @@ body {
   color: #54370d;
   font-family: "Arima", sans-serif;
   font-weight: 700;
-  font-size: 4rem;
+  font-size: calc(60 * var(--u));
+  line-height: 1.2;
   animation: slide-up 1s forwards;
 }
 
@@ -331,25 +324,20 @@ body {
   color: #54370d;
   font-family: "Palanquin", sans-serif;
   font-weight: 500;
-  font-size: 1.75rem;
-  max-width: 330px;
-  line-height: 1.1;
+  font-size: calc(28 * var(--u));
+  max-width: calc(335 * var(--u));
+  margin-top: calc(22 * var(--u));
+  line-height: 1.12;
   animation: show-self 250ms 1s backwards;
 }
 
-@keyframes show-self {
-  from {
-    opacity: 0;
-  }
-}
-
+/* --- Kreis --- */
 .cappadocia_turkey {
   position: absolute;
-  left: calc(39.5% - 80px);
-  top: 285px;
-  /* left: 350px; */
-  width: 160px;
-  height: 160px;
+  left: calc(443 * var(--u));
+  top: calc(284 * var(--u));
+  width: calc(160 * var(--u));
+  height: calc(160 * var(--u));
   z-index: 4;
   display: flex;
   justify-content: center;
@@ -364,18 +352,20 @@ body {
 
 .turkey_img img {
   display: block;
-  width: 50px;
+  width: calc(50 * var(--u));
   height: auto;
 }
 
 .green_elipse {
   position: absolute;
   z-index: 1;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px #00000040;
 }
 
 .green_elipse img {
   display: block;
-  width: 160px;
+  width: calc(160 * var(--u));
   height: auto;
 }
 
@@ -387,19 +377,19 @@ body {
 
 .rotating_text img {
   display: block;
-  width: 132px;
+  width: calc(132 * var(--u));
   height: auto;
 }
 
 @keyframes circle-slide-up {
   0% {
-    opacity: 0;
-    transform: translateY(200px);
+    opacity: var(--kreis-sichtbar);
+    transform: translateY(var(--kreis-start));
   }
 
   100% {
     opacity: 1;
-    transform: translateY(20px);
+    transform: translateY(0);
   }
 }
 
@@ -973,14 +963,6 @@ footer {
   }
 }
 
-@keyframes yellow-box-last-swung {
-  100% {
-    height: 200px;
-    width: 40%;
-    opacity: 1;
-  }
-}
-
 /* BREAKPOINTS */
 
 /* max-width - min-width */
@@ -1003,24 +985,12 @@ footer {
 .nav-bar{
 /* margin-left: calc(18% - 50%); */
 }
-  
-  .yellow-text h3 {
-    font-size: 3rem;
-  }
-
-  .yellow-text p {
-    font-size: 1.5rem;
-  }
 }
 
 @media screen and (max-width: 1024px) and (min-width: 992px) {
   .nav-bar {
     gap: 80px;
   }
-
- .cappadocia-box .header-photo-one img{
-  left: -220px;
- }
 
   .gaba-icon img {
     margin-left: 120px;
@@ -1063,8 +1033,7 @@ footer {
     gap: 80px;
   }
 
-     .nav-bar > a:not(.nav-logo),
-   .header-photo-one{
+     .nav-bar > a:not(.nav-logo) {
  display: none;
    }
 
@@ -1120,27 +1089,8 @@ footer {
     margin-left: 0;
   }
   
-  .cappadocia_turkey,
-  .yellow-box-swung img,
-  .yellow-box-short {
-    display: none;
-  }
-
-  .header-photo-two {
-    display: block;
-  }
-
-  .header-photo-two img {
-    object-fit: contain;
-  }
-
   .slider_a {
     height: 750px;
-  }
-
-  .cappadocia-box .header-photo-two img{
-    width: 100%;
-    height: 515px;
   }
 
   .text-box h3 {
@@ -1149,30 +1099,6 @@ footer {
 
   .text-box p {
     font-size: 1.5rem;
-  }
-
-  .yellow-text h3 {
-    left: calc(16% - 80px);
-    font-size: 2.5rem;
-    animation: show-self 1s backwards 2s;
-  }
-
-  .yellow-text p {
-    left: calc(17% - 80px);
-    font-size: 1.25rem;
-    padding-right: 10dvh;
-    animation: show-self 1s backwards 2s;
-  }
-
-  .yellow-box-rect img {
-    height: 550px;
-    animation: hide-self 2s forwards 2.5s;
-  }
-
-  .yellow-box-last-swung img {
-    position: relative;
-    height: 490px;
-    width: 50%;
   }
 
   .highlights,
@@ -1298,8 +1224,7 @@ footer {
 }
 
 @media screen and (max-width:768px) {
-    .nav-bar > a:not(.nav-logo),
-   .header-photo-one{
+    .nav-bar > a:not(.nav-logo) {
  display: none;
    }
 
@@ -1362,22 +1287,78 @@ footer {
 
 
 
-@media screen and (min-width: 991px){
-    .header-photo-two img {
-    display: none;
-  }
-  
-} 
-
 @media screen and (min-width:769px){
-  .header-photo-two,
   .gaba_two,
-  .yellow-box-last-swung {
+  .menu-section {
     display: none;
   }
 
-     .menu-section,
+
+}
+
+/* --- YELLOW BOX RESPONSIVE --- */
+
+/* bis 768px: mobile Vorlage - kleine gelbe Form oben links, Kreis darauf, keine Bewegung */
+@media screen and (max-width: 768px) {
+  .cappadocia-section {
+    --u: 1px;
+    --form: max(222px, min(39vw, 300px));   /* Breite der gelben Form */
+    --foto-start: 1.05;
+    --kreis-start: 0px;
+    --kreis-sichtbar: 1;
+    height: 515px;
+  }
+
+  /* fester Ausschnitt vom rechten Rand aus, damit das Paar nie verdeckt wird */
+  .cappadocia-box .header-photo-one img {
+    left: auto;
+    right: -335px;
+  }
+
+  /* Desktop-Flächen und Text gibt es mobil nicht */
+  .yellow-box-rect,
+  .yellow-box-swung,
+  .yellow-box-short,
+  .yellow-text {
+    visibility: hidden;
+  }
+
   .yellow-box-last-swung {
-    display: none;
+    display: block;
+  }
+
+  .yellow-box-last-swung img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--form);
+    height: auto;
+  }
+
+  /* Kreis sitzt immer an derselben Stelle auf der gelben Form */
+  .cappadocia_turkey {
+    left: calc(var(--form) * 0.68 - 80px);
+    top: calc(var(--form) * 0.905 - 80px);
+  }
+}
+
+/* bis 480px: Hochformat-Foto */
+@media screen and (max-width: 480px) {
+  .header-photo-one {
+    visibility: hidden;
+  }
+
+  .header-photo-two {
+    display: block;
+  }
+
+  .cappadocia-box .header-photo-two img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 515px;
+    object-fit: cover;
+    object-position: center bottom;
   }
 }
