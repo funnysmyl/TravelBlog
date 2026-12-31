@@ -146,6 +146,8 @@ body {
   width: 100%;
   height: calc(515 * var(--u));
   overflow: hidden;
+  /* linker Rand vom Foto liegt immer unter der gelben Form -> abschneiden */
+  clip-path: inset(0 0 0 calc(300 * var(--u)));
 }
 
 .cappadocia-box .header-photo-one img {
@@ -177,6 +179,7 @@ body {
 
 /* --- gelbe Flächen --- */
 /* Ablauf: Rechteck (bis 2s) -> große Welle (ab 2s) -> kleine Welle (ab 4.5s) */
+/* Die Höhen bleiben immer gleich, sonst blitzt unten links kurz das Foto hervor */
 .yellow-box {
   position: absolute;
   top: 0;
@@ -232,14 +235,14 @@ body {
 
   85% {
     width: calc(795 * var(--u));
-    height: calc(528 * var(--u));
+    height: calc(515 * var(--u));
     opacity: 1;
     animation-timing-function: ease-out;
   }
 
   100% {
     width: calc(647 * var(--u));
-    height: calc(541 * var(--u));
+    height: calc(515 * var(--u));
     opacity: 0;
   }
 }
@@ -255,14 +258,14 @@ body {
 @keyframes yellow-box-short-slide {
   0%, 71% {
     width: calc(942 * var(--u));
-    height: calc(515 * var(--u));
+    height: calc(541 * var(--u));
     opacity: 0;
     animation-timing-function: ease-in;
   }
 
   85% {
     width: calc(795 * var(--u));
-    height: calc(528 * var(--u));
+    height: calc(541 * var(--u));
     opacity: 1;
     animation-timing-function: ease-out;
   }
@@ -1307,6 +1310,10 @@ footer {
     --kreis-start: 0px;
     --kreis-sichtbar: 1;
     height: 515px;
+  }
+
+  .cappadocia-box {
+    clip-path: none;
   }
 
   /* fester Ausschnitt vom rechten Rand aus, damit das Paar nie verdeckt wird */
