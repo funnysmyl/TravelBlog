@@ -1096,7 +1096,7 @@ footer {
   }
 
   .highlights > div {
-    flex-direction: column-reverse;
+    flex-direction: row-reverse;
   }
 
   .highlights-paragraph p,
@@ -1260,9 +1260,15 @@ footer {
     gap: 8px;
     padding: 0px 2px;
   }
-  .faq-head {
+  .faq-head,
+  .contact-header figure {
     flex-direction: row;
   }
+
+.hightlights > .highlights_text{
+  flex-direction: row-reverse;
+}
+
   .faq-head img {
     transform: none;
   }
