@@ -5,12 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Travel Blog</title>
+
     <link rel="icon" href="./assets/img/header/travelblog-icon.svg" type="image">
 
     <link rel="stylesheet" href="./css_styles/font.css">
     <link rel="stylesheet" href="./css_styles/standard.css">
     <link rel="stylesheet" href="./css_styles/style.css">
     <link rel="stylesheet" href="./css_styles/variables.css">
+    <link rel="stylesheet" href="./css_styles/shared.css">
 
 </head>
 
@@ -235,29 +237,34 @@
                     </p>
                 </div>
             </div>
+            <!-- Demo: Die Felder haben kein name-Attribut, deshalb werden keine Daten verschickt -->
             <form class="contact-form">
+                <!-- verhindert, dass die Enter-Taste das Formular abschickt -->
+                <button type="submit" disabled hidden></button>
                 <div class="contact-fields">
                     <div class="input-group">
                         <label for="name">What's your name?</label>
-                        <input type="text" id="name" name="name">
+                        <input type="text" id="name" required>
                     </div>
                     <div class="input-group">
                         <label for="email">What's your email?</label>
-                        <input type="email" id="email" name="email">
+                        <input type="email" id="email" required>
                     </div>
                     <div class="input-group input-group-full">
                         <label for="text">How can I help?</label>
-                        <input type="text" id="text" name="text">
+                        <textarea id="text" rows="1" required></textarea>
                     </div>
                 </div>
                 <div class="contact-submit">
                     <label class="policy-checkbox">
-                        <input type="checkbox" name="policy" required>
+                        <input type="checkbox" required>
                         <span>I've read the <a class="policy-link" href="./eula.html" target="_blank"
                                 rel="noopener noreferrer">Eula</a> and agree to the
                             processing of my data as outlined.</span>
                     </label>
-                    <button type="submit">Send</button>
+                    <!-- grau, solange etwas fehlt / grün, wenn alles ausgefüllt ist -->
+                    <button type="button" class="send-locked" tabindex="0">Send</button>
+                    <button type="submit" class="send-ready">Send</button>
                 </div>
             </form>
         </section>
@@ -266,14 +273,15 @@
     <footer class="footer-section">
         <div class="info-links">
             <a href="./index.html" target="_blank" rel="noopener noreferrer">© Travel Blog 2026</a>
-            <a href="">Cookie Preferences</a>
             <a href="./imprint.html" target="_blank">Imprint</a>
+            <a href="">Cookie Preferences</a>
         </div>
 
         <div class="gaba_two"> <a
                 href="https://davidalexanderscholl.developerakademie.net/TravelBlog/assets/videos/gaba-gandalf.mp4"
                 target="_blank" rel="noopener noreferrer">
-                <img src="./assets/img/header/gabba.png" alt="Gabba Icon"></div>
+                <img src="./assets/img/header/gabba.png" alt="Gabba Icon"></a>
+        </div>
 
         <article class="social-media">
             <a href="https://www.tiktok.com/explore?lang=es" target="_blank" rel="noopener noreferer"><img
@@ -291,7 +299,7 @@
         <div class="menu-bar">
             <a href="./index.html" target="_blank" rel="noopener noreferer"><img
                     src="./assets/img/homepage/footer/home.svg" alt="Home icon"></a>
-            <a href="./index.html#highlights" target="_blank" rel="noopener noreferer"><img
+            <a href="./index.html#highlight-section" target="_blank" rel="noopener noreferer"><img
                     src="./assets/img/homepage/footer/rocket_launch.svg" alt="Launching rocket icon"></a>
             <a href="./index.html#faq-section" target="_blank" rel="noopener noreferrer"><img
                     src="./assets/img/homepage/footer/live_help.svg" alt="Questionmark in speech bubble"></a>

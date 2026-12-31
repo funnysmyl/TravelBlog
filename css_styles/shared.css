@@ -1,0 +1,236 @@
+/* --- GEMEINSAME BAUSTEINE FÜR ALLE SEITEN --- */
+/* Share-Button, Logo, Footer und Menü-Leiste.
+   Diese Datei wird in jeder HTML-Datei als LETZTE geladen. */
+
+/* --- SHARE-BUTTON --- */
+
+.follow-me-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  padding-bottom: 115px;
+  text-align: center;
+}
+
+.follow-me-section p {
+  color: #54370D;
+  font-family: Arima;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.follow-me-section .follow-action {
+  position: relative;       /* Bezugspunkt für den Pfeil */
+  top: 0;
+  display: flex;
+  justify-content: center;
+  width: 152px;             /* feste Breite -> Pfeil bleibt beim Öffnen stehen */
+}
+
+.follow-me-section .follow-me-arrow {
+  position: absolute;
+  top: -34px;
+  right: calc(100% + 55px);
+  bottom: auto;
+  width: 30px;
+  height: 52px;
+  object-fit: contain;      /* Bild wird nie verzerrt */
+  margin: 0;
+  transform: none;
+}
+
+.follow-me-button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 24px;
+  height: 48px;
+  border-radius: 40px;
+  background-color: #4EA487;
+  color: #F1C953;
+  font-family: Arima;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  list-style: none;
+  cursor: pointer;
+}
+
+.follow-me-button::-webkit-details-marker {
+  display: none;
+}
+
+.follow-me-section .share-menu {
+  --slide: 65px;            /* so weit rutscht der Button nach links */
+  position: relative;
+}
+
+.follow-me-section .follow-me-button {
+  transition: transform 0.35s ease;
+}
+
+.follow-me-section details[open] .follow-me-button {
+  transform: translateX(calc(-1 * var(--slide)));
+}
+
+/* geöffnet: gelbes Icon weg, grünes Icon steht neben den Links */
+.follow-me-section details[open] .icon-yellow {
+  display: none;
+}
+
+.follow-me-section .share-panel {
+  position: absolute;
+  top: 50%;
+  left: calc(100% - var(--slide));
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 8px;
+  white-space: nowrap;
+  transform: translateY(-50%);
+}
+
+.follow-me-section details:not([open]) .share-panel {
+  display: none;
+}
+
+.follow-me-section .share-panel img {
+  width: 24px;
+  height: 27px;
+}
+
+.follow-me-section .share-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: start;
+}
+
+.follow-me-section .share-links a {
+  color: #4EA487;
+  font-family: Arima;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+}
+
+/* --- CARTAGENA: Inhalt höchstens 1440px breit --- */
+
+.background-img,
+.background-img-two {
+  max-width: 1440px;
+}
+
+/* --- BREAKPOINTS --- */
+
+/* Tablet & Mobile: nur das Logo, genau in der Mitte */
+@media screen and (max-width: 920px) {
+  .header-section {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 72px;
+    padding: 0;
+    gap: 0;
+  }
+
+  .nav-bar {
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+  }
+
+  .nav-bar > *:not(:first-child) {
+    display: none;
+  }
+
+  .nav-bar img {
+    display: block;
+    width: 56px;
+    height: 56px;
+    margin: 0;
+  }
+
+  .menu-section {
+    display: block;
+  }
+
+  .follow-me-section {
+    margin-inline: -15px;   /* etwas mehr Platz, damit der Text zweizeilig bleibt */
+  }
+
+  .follow-me-section p {
+    font-size: clamp(1rem, 4.6vw, 1.125rem);
+  }
+}
+
+/* Mobile: Links unten links, Icons unten rechts */
+@media screen and (max-width: 768px) {
+  .footer-section {
+    position: relative;     /* Bezugspunkt für Gaba */
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 32px clamp(20px, 6.5vw, 64px);
+  }
+
+  .info-links {
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: flex-start;
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .info-links a {
+    font-size: 1rem;
+  }
+
+  /* © Travel Blog steht im HTML zuerst, mobil aber ganz unten */
+  .info-links a:first-child {
+    order: 1;
+  }
+
+  .social-media {
+    align-items: center;
+    gap: 12px;
+    padding: 0;
+  }
+
+  .social-media a {
+    display: flex;
+  }
+
+  .social-media img {
+    width: auto;
+    height: 24px;
+  }
+
+  /* Easter Egg: Gaba ist unsichtbar, liegt frei über den Icons und bleibt anklickbar */
+  .gaba_two {
+    position: absolute;
+    top: 12px;
+    right: clamp(20px, 6.5vw, 64px);
+    left: auto;
+    display: flex;
+    transform: none;
+  }
+
+  .gaba_two img {
+    width: 40px;
+    height: 40px;
+    opacity: 0;
+    animation: none;
+  }
+}
+
+@media screen and (min-width: 769px) {
+  .gaba_two {
+    display: none;
+  }
+}

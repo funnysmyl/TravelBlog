@@ -26,9 +26,16 @@
   line-height: 1.1;     /* Arima/Palanquin haben von Haus aus viel Zeilenhöhe */
 }
 
+/* Untertitel wie bei den anderen Artikeln */
+.article-intro h2 {
+  font-family: Palanquin;
+  font-size: 2.5rem;
+}
+
 .article-lead {
   width: auto;          /* überschreibt die feste p-Breite aus standard.css */
   font-size: 28px;
+  font-weight: 400;
   line-height: 1.2;
 }
 
@@ -38,7 +45,7 @@
   padding: 0;
   list-style: none;
   font-family: Palanquin;
-  font-size: 14px;
+  font-size: 1rem;
   color: var(--color-brown);
 }
 
@@ -48,9 +55,10 @@
   gap: 6px;
 }
 
+/* Icons in Originalgröße -> Brille und Auge werden nicht verzerrt */
 .article-meta img {
-  width: 16px;
-  height: 16px;
+  width: auto;
+  height: auto;
 }
 
 .author-card {
@@ -78,6 +86,7 @@
 .author-card h3 {
   font-family: Arima;
   font-size: 20px;
+  line-height: 1.2;
   color: var(--color-brown);
 }
 
@@ -88,9 +97,10 @@
 }
 
 .author-card .author-role {
-  margin-top: -8px;
-  color: var(--color-green);
-  font-size: 14px;
+  margin-top: -16px;              /* hebt den gap der Karte auf -> direkt unter dem Namen */
+  color: var(--color-brown);
+  font-family: Arima;
+  font-size: 1rem;
 }
 
 /* --- Artikeltext --- */
@@ -103,6 +113,10 @@
   font-family: Palanquin;     /* wird an li vererbt */
   color: var(--color-brown);
   line-height: 1.5;
+}
+
+.article-content p {
+  font-weight: 400;
 }
 
 .article-content > p {
@@ -124,31 +138,38 @@
   position: relative;
   width: 100%;
   max-width: 1040px;
-  margin-top: var(--gap-l);        /* mehr Luft über der Box */
-  padding: 48px 32px 24px;
-  border-radius: var(--radius-l);
+  margin-top: 80px;                /* Platz für das gedrehte Schild */
+  padding: 40px 32px 24px;
+  border-radius: 30px;
   background-color: var(--color-green-light);
+}
+
+.pro-tips li {
+  line-height: 1.2;
 }
 
 .pro-tips-badge {
   position: absolute;
-  top: -24px;
-  left: -24px;
+  top: -60px;
+  left: 4px;
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 16px;
-  border-radius: 12px;
+  padding: 8px 16px;
+  border-radius: 10px;
   background-color: var(--color-green);
   color: var(--color-yellow);
-  font-family: Arima;
-  font-size: 22px;
-  transform: rotate(-8deg);
+  font-family: Palanquin;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  transform: rotate(-12.5deg);
 }
 
 .pro-tips-badge img {
-  width: 24px;
-  height: 24px;
+  width: 43px;
+  height: 42px;
 }
 
 .pro-tips a {
@@ -226,11 +247,16 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 140px;
-  height: 140px;
+  width: clamp(64px, 15%, 140px);     /* wächst mit dem Video mit */
+  height: auto;
   transform: translate(-50%, -50%);   /* exakt mittig */
   pointer-events: none;               /* Klick geht durch aufs Video */
   transition: opacity 250ms ease-in-out;
+}
+
+/* Videoleiste erst zeigen, wenn man über das Video fährt oder es angeklickt hat */
+.video-box:not(:hover, :focus-within) video::-webkit-media-controls {
+  opacity: 0;
 }
 
 /* Icon ausblenden, sobald man über das Video fährt oder es angeklickt hat */
@@ -271,7 +297,7 @@
   padding: 16px 8px;
 }
 
-.author-card h5 {
+.author-card h3 {
   font-size: 1rem;
 }
 
@@ -294,12 +320,24 @@
 @media screen and (max-width: 720px){
 .article-meta {
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 8px 16px;
 }
 
 .article-meta li {
   font-size: 1rem;
   line-height: 120%;
 }
-} 
-  
+
+.video-box {
+  margin: var(--gap-s) 0;
+  border-radius: 32px;
+}
+
+.pro-tips {
+  padding: 32px 17px 24px 0;
+}
+
+.pro-tips ol {
+  padding-left: 35px;
+}
+}

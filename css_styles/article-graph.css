@@ -105,7 +105,10 @@ h1 {
 .headline-icons li {
   list-style: none;
   display: flex;
+  align-items: center;
   gap: 6px;
+  font-family: Palanquin;
+  color: var(--color-brown);
 }
 .headline-icons img {
   object-fit: contain;
@@ -204,122 +207,10 @@ h1 {
   object-fit: contain;
   height: fit-content;
 }
-.share {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0 0 80px;
-  font-size: 1.5rem;
-  letter-spacing: 0;
-  color: #54370d;
-  font-weight: 500;
-}
 button:hover {
   text-decoration: none;
 }
-.share h2 {
-  margin: 0;
-  text-align: center;
-  font-family: Arima;
-  font-size: 1.5rem;
-  font-weight: 500;
-  line-height: 1.2;
-  color: var(--color-brown);
-}
-.share-action {
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-end;
-  width: 500px;
-  max-width: 100%;
-  gap: 65px;
-}
-.share-arrow {
-  width: 107px;
-  height: auto;
-  flex-shrink: 0;
-  margin-bottom: 8px;
-  transform: translate(5px, -20px);
-}
-.share-button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  padding: 0 24px;
-  height: 48px;
-  width: fit-content;
-  margin-bottom: 16px;
-  background-color: var(--color-green);
-  color: #f1c953;
-  border: none;
-  border-radius: 40px;
-  font-family: Arima;
-  font-size: 24px;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.05em;
-  cursor: pointer;
-  transition:
-    background-color 0.3s ease-in-out,
-    transform 0.6s ease-in-out;
-}
-.share-button img {
-  width: 24px;
-  height: 28px;
-  object-fit: contain;
-}
-#share-toggle {
-  display: none;
-}
-.share-links {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
-  opacity: 0;
-  visibility: hidden;
-  white-space: nowrap;
-  height: 48px;
-  margin-bottom: 16px;
-  margin-left: -53px;
-  transform: translateX(0);
-  transition:
-    opacity 0.6s ease-in-out,
-    transform 0.6s ease-in-out;
-}
-.share-platforms {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-.share-platforms a {
-  font-size: 18px;
-  font-family: arima;
-  color: rgb(78, 164, 135);
-  line-height: 1.2;
-}
-.share-link-icon {
-  width: 32px;
-  height: 32px;
-  object-fit: contain;
-  flex-shrink: 0;
-}
-#share-toggle:checked ~ .share-button,
-#share-toggle:checked ~ .share-links {
-  transform: translateX(-60px);
-}
-#share-toggle:checked ~ .share-button {
-  pointer-events: none;
-  cursor: default;
-}
-#share-toggle:checked ~ .share-button img {
-  display: none;
-}
-#share-toggle:checked ~ .share-links {
-  opacity: 1;
-  visibility: visible;
-}
+/* Der Share-Button steht jetzt für alle Seiten gemeinsam in shared.css */
 @media screen and (min-width: 1440px) {
   .header-section {
     padding: 32px calc(50% - 600px) 24px calc(50% - 574px);
@@ -466,9 +357,6 @@ button:hover {
     padding: 0;
     font-size: 14px;
   }
-  .headline-icons li {
-    align-items: center;
-  }
   .author-info {
     width: 100%;
     padding: 16px;
@@ -528,51 +416,6 @@ button:hover {
     margin: 0;
     padding: 32px 0 40px;
   }
-  .share {
-    width: 100%;
-    padding: 0 0 112px;
-    gap: 48px;
-  }
-  .share h2 {
-    width: 100%;
-    font-size: 18px;
-  }
-  .share h2 br {
-    display: inline;
-  }
-  .share-action {
-    width: 100%;
-    justify-content: safe center;
-    gap: 10px;
-    padding-left: 16px;
-  }
-  .share-arrow {
-    width: 48px;
-    margin: 0;
-    transform: translate(-10px, -40px) rotate(36deg) scale(0.8, 1);
-    filter: drop-shadow(0.8px 0.8px 0 #f1c953)
-      drop-shadow(-0.8px -0.8px 0 #f1c953);
-  }
-  .share-button {
-    flex-shrink: 0;
-    margin: 0;
-    gap: 8px;
-  }
-  #share-toggle:checked ~ .share-button,
-  #share-toggle:checked ~ .share-links {
-    transform: translateX(-45px);
-  }
-  .share-links {
-    margin-left: 0;
-    margin-bottom: 0;
-  }
-  .share-link-icon {
-    width: 24px;
-    height: 24px;
-  }
-  .share-platforms {
-    gap: 2px;
-  }
   .footer-section {
     position: relative;
     flex-direction: row;
@@ -616,31 +459,5 @@ button:hover {
   .social-media img {
     width: 24px;
     height: 24px;
-  }
-  .share-action {
-    padding: 0;
-    gap: 4px;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-  .share-arrow {
-    width: 36px;
-    transform: translate(0, -20px) rotate(36deg);
-  }
-  .share-button {
-    padding: 0 12px;
-  }
-  .share-links {
-    display: none;
-  }
-  #share-toggle:checked ~ .share-links {
-    display: flex;
-    transform: none;
-  }
-  #share-toggle:checked ~ .share-button {
-    transform: none;
-  }
-  .share-platforms a {
-    font-size: 14px;
   }
 }

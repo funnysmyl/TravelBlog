@@ -6,19 +6,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pattaya Pulse</title>
 
-    <link rel="icon" href="./assets/img/Homepage/Logo.png" type="image">
+    <link rel="icon" href="./assets/img/header/logo.png" type="image">
+
     <link rel="stylesheet" href="./css_styles/font.css">
     <link rel="stylesheet" href="./css_styles/standard.css">
     <link rel="stylesheet" href="./css_styles/style.css">
     <link rel="stylesheet" href="./css_styles/variables.css">
     <link rel="stylesheet" href="./css_styles/article-graph.css">
+    <link rel="stylesheet" href="./css_styles/shared.css">
+
 </head>
 
 <body>
     <section class="header-section">
         <div class="header-left">
-            <nav class=nav-bar>
-                <a href="index.html" target="_blank" rel="noopener noreferer"><img
+            <nav class="nav-bar">
+                <a class="nav-logo" href="./index.html" target="_blank" rel="noopener noreferer"><img
                         src="./assets/img/header/travelblog-icon.svg" alt="Travelblog Logo"></a>
                 <a href="./index.html#highlight-section" target="_blank" rel="noopener noreferrer">Highlights</a>
                 <a href="./index.html#faq-section" target="_blank" rel="noopener noreferrer">FAQ</a>
@@ -153,47 +156,43 @@
                         vibrant local life, exemplary medical care, and stunning sea views.
                     </p>
                 </section>
-                <section class="share">
-                    <h2>
-                        Follow me for more content like this, and <br>
-                        share the article with your friends!
-                    </h2>
-
-                    <div class="share-action">
-                        <input type="checkbox" id="share-toggle">
-                        <img class="share-arrow" src="./assets/img/articles/article-graph/vector_12.png"
-                            alt="curved arrow">
-
-                        <label for="share-toggle" class="share-button">
-                            <img src="./assets/img/articles/article-graph/share.png" alt="share icon">
-                            Share
-                        </label>
-                        <div class="share-links">
-                            <img class="share-link-icon" src="./assets/img/articles/universal/share.svg"
-                                alt=" share green icon">
-                            <div class="share-platforms">
-                                <a href="https://www.linkedin.com/" target="_blank"
-                                    rel="noopener noreferrer">LinkedIn</a>
-                                <a href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <!-- Teilen -->
+                <section class="follow-me-section">
+                    <p>Follow me for more content like this, and <br>share the article with your friends!</p>
+                    <div class="follow-action">
+                        <img class="follow-me-arrow" src="./assets/img/articles/universal/arrow_responsive.png"
+                            alt="Yellow arrow pointing at share button">
+                        <details class="share-menu">
+                            <summary class="follow-me-button">
+                                <img class="icon-yellow" src="./assets/img/articles/universal/share.png" alt="">
+                                Share
+                            </summary>
+                            <div class="share-panel">
+                                <img class="icon-green" src="./assets/img/articles/universal/share.svg" alt="">
+                                <div class="share-links">
+                                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                                    <a href="https://wa.me/49" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                                </div>
                             </div>
-                        </div>
+                        </details>
                     </div>
                 </section>
             </section>
         </article>
     </main>
+
     <footer class="footer-section">
         <div class="info-links">
             <a href="./index.html" target="_blank" rel="noopener noreferrer">© Travel Blog 2026</a>
             <a href="./imprint.html" target="_blank">Imprint</a>
             <a href="">Cookie Preferences</a>
-
         </div>
 
         <div class="gaba_two"> <a
                 href="https://davidalexanderscholl.developerakademie.net/TravelBlog/assets/videos/gaba-gandalf.mp4"
                 target="_blank" rel="noopener noreferrer">
-                <img src="./assets/img/header/gabba.png" alt="Gabba Icon"></a></div>
+                <img src="./assets/img/header/gabba.png" alt="Gabba Icon"></a>
+        </div>
 
         <article class="social-media">
             <a href="https://www.tiktok.com/explore?lang=es" target="_blank" rel="noopener noreferer"><img
@@ -206,18 +205,20 @@
                     src="./assets/img//footer/instagram_logo.svg" alt="Instagram icon"></a>
         </article>
     </footer>
+
     <section class="menu-section">
         <div class="menu-bar">
             <a href="./index.html" target="_blank" rel="noopener noreferer"><img
-                    src="./assets/img/homepage/footer/home.svg" alt="home icon"></a>
-            <a href="./index.html#highlights" target="_blank" rel="noopener noreferer"><img
-                    src="./assets/img/homepage/footer/rocket_launch.svg" alt="launching rocket icon"></a>
+                    src="./assets/img/homepage/footer/home.svg" alt="Home icon"></a>
+            <a href="./index.html#highlight-section" target="_blank" rel="noopener noreferer"><img
+                    src="./assets/img/homepage/footer/rocket_launch.svg" alt="Launching rocket icon"></a>
             <a href="./index.html#faq-section" target="_blank" rel="noopener noreferrer"><img
-                    src="./assets/img/homepage/footer/live_help.svg" alt="questionmark in speech bubble"></a>
+                    src="./assets/img/homepage/footer/live_help.svg" alt="Questionmark in speech bubble"></a>
             <a href="./index.html#contact" target="_blank" rel="noopener noreferrer"><img
-                    src="./assets/img/homepage/footer/person_pin.svg" alt="person icon"></a>
+                    src="./assets/img/homepage/footer/person_pin.svg" alt="Person icon"></a>
         </div>
     </section>
+
 </body>
 
 </html>
