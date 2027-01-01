@@ -1084,6 +1084,10 @@ margin-bottom: 0%;
 @media screen and (max-width: 480px) and (min-width: 319px) {
   .header-section {
     justify-content: center;
+        position: fixed;
+  z-index: 4;
+  top: 0.1px;
+    
   }
 
   .nav-bar {
@@ -1095,6 +1099,8 @@ margin-bottom: 0%;
     height: 56px;
     margin-left: 0;
   }
+
+
 
   .slider_a {
     height: 750px;
@@ -1238,6 +1244,26 @@ figure > img{
     justify-content: center;
   }
 
+
+ 
+  .yellow-box-swung img{
+   position: relative;
+    animation: yellow-box-swung-slide 2s ease-out ;
+  }
+
+@keyframes yellow-box-swung-slide {
+  0%{
+right:-300px;
+opacity: 1;
+  }
+
+  100%{
+right: 100px;
+opacity: 0;
+  }
+
+}
+
   .highlights_text,
   figure,
   .faq-head {
@@ -1333,7 +1359,7 @@ figure > img{
 
   /* Desktop-Flächen und Text gibt es mobil nicht */
   .yellow-box-rect,
-  .yellow-box-swung,
+  /* .yellow-box-swung, */
   .yellow-box-short,
   .yellow-text {
     visibility: hidden;
