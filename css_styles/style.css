@@ -936,7 +936,7 @@ bottom: 0.01px;
 .gabba_two img {
   width: 72px;
   height: 72px;
-  animation: gaba-long-hide 10s forwards;
+  animation: gaba-long-hide 15s forwards;
 }
 
 @keyframes gaba-long-hide {
