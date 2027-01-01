@@ -1085,9 +1085,8 @@ margin-bottom: 0%;
   .header-section {
     justify-content: center;
         position: fixed;
-  z-index: 4;
   top: 0.1px;
-    
+  
   }
 
   .nav-bar {
@@ -1099,8 +1098,6 @@ margin-bottom: 0%;
     height: 56px;
     margin-left: 0;
   }
-
-
 
   .slider_a {
     height: 750px;
@@ -1119,10 +1116,6 @@ margin-bottom: 0%;
   .contact-section {
     gap: 32px;
   }
-
-  /* .highlights > div {
-    flex-direction: row-reverse;
-  } */
 
   .highlights-paragraph p,
   .contact-header p {
@@ -1149,11 +1142,6 @@ figure > img{
     height: 40px;
   }
 
-  .gabba_two img {
-    width: 60px;
-    height: 60px;
-  }
-
   .menu-bar {
     gap: 24px;
   }
@@ -1178,6 +1166,11 @@ figure > img{
   .gabba_two {
     display: flex;
   }
+
+   .gabba_two img {
+    width: 60px;
+    height: 60px;
+  }
 }
 
 /* Max-width */
@@ -1192,24 +1185,6 @@ figure > img{
   .main-section {
     padding: 15px 25px;
   }
-}
-
-@media screen and (max-width: 1364px) {
-  /* .cappadocia-box .header-photo-one{
-  left: calc(17% - 250px);
-}   */
-}
-
-@media screen and (max-width: 1280px) {
-  /* .cappadocia-box {
-    left: calc(50% - 480px);
-  } */
-}
-
-@media screen and (max-width: 1180px) {
-  /* .cappadocia-box {
-    left: calc(50% - 500px);
-  } */
 }
 
 @media screen and (max-width: 991px) {
@@ -1244,8 +1219,6 @@ figure > img{
     justify-content: center;
   }
 
-
- 
   .yellow-box-swung img{
    position: relative;
     animation: yellow-box-swung-slide 2s ease-out ;
@@ -1360,8 +1333,7 @@ opacity: 0;
   /* Desktop-Flächen und Text gibt es mobil nicht */
   .yellow-box-rect,
   /* .yellow-box-swung, */
-  .yellow-box-short,
-  .yellow-text {
+  .yellow-box-short {
     visibility: hidden;
   }
 
