@@ -15,6 +15,9 @@ body {
 
 /* --- HEADER & NAVIGATION --- */
 .header-section {
+  position: fixed;
+  z-index: 4;
+  top: 0.1px;
   background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: space-between;
@@ -908,13 +911,22 @@ footer {
   gap: 16px;
 }
 
+.menu-section{
+position: sticky;
+z-index: 4;
+bottom: 0.01px;
+  margin-bottom: 0%;
+}
+
 .menu-bar {
+  
   display: flex;
   justify-content: center;
   align-items: center;
   background-color: #f1c953;
   gap: 3rem;
-  padding: 24px 25px;
+  padding: 24px 25px; 
+  
 }
 
 .menu-bar img {
@@ -1352,4 +1364,4 @@ footer {
     object-fit: cover;
     object-position: center bottom;
   }
-}
+ }
