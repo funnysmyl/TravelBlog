@@ -14,8 +14,6 @@ background-color: rgb(240, 239, 224);
   background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: center;
-  
-  
 }
 
 .nav-bar {
@@ -205,7 +203,7 @@ background-color: rgb(240, 239, 224);
 
 .slider-d {
  height: 300px;
- 
+
 }
 
 .slider-d img{

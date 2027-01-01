@@ -18,7 +18,6 @@ body {
   background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: space-between;
-  padding: 30px calc((88% - 1440px) / 2);
 }
 
 .nav-bar {
@@ -26,7 +25,7 @@ body {
   gap: 100px;
   align-items: center;
   text-align: center;
-  margin-left: calc(14% - 80px);
+  margin-left: 120px;
 }
 
 .gaba-icon img {
@@ -54,6 +53,8 @@ body {
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
+  padding: 30px;
+  
 }
 
 .nav-bar > a:not(.nav-logo) {
