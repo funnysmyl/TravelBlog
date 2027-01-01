@@ -15,9 +15,6 @@ body {
 
 /* --- HEADER & NAVIGATION --- */
 .header-section {
-  position: fixed;
-  z-index: 4;
-  top: 0.1px;
   background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: space-between;
@@ -1030,6 +1027,12 @@ margin-bottom: 0%;
 }
 
 @media screen and (max-width: 767px) and (min-width: 481px) {
+  .header-section{
+      position: fixed;
+  z-index: 4;
+  top: 0.1px;
+  }
+  
   .nav-bar {
     gap: 80px;
   }
