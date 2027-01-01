@@ -217,7 +217,7 @@ object-fit: cover;
   transform-origin: 50% 50%;
 }
 
-/* .slider-wrapper {
+.slider-wrapper {
   position: relative;
   margin: 0 auto;
   text-align: center;
@@ -273,7 +273,7 @@ object-fit: cover;
   border-radius: 20px;
   opacity: 1;
   width: 1.5rem;
-} */
+}
 
 
 /* ARTICLES BELOW */
