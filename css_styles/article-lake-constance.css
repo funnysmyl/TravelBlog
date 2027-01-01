@@ -203,7 +203,23 @@ background-color: rgb(240, 239, 224);
   letter-spacing: 0%;
 }
 
-.slider-wrapper {
+.slider-d {
+ height: 300px;
+ 
+}
+
+.slider-d img{
+  height: 300px;
+display: flex;
+object-fit: cover;
+}
+
+.slider-d-element{
+    transform: perspective(250px) rotateY(20deg) translateX(-20px);
+  transform-origin: 50% 50%;
+}
+
+/* .slider-wrapper {
   position: relative;
   margin: 0 auto;
   text-align: center;
@@ -259,7 +275,7 @@ background-color: rgb(240, 239, 224);
   border-radius: 20px;
   opacity: 1;
   width: 1.5rem;
-}
+} */
 
 
 /* ARTICLES BELOW */

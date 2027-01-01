@@ -878,13 +878,17 @@ figure > img {
 }
 
 /* --- FOOTER & MOBILE MENU --- */
-footer {
+.footer-section {
   background-color: #4ea487;
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-top: auto;
-  padding: 60px 120px;
+  padding: 60px;
+}
+
+.footer-section {
+  padding-inline: max(50% - 600px, 120px);
 }
 
 .info-links {
