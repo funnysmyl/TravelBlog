@@ -15,6 +15,7 @@ body {
 
 /* --- HEADER & NAVIGATION --- */
 .header-section {
+  z-index: 4;
   background-color: rgb(78, 164, 135);
   display: flex;
   justify-content: space-between;
@@ -25,7 +26,6 @@ body {
   gap: 100px;
   align-items: center;
   text-align: center;
-  margin-left: 120px;
 }
 
 .gaba-icon img {
@@ -53,8 +53,6 @@ body {
   font-size: 1.5rem;
   font-weight: 700;
   text-decoration: none;
-  padding: 30px;
-  
 }
 
 .nav-bar > a:not(.nav-logo) {
@@ -984,11 +982,11 @@ margin-bottom: 0%;
   }
 }
 
-@media screen and (max-width: 1280px) and (min-width: 1025px) {
+/* @media screen and (max-width: 1280px) and (min-width: 1025px) {
   .nav-bar {
-    /* margin-left: calc(18% - 50%); */
+    margin-left: calc(18% - 50%);
   }
-}
+} */
 
 @media screen and (max-width: 1024px) and (min-width: 992px) {
   .nav-bar {
@@ -1034,7 +1032,6 @@ margin-bottom: 0%;
 @media screen and (max-width: 767px) and (min-width: 481px) {
   .header-section{
       position: fixed;
-  z-index: 4;
   top: 0.1px;
   }
   
@@ -1096,7 +1093,6 @@ margin-bottom: 0%;
   .nav-bar img {
     width: 56px;
     height: 56px;
-    margin-left: 0;
   }
 
   .slider_a {
